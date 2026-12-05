@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
     <meta http-equiv="Content-Security-Policy"
           content="default-src 'self';
                    img-src 'self' https: data:;
@@ -12,7 +11,6 @@
                    frame-ancestors 'none';
                    base-uri 'none';
                    form-action 'none';">
-
     <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>The Only Gurt</title>
@@ -20,7 +18,6 @@
     <meta name="theme-color" content="#0d1117">
     <meta name="format-detection" content="telephone=no">
     <link rel="icon" href="https://github.com/theonlygurt.png">
-
     <script>
     (function () {
         try {
@@ -32,7 +29,6 @@
         }
     })();
     </script>
-
     <style>
         * {
             margin: 0;
@@ -41,7 +37,6 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             -webkit-tap-highlight-color: transparent;
         }
-
         body {
             background-color: #0d1117;
             background-image:
@@ -57,7 +52,6 @@
             min-height: 100vh;
             padding: 16px;
         }
-
         .card {
             background-color: rgba(22, 27, 34, 0.15); 
             border: 1px solid rgba(48, 54, 61, 0.25);
@@ -70,7 +64,6 @@
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
         }
-
         .js-ready .reveal {
             opacity: 0;
             transform: translateY(20px);
@@ -78,12 +71,10 @@
                         transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
             will-change: opacity, transform;
         }
-
         .js-ready .reveal.is-visible {
             opacity: 1;
             transform: translateY(0);
         }
-
         @media (prefers-reduced-motion: reduce) {
             .js-ready .reveal {
                 opacity: 1;
@@ -91,7 +82,6 @@
                 transition: none;
             }
         }
-
         .btn:focus-visible,
         .btn-install:focus-visible,
         .slider-btn:focus-visible,
@@ -103,15 +93,12 @@
             outline: 2px solid #58a6ff;
             outline-offset: 2px;
         }
-
         .avatar-link {
             display: inline-block;
             border-radius: 0px;
             transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
-
         .avatar-link:hover { transform: scale(1.05); }
-
         .avatar {
             width: 80px;
             height: 80px;
@@ -120,25 +107,21 @@
             margin-bottom: 12px;
             display: block;
         }
-
         h1 {
             color: #ffffff;
             font-size: 1.35rem;
             margin-bottom: 6px;
         }
-
         p.subtitle {
             color: #ffffff;
             font-size: 0.9rem;
             margin-bottom: 16px;
         }
-
         .links {
             display: flex;
             flex-direction: column;
             gap: 10px;
         }
-
         .btn,
         a.btn,
         a.btn:link,
@@ -156,7 +139,6 @@
             font-size: 0.95rem;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
-
         .btn:hover,
         a.btn:hover,
         a.btn:focus {
@@ -165,16 +147,13 @@
             color: #58a6ff !important;
             -webkit-text-fill-color: #58a6ff !important;
         }
-
         .divider {
             border: 0;
             height: 1px;
             background: rgba(48, 54, 61, 0.3);
             margin: 16px 0;
         }
-
         .about-section { text-align: left; margin-bottom: 16px; }
-
         .section-title {
             color: #ffffff;
             font-size: 1rem;
@@ -182,16 +161,13 @@
             margin-bottom: 8px;
             text-align: left;
         }
-
         .about-text {
             color: #ffffff;
             font-size: 0.9rem;
             line-height: 1.5;
             text-indent: 16px;
         }
-
         .skills-container { margin-top: 12px; margin-bottom: 16px; }
-
         .skills-box {
             background-color: rgba(13, 17, 23, 0.15);
             border: 1px solid rgba(48, 54, 61, 0.3);
@@ -201,9 +177,7 @@
             justify-content: space-around;
             align-items: center;
         }
-
         .skill-item { display: block; text-align: center; min-width: 64px; }
-
         .skill-icon {
             display: block !important;
             width: 36px;
@@ -212,9 +186,7 @@
             filter: brightness(0) invert(1);
             margin: 0 auto 6px;
         }
-
         .color-icon { filter: none; }
-
         .skill-name {
             display: block !important;
             color: #ffffff !important;
@@ -222,9 +194,7 @@
             font-size: 0.8rem;
             font-weight: 500;
         }
-
         .hobbies-container { margin-top: 16px; margin-bottom: 16px; }
-
         .hobbies-list {
             list-style: none;
             padding: 0;
@@ -232,7 +202,6 @@
             flex-wrap: wrap;
             gap: 8px;
         }
-
         .hobby-tag {
             background-color: rgba(13, 17, 23, 0.15);
             border: 1px solid rgba(48, 54, 61, 0.3);
@@ -243,7 +212,6 @@
             font-size: 0.85rem;
             font-weight: 500;
         }
-
         .slider-section {
             margin-top: 16px;
             margin-bottom: 16px;
@@ -251,7 +219,6 @@
             flex-direction: column;
             align-items: center;
         }
-
         .slider-nav {
             background-color: rgba(13, 17, 23, 0.15);
             border: 1px solid rgba(48, 54, 61, 0.3);
@@ -263,9 +230,7 @@
             white-space: nowrap;
             scrollbar-width: none;
         }
-
         .slider-nav::-webkit-scrollbar { display: none; }
-
         .slider-btn,
         button.slider-btn,
         .slider-nav .slider-btn {
@@ -281,7 +246,6 @@
             border-radius: 0px;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
-
         .slider-btn.active,
         button.slider-btn.active,
         .slider-nav .slider-btn.active {
@@ -290,14 +254,10 @@
             -webkit-text-fill-color: #ffffff !important;
             box-shadow: 0 2px 8px rgba(31, 111, 235, 0.4);
         }
-
         .slider-content { width: 100%; margin-top: 12px; text-align: left; }
-
         .tab-pane { display: none; }
         .tab-pane.active { display: block; }
-
         .search-wrap { margin-bottom: 10px; }
-
         .search-input {
             width: 100%;
             background-color: rgba(13, 17, 23, 0.2);
@@ -313,19 +273,16 @@
             appearance: none;
             transition: border-color 0.3s ease, background-color 0.3s ease;
         }
-
         .search-input::placeholder {
             color: #8b949e;
             -webkit-text-fill-color: #8b949e;
             opacity: 1;
         }
-
         .search-input:focus {
             outline: none;
             border-color: #58a6ff;
             background-color: rgba(22, 27, 34, 0.6);
         }
-
         .search-input::-webkit-search-decoration,
         .search-input::-webkit-search-cancel-button,
         .search-input::-webkit-search-results-button,
@@ -333,14 +290,12 @@
             -webkit-appearance: none;
             appearance: none;
         }
-
         .search-empty {
             color: #ffffff;
             font-size: 0.8rem;
             padding: 20px 4px;
             text-align: center;
         }
-
         .scroll-container {
             max-height: 320px;
             overflow-y: auto;
@@ -348,11 +303,9 @@
             scrollbar-width: thin;
             scrollbar-color: #30363d rgba(13, 17, 23, 0.1);
         }
-
         .scroll-container::-webkit-scrollbar { width: 4px; }
         .scroll-container::-webkit-scrollbar-track { background: rgba(13, 17, 23, 0.1); }
         .scroll-container::-webkit-scrollbar-thumb { background: #30363d; border-radius: 0px; }
-
         .app-item {
             background-color: rgba(13, 17, 23, 0.2);
             border: 1px solid rgba(48, 54, 61, 0.3);
@@ -364,7 +317,6 @@
             gap: 12px;
             margin-bottom: 10px;
         }
-
         .app-left {
             display: flex;
             align-items: center;
@@ -372,7 +324,6 @@
             flex: 1;
             min-width: 0;
         }
-
         .app-icon {
             width: 44px;
             height: 44px;
@@ -380,7 +331,6 @@
             object-fit: cover;
             flex-shrink: 0;
         }
-
         .app-icon-placeholder {
             width: 44px;
             height: 44px;
@@ -395,21 +345,36 @@
             font-weight: bold;
             flex-shrink: 0;
         }
-
         .app-icon-placeholder--minecraft {
             background-color: #8B5A2B;
             border-color: #5C3A1E;
             color: #fff;
             font-size: 28px;
         }
-
         .app-icon-placeholder--music {
             background-color: #1f6feb;
             border-color: #1f6feb;
             color: #fff;
             font-size: 28px;
         }
-
+        .app-icon-placeholder--discord {
+            background-color: #5865f2;
+            border-color: #5865f2;
+            color: #fff;
+            font-size: 1.1rem;
+        }
+        .app-icon-placeholder--spotify {
+            background-color: #1db954;
+            border-color: #1db954;
+            color: #fff;
+            font-size: 1.1rem;
+        }
+        .app-icon-placeholder--robux {
+            background-color: #00a2ff;
+            border-color: #00a2ff;
+            color: #fff;
+            font-size: 1.1rem;
+        }
         .app-info {
             display: flex;
             flex-direction: column;
@@ -417,13 +382,11 @@
             text-align: left;
             min-width: 0;
         }
-
         .app-title {
             color: #ffffff;
             font-size: 1rem;
             font-weight: 700;
         }
-
         .app-desc {
             color: #ffffff;
             font-size: 0.75rem;
@@ -432,7 +395,6 @@
             white-space: normal;
             overflow-wrap: break-word;
         }
-
         .note-item {
             background-color: rgba(13, 17, 23, 0.2);
             border: 1px solid rgba(48, 54, 61, 0.3);
@@ -441,16 +403,13 @@
             margin-bottom: 10px;
             text-align: left;
         }
-
         .note-title {
             color: #ffffff;
             font-size: 0.95rem;
             font-weight: 700;
             margin-bottom: 6px;
         }
-
         .note-list { list-style: none; padding: 0; }
-
         .note-list li {
             color: #ffffff;
             font-size: 0.75rem;
@@ -459,14 +418,12 @@
             position: relative;
             padding-left: 12px;
         }
-
         .note-list li::before {
             content: "-";
             position: absolute;
             left: 0;
             color: #ffffff;
         }
-
         .btn-install,
         a.btn-install,
         button.btn-install {
@@ -486,9 +443,7 @@
             cursor: pointer;
             font-family: inherit;
         }
-
         .btn-install:active { transform: scale(0.96); }
-
         .btn-install:hover,
         a.btn-install:hover,
         button.btn-install:hover {
@@ -496,7 +451,6 @@
             color: #ffffff !important;
             -webkit-text-fill-color: #ffffff !important;
         }
-
         .btn-install--blocked {
             background-color: #21262d;
             color: #6e7681 !important;
@@ -514,7 +468,6 @@
             color: #c9d1d9 !important;
             -webkit-text-fill-color: #c9d1d9 !important;
         }
-
         .btn-install--orange {
             background-color: #d29922;
             color: #ffffff !important;
@@ -534,31 +487,25 @@
         .btn-install--blue-unavailable:hover {
             background-color: #388bfd;
         }
-
         .footer-text {
             color: #ffffff;
             font-size: 0.75rem;
             font-weight: 400;
             margin-top: 4px;
         }
-
         .contributions-section {
             margin-bottom: 16px;
             text-align: left;
         }
-
         .contributions-section p {
             color: #ffffff;
             font-size: 0.8rem;
             font-weight: 400;
             margin: 0;
         }
-
         .contributions-section .note-list li { font-size: 0.8rem; }
-
         /* ---- IPA Searcher ---- */
         .ipa-search { width: 100%; }
-
         .ipa-status {
             color: #8b949e;
             font-size: 0.72rem;
@@ -567,28 +514,23 @@
             margin-bottom: 8px;
             min-height: 1em;
         }
-
         .ipa-search .scroll-container { max-height: 62vh; }
-
         .ipa-search .app-item {
             padding: 10px 12px;
             background-color: rgba(13, 17, 23, 0.72);
             border-color: rgba(48, 54, 61, 0.55);
         }
-
         .ipa-search .app-icon,
         .ipa-search .app-icon-placeholder {
             width: 40px;
             height: 40px;
         }
-
         .ipa-search .app-title {
             font-size: 0.88rem;
             line-height: 1.3;
             overflow-wrap: break-word;
             word-break: break-word;
         }
-
         .ipa-search .app-desc {
             font-size: 0.78rem;
             color: #c9d1d9;
@@ -600,7 +542,6 @@
             -webkit-box-orient: vertical;
             overflow: hidden;
         }
-
         .ipa-search .app-meta {
             display: flex;
             flex-wrap: wrap;
@@ -609,9 +550,7 @@
             color: #98a3ae;
             line-height: 1.4;
         }
-
         .ipa-search .app-tag { white-space: nowrap; }
-
         .ipa-search .app-bid {
             font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
             font-size: 0.68rem;
@@ -619,7 +558,6 @@
             overflow-wrap: break-word;
             word-break: break-all;
         }
-
         .ipa-providers {
             display: flex;
             flex-wrap: wrap;
@@ -627,7 +565,6 @@
             margin: 8px 0 4px;
             text-align: left;
         }
-
         .ipa-provider {
             font-family: inherit;
             font-size: 0.7rem;
@@ -639,25 +576,21 @@
             cursor: pointer;
             transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
         }
-
         .ipa-provider:hover {
             border-color: #1f6feb;
             color: #ffffff;
         }
-
         .ipa-provider.active {
             background-color: #1f6feb;
             border-color: #1f6feb;
             color: #ffffff;
         }
-
         .ipa-provider-hint {
             color: #6e7681;
             font-size: 0.66rem;
             text-align: left;
             margin-bottom: 6px;
         }
-
         .ipa-acts {
             display: flex;
             flex-direction: column;
@@ -665,7 +598,6 @@
             flex-shrink: 0;
             width: 72px;
         }
-
         .ipa-mini,
         a.ipa-mini:link,
         a.ipa-mini:visited,
@@ -686,21 +618,18 @@
             transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
                         color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
-
         .ipa-mini:hover,
         .ipa-mini:focus {
             background-color: rgba(48, 54, 61, 0.6);
             color: #58a6ff !important;
             -webkit-text-fill-color: #58a6ff !important;
         }
-
         .ipa-mini--primary,
         a.ipa-mini--primary:link,
         a.ipa-mini--primary:visited {
             background-color: #1f6feb;
             border-color: #1f6feb;
         }
-
         .ipa-mini--primary:hover,
         .ipa-mini--primary:focus {
             background-color: #388bfd;
@@ -708,7 +637,6 @@
             color: #ffffff !important;
             -webkit-text-fill-color: #ffffff !important;
         }
-
         .ipa-more {
             display: none;
             width: 100%;
@@ -724,13 +652,11 @@
             transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
                         color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
-
         .ipa-more:hover,
         .ipa-more:focus {
             background-color: rgba(48, 54, 61, 0.6);
             color: #58a6ff;
         }
-
         /* ---- popup ---- */
         .popup-overlay {
             position: fixed;
@@ -747,13 +673,11 @@
             visibility: hidden;
             transition: opacity 0.3s ease, visibility 0s linear 0.3s;
         }
-
         .popup-overlay.is-open {
             opacity: 1;
             visibility: visible;
             transition: opacity 0.3s ease, visibility 0s linear 0s;
         }
-
         .popup-box {
             background-color: rgba(22, 27, 34, 0.95);
             border: 1px solid #30363d;
@@ -770,7 +694,6 @@
         .popup-overlay.is-open .popup-box {
             transform: scale(1);
         }
-
         .popup-title {
             color: #ffffff;
             font-size: 1.15rem;
@@ -778,20 +701,17 @@
             margin-bottom: 12px;
             letter-spacing: 0.02em;
         }
-
         .popup-body {
             color: #ffffff;
             font-size: 0.85rem;
             line-height: 1.5;
             margin-bottom: 20px;
         }
-
         .popup-actions {
             display: flex;
             flex-direction: column;
             gap: 8px;
         }
-
         .popup-btn {
             display: block;
             width: 100%;
@@ -810,12 +730,10 @@
             text-align: center;
             transition: background-color 0.2s ease, border-color 0.2s ease;
         }
-
         .popup-btn:hover {
             background-color: #388bfd;
             border-color: #388bfd;
         }
-
         .popup-btn--ghost {
             background-color: transparent;
             color: #8b949e !important;
@@ -823,7 +741,6 @@
             border: 1px solid #30363d;
             font-weight: 600;
         }
-
         .popup-btn--ghost:hover {
             background-color: #21262d;
             border-color: #8b949e;
@@ -837,7 +754,6 @@
             background-color: #f85149;
             border-color: #f85149;
         }
-
         .popup-toast {
             display: block;
             margin-top: 10px;
@@ -847,35 +763,28 @@
             transition: opacity 0.2s ease;
             height: 1em;
         }
-
         .popup-toast.is-shown { opacity: 1; }
-
         /* View switching */
         .popup-overlay[data-view="view1"] .popup-view2,
         .popup-overlay[data-view="view1"] .popup-view3,
         .popup-overlay[data-view="view1"] .popup-view4,
         .popup-overlay[data-view="view1"] .popup-view5 { display: none; }
-
         .popup-overlay[data-view="view2"] .popup-view1,
         .popup-overlay[data-view="view2"] .popup-view3,
         .popup-overlay[data-view="view2"] .popup-view4,
         .popup-overlay[data-view="view2"] .popup-view5 { display: none; }
-
         .popup-overlay[data-view="view3"] .popup-view1,
         .popup-overlay[data-view="view3"] .popup-view2,
         .popup-overlay[data-view="view3"] .popup-view4,
         .popup-overlay[data-view="view3"] .popup-view5 { display: none; }
-
         .popup-overlay[data-view="view4"] .popup-view1,
         .popup-overlay[data-view="view4"] .popup-view2,
         .popup-overlay[data-view="view4"] .popup-view3,
         .popup-overlay[data-view="view4"] .popup-view5 { display: none; }
-
         .popup-overlay[data-view="view5"] .popup-view1,
         .popup-overlay[data-view="view5"] .popup-view2,
         .popup-overlay[data-view="view5"] .popup-view3,
         .popup-overlay[data-view="view5"] .popup-view4 { display: none; }
-
         @media (prefers-reduced-motion: reduce) {
             .avatar-link,
             .btn,
@@ -887,27 +796,21 @@
     </style>
 </head>
 <body>
-
     <div class="card">
         <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="avatar-link reveal">
             <img src="https://github.com/theonlygurt.png" alt="Gurt's avatar" class="avatar">
         </a>
-
         <h1 class="reveal">Welcome to Gurt's Space</h1>
         <p class="subtitle reveal">Personal website and stuff</p>
-
         <div class="links reveal">
             <a href="https://github.com/theonlygurt" class="btn" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">GitHub Profile</a>
             <a href="https://discord.com/users/242726340233658369" class="btn" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Discord contact</a>
         </div>
-
         <hr class="divider reveal">
-
         <div class="about-section reveal">
             <h2 class="section-title">About</h2>
             <p class="about-text">Hello, I am Gurt! I am a 15 years old student who learns about coding in Rust, Javascript and HTML!</p>
         </div>
-
         <div class="skills-container reveal">
             <h2 class="section-title">Skills</h2>
             <div class="skills-box">
@@ -925,7 +828,6 @@
                 </div>
             </div>
         </div>
-
         <div class="hobbies-container reveal">
             <h2 class="section-title">Hobbies / Interests</h2>
             <ul class="hobbies-list">
@@ -938,12 +840,10 @@
                 <li class="hobby-tag">Reverse engineering</li>
             </ul>
         </div>
-
         <div class="slider-section reveal">
             <div class="slider-nav" role="tablist" aria-label="Sections"></div>
             <div class="slider-content"></div>
         </div>
-
         <div class="contributions-section reveal">
             <h2 class="section-title">Contributions</h2>
             <ul class="note-list">
@@ -952,11 +852,9 @@
                 <li>@Nyasami: letting me use her Ksign and dns links</li>
             </ul>
         </div>
-
         <hr class="divider reveal">
         <p class="footer-text reveal">Made with ❤️ by Gurt</p>
     </div>
-
     <div class="popup-overlay" id="popupOverlay" role="dialog" aria-modal="true" aria-labelledby="popupTitle" aria-describedby="popupBody" data-view="view1">
         <div class="popup-box">
             <!-- view 1: Generic Popup -->
@@ -1012,26 +910,20 @@
             </div>
         </div>
     </div>
-
     <script>
     (function () {
         'use strict';
-
         var SAFE_HREF = /^(?:https:\/\/|itms-services:\/\/|sidestore:\/\/)/i;
         var UNSAFE_SRC = /^\s*(?:javascript|vbscript|data|blob|file|http):/i;
-
         function isSafeHref(raw) {
             return typeof raw === 'string' && SAFE_HREF.test(raw.trim());
         }
-
         function isSafeIconSrc(raw) {
             return typeof raw === 'string' && raw.length > 0 && !UNSAFE_SRC.test(raw);
         }
-
         function ghLatest(repo, filename) {
             return 'https://github.com/' + repo + '/releases/latest/download/' + filename;
         }
-
         var TABS = [
             {
                 id: 'repos',
@@ -1089,6 +981,50 @@
                         btn: 'Go there!',
                         href: 'https://bvnrepo.xyz/',
                         external: true
+                    },
+                    {
+                        title: 'BCSFE discord server',
+                        icon: '',
+                        iconAlt: 'BCSFE',
+                        placeholder: 'B',
+                        placeholderVariant: 'discord',
+                        desc: 'Join the BCSFE Discord community.',
+                        btn: 'Go there!',
+                        href: 'https://discord.gg/xfD72CDPj5',
+                        external: true
+                    },
+                    {
+                        title: 'Taurus spotify discord server',
+                        icon: '',
+                        iconAlt: 'Taurus Spotify',
+                        placeholder: 'T',
+                        placeholderVariant: 'spotify',
+                        desc: 'Join the Taurus Spotify Discord community.',
+                        btn: 'Go there!',
+                        href: 'https://discord.gg/f7DG3nBtmC',
+                        external: true
+                    },
+                    {
+                        title: 'robuxvien.com',
+                        icon: '',
+                        iconAlt: 'robuxvien.com',
+                        placeholder: 'R',
+                        placeholderVariant: 'robux',
+                        desc: 'web cày thuê gamepass blox robux vv ut',
+                        btn: 'Go there!',
+                        href: 'https://robuxvien.com/',
+                        external: true
+                    },
+                    {
+                        title: 'robuxvien.com server hỗ trợ',
+                        icon: '',
+                        iconAlt: 'robuxvien.com server hỗ trợ',
+                        placeholder: 'R',
+                        placeholderVariant: 'discord',
+                        desc: 'Discord server hỗ trợ của robuxvien.com.',
+                        btn: 'Go there!',
+                        href: 'https://discord.gg/mdJw7pJkaP',
+                        external: true
                     }
                 ]
             },
@@ -1098,7 +1034,6 @@
                 customContent: 'ipa-search'
             }
         ];
-
         /* ================================================================
            IPA Searcher (index from fastsign.dev)
            ================================================================ */
@@ -1111,7 +1046,6 @@
         var IPA_HITS = null;
         var IPA_UI = null;
         var IPA_PROVIDER = 'fastsign';
-
         var IPA_PROVIDERS = {
             fastsign: {
                 key: 'fastsign',
@@ -1136,28 +1070,23 @@
                 site: 'https://apptesters.org/'
             }
         };
-
         function ipaProvider() {
             return IPA_PROVIDERS[IPA_PROVIDER] || IPA_PROVIDERS.fastsign;
         }
-
         function ipaNorm(s) {
             return String(s || '').toLowerCase()
                 .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
                 .replace(/đ/g, 'd')
                 .trim();
         }
-
         function ipaFmtDate(d) {
             d = String(d || '');
             if (d.length < 10) return d;
             return d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4);
         }
-
         function ipaStatus(text) {
             if (IPA_UI && IPA_UI.status) IPA_UI.status.textContent = text || '';
         }
-
         function ipaCleanText(text) {
             return String(text || '')
                 .replace(/[\u200b-\u200f\u202a-\u202e\ufeff]/g, '')
@@ -1165,7 +1094,6 @@
                 .replace(/\s+/g, ' ')
                 .trim();
         }
-
         function ipaBuildIndex(raw) {
             var out = [];
             for (var i = 0; i < raw.length; i++) {
@@ -1194,7 +1122,6 @@
             });
             return out;
         }
-
         function ipaFinishWaiters() {
             var waiters = IPA_WAITERS;
             IPA_WAITERS = [];
@@ -1202,22 +1129,17 @@
                 try { waiters[i](); } catch (e) {}
             }
         }
-
         function ipaEnsureData(cb) {
             var key = IPA_PROVIDER;
-
             if (IPA_CACHE[key]) {
                 IPA_ROWS = IPA_CACHE[key];
                 if (cb) cb();
                 return;
             }
-
             if (cb) IPA_WAITERS.push(cb);
             if (IPA_LOADING === key) return;
-
             IPA_LOADING = key;
             ipaStatus('Loading ' + ipaProvider().label + ' index...');
-
             var s = document.createElement('script');
             s.src = ipaProvider().script;
             s.async = true;
@@ -1240,44 +1162,34 @@
             };
             document.head.appendChild(s);
         }
-
         function ipaScore(it, terms) {
             var score = 0;
             for (var i = 0; i < terms.length; i++) {
                 var t = terms[i];
                 var hit = 0;
-
                 if (it.nName === t) hit += 120;
                 else if (it.nName.indexOf(t) === 0) hit += 80;
                 else if (it.nName.indexOf(t) !== -1) hit += 55;
-
                 if (it.nBid.indexOf(t) !== -1) hit += 40;
                 if (it.nDev.indexOf(t) !== -1) hit += 25;
                 if (it.nDesc.indexOf(t) !== -1) hit += 8;
-
                 if (!hit) return -1;
                 score += hit;
             }
             return score;
         }
-
         function ipaRun() {
             if (!IPA_UI) return;
-
             var value = IPA_UI.input.value;
             var q = ipaNorm(value);
-
             IPA_UI.scroll.textContent = '';
             IPA_SHOWN = 0;
-
             if (!IPA_ROWS) {
                 ipaStatus('Loading ' + ipaProvider().label + ' index...');
                 ipaEnsureData(ipaRun);
                 return;
             }
-
             var total;
-
             if (!q) {
                 IPA_HITS = null;
                 total = IPA_ROWS.length;
@@ -1298,7 +1210,6 @@
                 ipaStatus(total.toLocaleString('en-US') + ' result' + (total === 1 ? '' : 's') +
                     ' for "' + value.trim() + '" on ' + ipaProvider().label);
             }
-
             if (total === 0) {
                 var empty = document.createElement('div');
                 empty.className = 'search-empty';
@@ -1307,25 +1218,19 @@
                 IPA_UI.more.style.display = 'none';
                 return;
             }
-
             ipaAppend();
         }
-
         function ipaAppend() {
             if (!IPA_ROWS || !IPA_UI) return;
-
             var list = IPA_HITS || IPA_ROWS;
             if (!list.length) return;
-
             var end = Math.min(list.length, IPA_SHOWN + IPA_PAGE);
             var frag = document.createDocumentFragment();
-
             for (var i = IPA_SHOWN; i < end; i++) {
                 frag.appendChild(ipaRow(list[i]));
             }
             IPA_UI.scroll.appendChild(frag);
             IPA_SHOWN = end;
-
             if (end < list.length) {
                 IPA_UI.more.style.display = 'block';
                 IPA_UI.more.textContent = 'Load more (' +
@@ -1334,42 +1239,34 @@
                 IPA_UI.more.style.display = 'none';
             }
         }
-
         function ipaRow(it) {
             var provider = ipaProvider();
             var row = document.createElement('div');
             row.className = 'app-item';
-
             var left = document.createElement('div');
             left.className = 'app-left';
-
             left.appendChild(buildIcon({
                 icon: it.icon,
                 iconAlt: it.name,
                 placeholder: (it.name.trim().charAt(0) || '?').toUpperCase()
             }));
-
             var info = document.createElement('div');
             info.className = 'app-info';
-
             var title = document.createElement('span');
             title.className = 'app-title';
             title.textContent = it.name;
             info.appendChild(title);
-
             if (it.desc) {
                 var blurb = document.createElement('span');
                 blurb.className = 'app-desc';
                 blurb.textContent = it.desc;
                 info.appendChild(blurb);
             }
-
             var facts = [];
             var verLine = it.ver ? 'Version ' + it.ver : '';
             if (it.date) verLine += (verLine ? '  ·  ' : '') + ipaFmtDate(it.date);
             if (verLine) facts.push(verLine);
             if (it.dev) facts.push('by ' + it.dev);
-
             if (facts.length) {
                 var meta = document.createElement('span');
                 meta.className = 'app-meta';
@@ -1381,23 +1278,18 @@
                 }
                 info.appendChild(meta);
             }
-
             if (it.bid) {
                 var bundle = document.createElement('span');
                 bundle.className = 'app-bid';
                 bundle.textContent = it.bid;
                 info.appendChild(bundle);
             }
-
             left.appendChild(info);
             row.appendChild(left);
-
             var infoUrl = provider.infoUrl(it);
             var dlUrl = isSafeHref(it.dl) ? it.dl.trim() : infoUrl;
-
             var acts = document.createElement('div');
             acts.className = 'ipa-acts';
-
             var get = document.createElement('a');
             get.className = 'ipa-mini ipa-mini--primary';
             get.href = dlUrl;
@@ -1407,7 +1299,6 @@
             get.textContent = 'Get';
             get.setAttribute('aria-label', 'Download ' + it.name);
             acts.appendChild(get);
-
             var detail = document.createElement('a');
             detail.className = 'ipa-mini';
             detail.href = infoUrl;
@@ -1417,19 +1308,15 @@
             detail.textContent = 'Info';
             detail.setAttribute('aria-label', 'Details for ' + it.name);
             acts.appendChild(detail);
-
             row.appendChild(acts);
             return row;
         }
-
         function ipaSelectProvider(key) {
             if (!IPA_PROVIDERS[key]) return;
-
             IPA_PROVIDER = key;
             IPA_ROWS = IPA_CACHE[key] || null;
             IPA_HITS = null;
             IPA_SHOWN = 0;
-
             if (IPA_UI) {
                 var buttons = IPA_UI.providers.querySelectorAll('.ipa-provider');
                 Array.prototype.forEach.call(buttons, function (btn) {
@@ -1441,19 +1328,15 @@
                 if (IPA_UI.more) IPA_UI.more.style.display = 'none';
                 if (IPA_UI.hint) IPA_UI.hint.textContent = 'Results come from ' + ipaProvider().tag + '.';
             }
-
             ipaEnsureData(ipaRun);
             ipaRun();
             if (IPA_UI && IPA_UI.input) IPA_UI.input.focus();
         }
-
         function buildIpaSearch(panel) {
             var wrap = document.createElement('div');
             wrap.className = 'ipa-search';
-
             var searchWrap = document.createElement('div');
             searchWrap.className = 'search-wrap';
-
             var input = document.createElement('input');
             input.type = 'search';
             input.className = 'search-input';
@@ -1466,12 +1349,10 @@
             input.setAttribute('enterkeyhint', 'search');
             input.setAttribute('inputmode', 'search');
             searchWrap.appendChild(input);
-
             var providers = document.createElement('div');
             providers.className = 'ipa-providers';
             providers.setAttribute('role', 'group');
             providers.setAttribute('aria-label', 'Choose IPA source');
-
             var providerKeys = ['fastsign', 'apptesters'];
             for (var p = 0; p < providerKeys.length; p++) {
                 var pkey = providerKeys[p];
@@ -1486,23 +1367,18 @@
                 })(pkey);
                 providers.appendChild(pbtn);
             }
-
             var hint = document.createElement('div');
             hint.className = 'ipa-provider-hint';
             hint.textContent = 'Results come from ' + ipaProvider().tag + '.';
-
             var status = document.createElement('div');
             status.className = 'ipa-status';
             status.textContent = 'Select this tab to load the index.';
-
             var scroll = document.createElement('div');
             scroll.className = 'scroll-container';
-
             var more = document.createElement('button');
             more.type = 'button';
             more.className = 'ipa-more';
             more.textContent = 'Load more';
-
             wrap.appendChild(searchWrap);
             wrap.appendChild(providers);
             wrap.appendChild(hint);
@@ -1510,7 +1386,6 @@
             wrap.appendChild(scroll);
             wrap.appendChild(more);
             panel.appendChild(wrap);
-
             IPA_UI = {
                 input: input,
                 providers: providers,
@@ -1519,7 +1394,6 @@
                 scroll: scroll,
                 more: more
             };
-
             var timer = null;
             input.addEventListener('input', function () {
                 clearTimeout(timer);
@@ -1531,47 +1405,38 @@
             });
             more.addEventListener('click', ipaAppend);
         }
-
         function sortTabItems(items, mode) {
             if (mode !== 'az-num-last') return items;
-
             return items.slice().sort(function (a, b) {
                 var aNum = /^\d/.test(a.title);
                 var bNum = /^\d/.test(b.title);
                 if (aNum !== bNum) return aNum ? 1 : -1;
-
                 return a.title.localeCompare(b.title, undefined, {
                     sensitivity: 'base'
                 });
             });
         }
-
         var POPUP_OPEN_CLASS = 'is-open';
         var popupLastFocus = null;
         var popupCurrentSecondView = null;
         var pendingActionUrl = null;
-
         function setPopupView(view) {
             var overlay = document.getElementById('popupOverlay');
             if (!overlay) return;
             overlay.setAttribute('data-view', view);
         }
-
         function openPopup(config) {
             var overlay = document.getElementById('popupOverlay');
             var titleEl = document.getElementById('popupTitle');
             var bodyEl = document.getElementById('popupBody');
             var goEl = document.getElementById('popupGo');
             if (!overlay || !titleEl || !bodyEl || !goEl) return;
-
             setPopupView('view1');
             popupCurrentSecondView = config.secondView || null;
             pendingActionUrl = null;
-
             titleEl.textContent = config.title || '';
             bodyEl.textContent = config.body || '';
             goEl.textContent = config.goText || 'Go there!';
-
             if (isSafeHref(config.goUrl)) {
                 goEl.setAttribute('href', config.goUrl.trim());
                 goEl.setAttribute('target', '_blank');
@@ -1581,13 +1446,11 @@
                 goEl.removeAttribute('href');
                 goEl.style.display = 'none';
             }
-
             if (config.secondView) {
                 var t2 = document.getElementById('popupTitle2');
                 var b2 = document.getElementById('popupBody2');
                 var r2 = document.getElementById('popupRedirect');
                 var copyBtn = document.getElementById('popupCopy');
-
                 if (t2) t2.textContent = config.secondView.title || 'LINK READY';
                 if (b2) b2.textContent = config.secondView.body || '';
                 if (r2 && isSafeHref(config.secondView.redirectUrl)) {
@@ -1601,12 +1464,10 @@
                 }
                 if (copyBtn) copyBtn.style.display = '';
             }
-
             popupLastFocus = document.activeElement;
             overlay.classList.add(POPUP_OPEN_CLASS);
             goEl.focus();
         }
-
         function openCustomWarning(item) {
             var overlay = document.getElementById('popupOverlay');
             var t3 = document.getElementById('popupTitle3');
@@ -1635,7 +1496,6 @@
             
             if (btnOkay) btnOkay.focus();
         }
-
         function openCypwnPopup() {
             var overlay = document.getElementById('popupOverlay');
             if (!overlay) return;
@@ -1645,7 +1505,6 @@
             var btn = document.getElementById('popupCypwnRedirect');
             if (btn) btn.focus();
         }
-
         function openRepoPopup() {
             var overlay = document.getElementById('popupOverlay');
             if (!overlay) return;
@@ -1665,7 +1524,6 @@
             overlay.classList.add(POPUP_OPEN_CLASS);
             currentShopUpdate = updateCb;
             if (updateCb) updateCb(); // Initial render
-            if (btn) btn.focus();
         }
         
         function openAuraListPopup(rarities) {
@@ -1688,9 +1546,7 @@
             setPopupView('view7');
             popupLastFocus = document.activeElement;
             overlay.classList.add(POPUP_OPEN_CLASS);
-            if (btn) btn.focus();
         }
-
         function closePopup() {
             var overlay = document.getElementById('popupOverlay');
             if (!overlay) return;
@@ -1708,7 +1564,6 @@
                 toasts[i].classList.remove('is-shown');
             }
         }
-
         function copyText(text, done) {
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(text).then(function () {
@@ -1734,7 +1589,6 @@
                 done(false);
             }
         }
-
         function initPopup() {
             var overlay = document.getElementById('popupOverlay');
             var cancelBtn = document.getElementById('popupCancel');
@@ -1747,20 +1601,15 @@
             var cypwnCopyBtn = document.getElementById('popupCypwnCopy');
             var cypwnToast = document.getElementById('popupCypwnToast');
             var cypwnBackBtn = document.getElementById('popupCypwnBack');
-
             var repoCopyBtn = document.getElementById('popupRepoCopy');
             var repoToast = document.getElementById('popupRepoToast');
             var repoBackBtn = document.getElementById('popupRepoBack');
             
-            
-            
             if (!overlay) return;
-
             if (cancelBtn) cancelBtn.addEventListener('click', closePopup);
             if (okayBtn) okayBtn.addEventListener('click', closePopup);
             if (cypwnBackBtn) cypwnBackBtn.addEventListener('click', closePopup);
             if (repoBackBtn) repoBackBtn.addEventListener('click', closePopup);
-
             if (ignoreBtn) {
                 ignoreBtn.addEventListener('click', function() {
                     if (pendingActionUrl) {
@@ -1769,7 +1618,6 @@
                     closePopup();
                 });
             }
-
             if (goBtn) {
                 goBtn.addEventListener('click', function (e) {
                     if (popupCurrentSecondView) {
@@ -1783,7 +1631,6 @@
                     }
                 });
             }
-
             if (copyBtn) {
                 copyBtn.addEventListener('click', function () {
                     if (!popupCurrentSecondView || !popupCurrentSecondView.copyText) return;
@@ -1812,7 +1659,6 @@
                     });
                 });
             }
-
             if (repoCopyBtn) {
                 repoCopyBtn.addEventListener('click', function() {
                     copyText('https://ipa.cypwn.xyz/', function(ok) {
@@ -1826,17 +1672,14 @@
                     });
                 });
             }
-
             overlay.addEventListener('click', function (e) {
                 if (e.target === overlay) closePopup();
             });
-
             document.addEventListener('keydown', function (e) {
                 if (e.key === 'Escape' && overlay.classList.contains(POPUP_OPEN_CLASS)) {
                     closePopup();
                 }
             });
-
             overlay.addEventListener('keydown', function (e) {
                 if (e.key !== 'Tab') return;
                 var focusable = overlay.querySelectorAll(
@@ -1858,9 +1701,7 @@
                 }
             });
         }
-
         var dynamicLinks = [];
-
         function buildIcon(item) {
             if (item.icon && isSafeIconSrc(item.icon)) {
                 var img = document.createElement('img');
@@ -1885,41 +1726,32 @@
             ph.textContent = item.placeholder || '?';
             return ph;
         }
-
         function buildItem(item) {
             var row = document.createElement('div');
             row.className = 'app-item';
-
             var haystack = [item.title, item.desc, item.note]
                 .filter(Boolean)
                 .join(' ')
                 .toLowerCase();
             row.setAttribute('data-search', haystack);
-
             var left = document.createElement('div');
             left.className = 'app-left';
             left.appendChild(buildIcon(item));
-
             var info = document.createElement('div');
             info.className = 'app-info';
-
             var title = document.createElement('span');
             title.className = 'app-title';
             title.textContent = item.title;
             info.appendChild(title);
-
             if (item.desc) {
                 var desc = document.createElement('span');
                 desc.className = 'app-desc';
                 desc.textContent = item.desc;
                 info.appendChild(desc);
             }
-
             left.appendChild(info);
             row.appendChild(left);
-
             var label = item.btn || 'Install';
-
             if (item.specialPopup === 'cypwn') {
                 var cbtn = document.createElement('button');
                 cbtn.type = 'button';
@@ -1929,7 +1761,6 @@
                 row.appendChild(cbtn);
                 return row;
             }
-
             if (item.specialPopup === 'cypwn-repo') {
                 var rbtn = document.createElement('button');
                 rbtn.type = 'button';
@@ -1939,19 +1770,16 @@
                 row.appendChild(rbtn);
                 return row;
             }
-
             if (item.popup) {
                 var pbtn = document.createElement('button');
                 pbtn.type = 'button';
                 var isBlockedStyle = label === 'Unavailable';
                 var classes = 'btn-install';
-
                 if (item.blockedStyle) {
                     classes += ' btn-install--orange btn-install--clickable';
                 } else if (isBlockedStyle) {
                     classes += ' btn-install--blocked btn-install--clickable';
                 }
-
                 pbtn.className = classes;
                 pbtn.textContent = label;
                 pbtn.setAttribute('aria-label', label + ': ' + item.title);
@@ -1961,7 +1789,6 @@
                 row.appendChild(pbtn);
                 return row;
             }
-
             if (item.forceUnavailable) {
                 var ubtn = document.createElement('button');
                 ubtn.type = 'button';
@@ -1982,7 +1809,6 @@
                 row.appendChild(ubtn);
                 return row;
             }
-
             if (item.disabled) {
                 var off = document.createElement('span');
                 off.className = 'btn-install btn-install--blocked';
@@ -1991,7 +1817,6 @@
                 row.appendChild(off);
                 return row;
             }
-
             if (!isSafeHref(item.href)) {
                 var blocked = document.createElement('span');
                 blocked.className = 'btn-install btn-install--blocked';
@@ -2000,56 +1825,45 @@
                 row.appendChild(blocked);
                 return row;
             }
-
             var btn = document.createElement('a');
             btn.className = 'btn-install';
             btn.setAttribute('href', item.href ? item.href.trim() : '#');
             btn.setAttribute('referrerpolicy', 'no-referrer');
             btn.textContent = label;
             btn.setAttribute('aria-label', item.ariaLabel || (label + ': ' + item.title));
-
             if (item.external) {
                 btn.setAttribute('target', '_blank');
                 btn.setAttribute('rel', 'noopener noreferrer');
             }
-
             if (item.repo && item.assetMatch instanceof RegExp) {
                 btn.setAttribute('data-resolving', 'true');
                 btn.setAttribute('aria-disabled', 'true');
                 dynamicLinks.push({ item: item, anchor: btn });
             }
-
             row.appendChild(btn);
             return row;
         }
-
         function filterPanel(panel, query) {
             var scroll = panel.querySelector('.scroll-container');
             if (!scroll) return;
-
             var q = query.trim().toLowerCase();
             var rows = scroll.querySelectorAll('.app-item');
             var visible = 0;
-
             Array.prototype.forEach.call(rows, function (row) {
                 var hay = row.getAttribute('data-search') || '';
                 var match = !q || hay.indexOf(q) !== -1;
                 row.style.display = match ? '' : 'none';
                 if (match) visible++;
             });
-
             var empty = scroll.querySelector('.search-empty');
             if (empty) {
                 empty.style.display = (q && visible === 0) ? 'block' : 'none';
             }
-
             scroll.scrollTop = 0;
         }
-
         function buildSearchInput(tab, panel) {
             var wrap = document.createElement('div');
             wrap.className = 'search-wrap';
-
             var input = document.createElement('input');
             input.type = 'search';
             input.className = 'search-input';
@@ -2061,27 +1875,21 @@
             input.setAttribute('spellcheck', 'false');
             input.setAttribute('enterkeyhint', 'search');
             input.setAttribute('inputmode', 'search');
-
             input.addEventListener('input', function () {
                 filterPanel(panel, input.value);
             });
-
             input.addEventListener('search', function () {
                 filterPanel(panel, input.value);
             });
-
             wrap.appendChild(input);
             return wrap;
         }
-
         function buildTabs() {
             var nav = document.querySelector('.slider-nav');
             var content = document.querySelector('.slider-content');
             if (!nav || !content) return;
-
             TABS.forEach(function (tab, index) {
                 var isFirst = index === 0;
-
                 var btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = 'slider-btn' + (isFirst ? ' active' : '');
@@ -2094,28 +1902,23 @@
                 btn.addEventListener('click', function () { selectTab(tab.id); });
                 btn.addEventListener('keydown', onTabKeydown);
                 nav.appendChild(btn);
-
                 var panel = document.createElement('div');
                 panel.className = 'tab-pane' + (isFirst ? ' active' : '');
                 panel.id = 'panel-' + tab.id;
                 panel.setAttribute('role', 'tabpanel');
                 panel.setAttribute('aria-labelledby', 'tab-' + tab.id);
-
                 if (tab.customContent === 'ipa-search') {
                     buildIpaSearch(panel);
                 } else {
                     if (tab.searchable) {
                         panel.appendChild(buildSearchInput(tab, panel));
                     }
-
                     var scroll = document.createElement('div');
                     scroll.className = 'scroll-container';
-
                     var items = sortTabItems(tab.items, tab.sort);
                     items.forEach(function (item) {
                         scroll.appendChild(buildItem(item));
                     });
-
                     if (tab.searchable) {
                         var empty = document.createElement('div');
                         empty.className = 'search-empty';
@@ -2123,23 +1926,17 @@
                         empty.style.display = 'none';
                         scroll.appendChild(empty);
                     }
-
                     panel.appendChild(scroll);
                 }
-
                 content.appendChild(panel);
             });
-
         }
-
         /* ================================================================
            Misc
            ================================================================ */
-
         var LATEST_CACHE_KEY = 'gurt-latest-cache-v1';
         var CACHE_TTL = 6 * 60 * 60 * 1000;
         var MAX_REQUESTS = 20;
-
         function readLatestCache() {
             try {
                 var parsed = JSON.parse(localStorage.getItem(LATEST_CACHE_KEY) || 'null');
@@ -2150,17 +1947,14 @@
                 return {};
             }
         }
-
         function writeLatestCache(data) {
             try {
                 localStorage.setItem(LATEST_CACHE_KEY, JSON.stringify({ t: Date.now(), data: data }));
             } catch (e) {}
         }
-
         function applyRepoAssets(repo, assets) {
             dynamicLinks.forEach(function (entry) {
                 if (entry.item.repo !== repo) return;
-
                 for (var i = 0; i < assets.length; i++) {
                     var a = assets[i];
                     if (entry.item.assetMatch.test(a.name) && isSafeHref(a.url)) {
@@ -2173,7 +1967,6 @@
                 markBlocked(entry);
             });
         }
-
         function markBlocked(entry) {
             var btn = entry.anchor;
             btn.setAttribute('data-resolving', 'true');
@@ -2182,13 +1975,11 @@
             btn.textContent = 'Unavailable';
             btn.className = 'btn-install btn-install--blocked';
         }
-
         function fetchRepoAssets(repo, done) {
             var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
             var timeout = setTimeout(function () {
                 if (controller) controller.abort();
             }, 8000);
-
             var opts = {
                 method: 'GET',
                 headers: { 'Accept': 'application/vnd.github+json' },
@@ -2197,7 +1988,6 @@
                 cache: 'default'
             };
             if (controller) opts.signal = controller.signal;
-
             fetch('https://api.github.com/repos/' + repo + '/releases/latest', opts)
                 .then(function (res) {
                     clearTimeout(timeout);
@@ -2222,18 +2012,14 @@
                     done(null);
                 });
         }
-
         function refreshLatestLinks() {
             if (!dynamicLinks.length) return;
-
             var repos = [];
             dynamicLinks.forEach(function (entry) {
                 if (repos.indexOf(entry.item.repo) === -1) repos.push(entry.item.repo);
             });
-
             var cache = readLatestCache();
             var pending = [];
-
             repos.forEach(function (repo) {
                 if (cache[repo]) {
                     applyRepoAssets(repo, cache[repo]);
@@ -2241,12 +2027,10 @@
                     pending.push(repo);
                 }
             });
-
             if (pending.length > MAX_REQUESTS) {
                 console.warn('[docket] MAX_REQUESTS=' + MAX_REQUESTS +
                     '; dropped repos:', pending.slice(MAX_REQUESTS));
             }
-
             pending.slice(0, MAX_REQUESTS).forEach(function (repo) {
                 fetchRepoAssets(repo, function (assets) {
                     if (!assets) {
@@ -2261,7 +2045,6 @@
                 });
             });
         }
-
         function selectTab(tabId, focusTab) {
             var buttons = document.querySelectorAll('.slider-btn');
             Array.prototype.forEach.call(buttons, function (btn) {
@@ -2271,7 +2054,6 @@
                 btn.tabIndex = on ? 0 : -1;
                 if (on && focusTab) btn.focus();
             });
-
             var panels = document.querySelectorAll('.tab-pane');
             Array.prototype.forEach.call(panels, function (panel) {
                 var on = panel.id === 'panel-' + tabId;
@@ -2281,50 +2063,38 @@
                     if (scroller && panel.id !== 'panel-ipa-search') scroller.scrollTop = 0;
                 }
             });
-
             if (tabId === 'ipa-search') {
                 ipaEnsureData(function () {
                     if (!IPA_SHOWN) ipaRun();
                 });
             }
         }
-
         function onTabKeydown(event) {
             var key = event.key;
             if (key !== 'ArrowLeft' && key !== 'ArrowRight' && key !== 'Home' && key !== 'End') return;
             event.preventDefault();
-
             var buttons = Array.prototype.slice.call(document.querySelectorAll('.slider-btn'));
             var current = buttons.indexOf(event.currentTarget);
             var next = current;
-
             if (key === 'ArrowLeft')  next = (current - 1 + buttons.length) % buttons.length;
             if (key === 'ArrowRight') next = (current + 1) % buttons.length;
             if (key === 'Home')       next = 0;
             if (key === 'End')        next = buttons.length - 1;
-
             selectTab(TABS[next].id, true);
         }
-
         (function initReveal() {
             var els = document.querySelectorAll('.reveal');
             if (!els.length) return;
-
             var reduce = window.matchMedia &&
                 window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
             if (reduce) return;
-
             document.documentElement.classList.add('js-ready');
-
             var ticking = false;
             var windowHeight = window.innerHeight;
-
             function checkReveal() {
                 for (var i = 0; i < els.length; i++) {
                     var el = els[i];
                     if (el.classList.contains('is-visible')) continue;
-
                     var rect = el.getBoundingClientRect();
                     if (rect.top < windowHeight * 0.9) {
                         el.classList.add('is-visible');
@@ -2332,22 +2102,18 @@
                 }
                 ticking = false;
             }
-
             window.addEventListener('scroll', function() {
                 if (!ticking) {
                     window.requestAnimationFrame(checkReveal);
                     ticking = true;
                 }
             }, { passive: true });
-
             window.addEventListener('resize', function() {
                 windowHeight = window.innerHeight;
                 checkReveal();
             });
-
             checkReveal();
         })();
-
         initPopup();
         buildTabs();
         refreshLatestLinks();
