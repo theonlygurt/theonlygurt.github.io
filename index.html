@@ -5,7 +5,7 @@
 
     <meta http-equiv="Content-Security-Policy"
           content="default-src 'self';
-                   img-src 'self' https://github.com https://raw.githubusercontent.com https://avatars.githubusercontent.com data:;
+                   img-src 'self' https: data:;
                    style-src 'self' 'unsafe-inline';
                    script-src 'self' 'unsafe-inline';
                    connect-src 'self' https://api.github.com;
@@ -95,16 +95,11 @@
         .btn:focus-visible,
         .btn-install:focus-visible,
         .slider-btn:focus-visible,
-        .game-select:focus-visible,
         .avatar-link:focus-visible,
         .search-input:focus-visible,
         .popup-btn:focus-visible,
-        .ms-cell:focus-visible,
-        .snake-dpad:focus-visible,
-        .rng-btn:focus-visible,
-        .rng-inv-sell:focus-visible,
-        .shop-buy-btn:focus-visible,
-        .backup-input:focus-visible {
+        .ipa-mini:focus-visible,
+        .ipa-more:focus-visible {
             outline: 2px solid #58a6ff;
             outline-offset: 2px;
         }
@@ -561,593 +556,118 @@
 
         .contributions-section .note-list li { font-size: 0.8rem; }
 
-        /* ---- Mini-game Container & Select ---- */
-        .game-wrapper {
+        /* ---- IPA Searcher ---- */
+        .ipa-search { width: 100%; }
+
+        .ipa-status {
+            color: #8b949e;
+            font-size: 0.72rem;
+            line-height: 1.4;
+            text-align: left;
+            margin-bottom: 8px;
+            min-height: 1em;
+        }
+
+        .ipa-search .scroll-container { max-height: 62vh; }
+
+        .ipa-search .app-item { padding: 10px 12px; }
+
+        .ipa-search .app-icon,
+        .ipa-search .app-icon-placeholder {
+            width: 40px;
+            height: 40px;
+        }
+
+        .ipa-search .app-title {
+            font-size: 0.88rem;
+            line-height: 1.3;
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+        .ipa-search .app-desc {
+            font-size: 0.7rem;
+            color: #8b949e;
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+        .ipa-search .app-meta {
+            font-size: 0.66rem;
+            color: #6e7681;
+        }
+
+        .ipa-acts {
             display: flex;
             flex-direction: column;
-            width: 100%;
+            gap: 6px;
+            flex-shrink: 0;
+            width: 72px;
         }
 
-        .game-select-wrapper {
+        .ipa-mini,
+        a.ipa-mini:link,
+        a.ipa-mini:visited,
+        a.ipa-mini:active {
+            display: block;
             width: 100%;
-            margin-bottom: 16px;
-        }
-
-        .game-select {
-            width: 100%;
-            background-color: rgba(13, 17, 23, 0.4);
-            border: 1px solid rgba(48, 54, 61, 0.5);
+            box-sizing: border-box;
+            text-align: center;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 6px 4px;
+            border: 1px solid rgba(48, 54, 61, 0.6);
+            background-color: rgba(33, 38, 45, 0.4);
             color: #ffffff !important;
             -webkit-text-fill-color: #ffffff !important;
-            padding: 12px;
-            font-family: inherit;
-            font-size: 0.9rem;
-            font-weight: 600;
-            border-radius: 0px;
-            -webkit-appearance: none;
-            -moz-appearance: none;
-            appearance: none;
-            cursor: pointer;
-            outline: none;
-            text-align: center;
-            transition: all 0.2s;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                        color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
-        .game-select:focus {
-            border-color: #58a6ff;
-            background-color: rgba(22, 27, 34, 0.6);
+        .ipa-mini:hover,
+        .ipa-mini:focus {
+            background-color: rgba(48, 54, 61, 0.6);
+            color: #58a6ff !important;
+            -webkit-text-fill-color: #58a6ff !important;
         }
 
-        .game-pane {
+        .ipa-mini--primary,
+        a.ipa-mini--primary:link,
+        a.ipa-mini--primary:visited {
+            background-color: #1f6feb;
+            border-color: #1f6feb;
+        }
+
+        .ipa-mini--primary:hover,
+        .ipa-mini--primary:focus {
+            background-color: #388bfd;
+            border-color: #388bfd;
+            color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
+        }
+
+        .ipa-more {
             display: none;
             width: 100%;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .game-pane.active {
-            display: flex;
-        }
-
-        /* ---- Minesweeper CSS ---- */
-        .ms-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 10px 0;
-            width: 100%;
-        }
-
-        .ms-header {
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-            background: rgba(13, 17, 23, 0.4);
-            padding: 8px 12px;
-            border: 1px solid rgba(48, 54, 61, 0.4);
-        }
-
-        .ms-status {
-            font-size: 1.1rem;
-            font-weight: bold;
-            color: #ffffff;
-            letter-spacing: 1px;
-        }
-
-        .ms-flag-btn {
-            background: transparent;
-            border: 1px solid #8b949e;
-            color: #ffffff;
-            padding: 6px 12px;
-            font-size: 0.8rem;
-            cursor: pointer;
-            font-weight: bold;
-            transition: all 0.2s;
-        }
-
-        .ms-flag-btn.active {
-            background: #d29922;
-            border-color: #d29922;
-            color: #000;
-        }
-
-        .ms-board {
-            display: grid;
-            gap: 2px;
-            background: rgba(48, 54, 61, 0.4);
-            padding: 2px;
-            border: 2px solid #30363d;
-            user-select: none;
-            -webkit-user-select: none;
-        }
-
-        .ms-cell {
-            width: 32px;
-            height: 32px;
-            background-color: #21262d;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 1.1rem;
-            font-weight: bold;
-            cursor: pointer;
-            border-top: 2px solid #484f58;
-            border-left: 2px solid #484f58;
-            border-bottom: 2px solid #0d1117;
-            border-right: 2px solid #0d1117;
-            transition: background 0.1s;
-        }
-
-        .ms-cell:active {
-            background-color: #30363d;
-        }
-
-        .ms-cell.revealed {
-            background-color: rgba(13, 17, 23, 0.6);
-            border: 1px solid rgba(48, 54, 61, 0.2);
-            cursor: default;
-        }
-
-        .ms-cell.mine {
-            background-color: #da3633;
-            border: 1px solid #da3633;
-        }
-
-        .ms-cell.flag {
-            color: #d29922;
-        }
-
-        .ms-cell[data-num="1"] { color: #58a6ff; }
-        .ms-cell[data-num="2"] { color: #3fb950; }
-        .ms-cell[data-num="3"] { color: #f85149; }
-        .ms-cell[data-num="4"] { color: #6e40c9; }
-        .ms-cell[data-num="5"] { color: #d29922; }
-        .ms-cell[data-num="6"] { color: #39c5cf; }
-        .ms-cell[data-num="7"] { color: #ffffff; }
-        .ms-cell[data-num="8"] { color: #8b949e; }
-
-        /* ---- Snake CSS (Nokia Style) ---- */
-        .snake-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-        }
-
-        .snake-header {
-            width: 240px; /* Match board width exactly */
-            display: flex;
-            justify-content: space-between;
-            background: #435b3e;
-            color: #9bbc0f;
-            padding: 8px 12px;
-            font-family: monospace;
-            font-weight: bold;
-            font-size: 1rem;
-            border: 4px solid #2a3a26;
-            border-bottom: none;
-            box-sizing: border-box;
-        }
-
-        .snake-board-wrap {
-            background: #9bbc0f;
-            padding: 4px;
-            border: 4px solid #2a3a26;
-            position: relative;
-            width: 248px; 
-            height: 280px; 
-        }
-
-        .snake-board {
-            display: grid;
-            gap: 0; 
-            background: #9bbc0f;
-            width: 100%;
-            height: 100%;
-        }
-
-        .snake-cell {
-            width: 16px;
-            height: 16px;
-            background-color: #9bbc0f;
-            border-right: 1px solid rgba(15, 56, 15, 0.15);
-            border-bottom: 1px solid rgba(15, 56, 15, 0.15);
-            box-sizing: border-box;
-        }
-
-        .snake-body {
-            background-color: #0f380f;
-            border: none;
-        }
-
-        .snake-head {
-            background-color: #0f380f;
-            position: relative;
-            border: none;
-        }
-        .snake-head::after {
-            content: '';
-            position: absolute;
-            width: 4px; height: 4px;
-            background: #9bbc0f;
-            top: 4px; left: 4px;
-        }
-
-        .snake-food {
-            background-color: #0f380f;
-            border-radius: 50%;
-            transform: scale(0.8);
-            border: none;
-        }
-
-        .snake-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(155, 188, 15, 0.9);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            color: #0f380f;
-            font-family: monospace;
-            font-weight: bold;
-            text-align: center;
-            z-index: 10;
-        }
-
-        .snake-overlay h2 {
-            font-size: 1.5rem;
-            margin-bottom: 8px;
-            line-height: 1.1;
-        }
-
-        .snake-overlay p {
-            font-size: 0.85rem;
-            margin-bottom: 16px;
-            line-height: 1.3;
-            padding: 0 10px;
-        }
-
-        .snake-overlay button {
-            background: #0f380f;
-            color: #9bbc0f;
-            border: none;
-            padding: 8px 16px;
-            font-family: monospace;
-            font-weight: bold;
-            font-size: 1rem;
-            cursor: pointer;
-            text-transform: uppercase;
-        }
-
-        .snake-overlay button:hover {
-            background: #1e5c1e;
-        }
-
-        .snake-controls {
-            display: grid;
-            grid-template-columns: repeat(3, 52px);
-            grid-template-rows: repeat(2, 52px);
-            gap: 10px;
-            margin-top: 16px;
-        }
-
-        .snake-dpad {
-            background: #30363d;
-            border: none;
-            color: #ffffff;
-            font-size: 1.4rem;
-            border-radius: 8px;
-            cursor: pointer;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 4px 0 #1b1f23;
-            transition: transform 0.1s, box-shadow 0.1s;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-        }
-
-        .snake-dpad:active {
-            transform: translateY(4px);
-            box-shadow: 0 0 0 #1b1f23;
-        }
-
-        .snake-dpad.up { grid-column: 2; grid-row: 1; }
-        .snake-dpad.left { grid-column: 1; grid-row: 2; }
-        .snake-dpad.down { grid-column: 2; grid-row: 2; }
-        .snake-dpad.right { grid-column: 3; grid-row: 2; }
-
-        /* ---- Randomizer CSS ---- */
-        .rng-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-            padding: 10px 0;
-        }
-
-        .rng-display {
-            width: 100%;
-            height: 110px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            background: rgba(13, 17, 23, 0.5);
-            border: 1px solid rgba(48, 54, 61, 0.5);
-            margin-bottom: 12px;
-            position: relative;
-            overflow: hidden;
-            border-radius: 4px;
-        }
-
-        .rng-aura-name {
-            font-size: 1.5rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            text-align: center;
-            padding: 0 10px;
-            transition: all 0.3s ease;
-            z-index: 2;
-            line-height: 1.2;
-        }
-        
-        .rng-pity-text {
-            font-size: 0.75rem;
-            color: #e3b341;
-            margin-top: 6px;
-            font-weight: bold;
-            z-index: 2;
-            text-shadow: 0 0 5px rgba(227, 179, 65, 0.5);
-        }
-        
-        .rng-luck-text {
-            font-size: 0.75rem;
-            color: #3fb950;
-            margin-top: 4px;
-            font-weight: bold;
-            z-index: 2;
-            text-shadow: 0 0 5px rgba(63, 185, 80, 0.5);
-        }
-
-        .rng-stats {
-            display: flex;
-            justify-content: space-between;
-            width: 100%;
-            margin-bottom: 8px;
-            font-size: 0.9rem;
-            color: #c9d1d9;
-            background: rgba(13, 17, 23, 0.3);
-            padding: 8px 12px;
-            border: 1px solid rgba(48, 54, 61, 0.3);
-        }
-        
-        .rng-backup-actions {
-            display: flex;
-            width: 100%;
-            gap: 8px;
-            margin-bottom: 16px;
-        }
-
-        .rng-backup-btn {
-            flex: 1;
-            background: rgba(33, 38, 45, 0.6);
-            border: 1px solid rgba(48, 54, 61, 0.5);
-            color: #c9d1d9;
-            padding: 8px;
-            font-size: 0.75rem;
-            font-weight: bold;
-            border-radius: 4px;
-            cursor: pointer;
-            transition: all 0.2s;
-            text-transform: uppercase;
-        }
-        .rng-backup-btn:hover { background: rgba(48, 54, 61, 0.8); color: #fff; }
-
-        .rng-stat span {
-            font-weight: bold;
-            color: #ffffff;
-        }
-
-        .rng-buttons {
-            display: flex;
-            width: 100%;
-            gap: 12px;
-            margin-bottom: 16px;
-        }
-
-        .rng-btn {
-            flex: 1;
-            background-color: #238636;
-            color: #ffffff;
-            border: none;
-            padding: 12px;
-            font-size: 1rem;
-            font-weight: bold;
-            cursor: pointer;
-            border-radius: 4px;
-            box-shadow: 0 4px 0 #196c2e;
-            transition: all 0.1s;
-            user-select: none;
-            touch-action: manipulation;
-        }
-        
-        .rng-btn:active {
-            transform: translateY(4px);
-            box-shadow: 0 0 0 #196c2e;
-        }
-
-        .rng-btn.secondary {
-            background-color: #1f6feb;
-            box-shadow: 0 4px 0 #1656b8;
-        }
-        .rng-btn.secondary:active { box-shadow: 0 0 0 #1656b8; }
-        
-        .rng-btn.tiny {
-            padding: 8px;
-            font-size: 0.8rem;
-            box-shadow: 0 3px 0 #1656b8;
-        }
-        .rng-btn.tiny:active { box-shadow: 0 0 0 #1656b8; }
-
-        .rng-shop-actions {
-            display: flex;
-            width: 100%;
-            gap: 8px;
-            margin-bottom: 16px;
-        }
-
-        .rng-inventory {
-            width: 100%;
-            background: rgba(13, 17, 23, 0.4);
-            border: 1px solid rgba(48, 54, 61, 0.4);
-            max-height: 200px;
-            overflow-y: auto;
-            text-align: left;
-            padding: 8px;
-            font-size: 0.8rem;
-            color: #8b949e;
-        }
-        
-        .rng-inv-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid rgba(255,255,255,0.05);
-            padding: 6px 4px;
-            font-family: monospace;
-            touch-action: manipulation;
-        }
-        
-        .rng-inv-sell {
-            background: #da3633;
-            color: #fff;
-            border: none;
-            padding: 4px 8px;
-            font-size: 0.7rem;
-            border-radius: 2px;
-            cursor: pointer;
-            font-weight: bold;
-            touch-action: manipulation;
-        }
-        .rng-inv-sell:hover { background: #f85149; }
-
-        /* Rarity Effects */
-        .shake { animation: shake 0.4s cubic-bezier(.36,.07,.19,.97) both; }
-        @keyframes shake {
-            10%, 90% { transform: translate3d(-1px, 0, 0); }
-            20%, 80% { transform: translate3d(2px, 0, 0); }
-            30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
-            40%, 60% { transform: translate3d(4px, 0, 0); }
-        }
-
-        .glow-common { text-shadow: 0 0 5px rgba(255,255,255,0.2); color: #ffffff; }
-        .glow-uncommon { text-shadow: 0 0 10px rgba(63,185,80,0.5); color: #3fb950; }
-        .glow-good { text-shadow: 0 0 12px rgba(88,166,255,0.6); color: #58a6ff; }
-        .glow-natural { text-shadow: 0 0 14px rgba(210,153,34,0.6); color: #d29922; }
-        .glow-rare { text-shadow: 0 0 15px rgba(31,111,235,0.8); color: #1f6feb; }
-        .glow-divine { text-shadow: 0 0 18px rgba(163,113,247,0.8); color: #a371f7; }
-        .glow-exotic { text-shadow: 0 0 20px rgba(248,81,73,0.8); color: #f85149; }
-        .glow-mythic { text-shadow: 0 0 25px #ffffff, 0 0 15px #e3b341; color: #e3b341; font-size: 1.8rem; }
-        .glow-legendary { text-shadow: 0 0 30px #ffffff, 0 0 20px #ff00ff; color: #ff00ff; font-size: 1.9rem; animation: pulse 1.5s infinite; }
-        .glow-celestial { text-shadow: 0 0 30px #fff, 0 0 20px #00ffff; color: #00ffff; font-size: 1.9rem; }
-        .glow-ethereal { text-shadow: 0 0 30px #fff, 0 0 20px #a8ffb2; color: #a8ffb2; font-size: 1.9rem; }
-        .glow-glitched { text-shadow: 2px 0 0 #ff00ff, -2px 0 0 #00ffff; color: #ffffff; font-size: 1.9rem; }
-        .glow-chromatic { text-shadow: 0 0 20px #ff0000, 0 0 20px #00ff00, 0 0 20px #0000ff; color: #ffffff; font-size: 1.9rem; }
-        .glow-starlight { text-shadow: 0 0 30px #fff, 0 0 20px #ffd700; color: #ffd700; font-size: 1.9rem; }
-        .glow-corrupted { text-shadow: 0 0 30px #fff, 0 0 20px #8b0000; color: #8b0000; font-size: 1.9rem; }
-        .glow-abyssal { text-shadow: 0 0 30px #fff, 0 0 20px #00008b; color: #00008b; font-size: 1.9rem; }
-        .glow-timeless { text-shadow: 0 0 30px #fff, 0 0 20px #c0c0c0; color: #c0c0c0; font-size: 1.9rem; }
-        .glow-genesis { text-shadow: 0 0 30px #fff, 0 0 20px #00ff00; color: #00ff00; font-size: 1.9rem; }
-        .glow-omnipotent { text-shadow: 0 0 30px #fff, 0 0 20px #ffffff; color: #ffffff; font-size: 2rem; font-weight: 900; animation: pulse 1s infinite; }
-        .glow-transcendent { text-shadow: 0 0 40px #fff, 0 0 30px #ff00ff, 0 0 20px #00ffff; color: #fff; font-size: 2.1rem; font-weight: 900; animation: pulse 0.5s infinite; }
-
-        @keyframes pulse {
-            0% { transform: scale(1); opacity: 0.9; }
-            50% { transform: scale(1.05); opacity: 1; }
-            100% { transform: scale(1); opacity: 0.9; }
-        }
-
-        /* Aura List Modal */
-        .aura-list-container {
-            text-align: left;
-            max-height: 250px;
-            overflow-y: auto;
-            background: rgba(0,0,0,0.2);
-            padding: 10px;
-            border: 1px solid #30363d;
             margin-top: 10px;
-            font-family: monospace;
-            font-size: 0.85rem;
-        }
-        
-        .aura-list-item {
-            display: flex;
-            justify-content: space-between;
-            padding: 4px 0;
-            border-bottom: 1px solid rgba(255,255,255,0.05);
-        }
-
-        /* Shop Modal */
-        .shop-item {
-            display: flex;
-            flex-direction: column;
-            text-align: left;
-            background: rgba(13, 17, 23, 0.4);
-            border: 1px solid rgba(48, 54, 61, 0.5);
-            padding: 12px;
-            margin-bottom: 12px;
-            border-radius: 4px;
-        }
-        .shop-title {
-            color: #e3b341;
-            font-size: 1.1rem;
-            font-weight: bold;
-            margin-bottom: 4px;
-        }
-        .shop-desc {
-            color: #8b949e;
-            font-size: 0.8rem;
-            margin-bottom: 12px;
-        }
-        .shop-buy-btn {
-            background: #238636;
-            color: #fff;
-            border: none;
-            padding: 10px;
-            font-weight: bold;
-            font-size: 0.9rem;
+            padding: 9px 12px;
+            background-color: rgba(33, 38, 45, 0.4);
+            border: 1px solid rgba(48, 54, 61, 0.4);
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 600;
             cursor: pointer;
-            border-radius: 2px;
-            text-transform: uppercase;
-            transition: background 0.2s;
-        }
-        .shop-buy-btn:hover { background: #2ea043; }
-        .shop-buy-btn:disabled {
-            background: #21262d;
-            color: #6e7681;
-            cursor: not-allowed;
+            transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                        color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
-        /* Backup / Import Inputs */
-        .backup-input {
-            width: 100%;
-            background: rgba(13, 17, 23, 0.6);
-            border: 1px solid #30363d;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            padding: 12px;
-            font-family: monospace;
-            font-size: 0.8rem;
-            text-align: center;
-            border-radius: 4px;
-            margin-bottom: 12px;
-            word-break: break-all;
+        .ipa-more:hover,
+        .ipa-more:focus {
+            background-color: rgba(48, 54, 61, 0.6);
+            color: #58a6ff;
         }
 
         /* ---- popup ---- */
@@ -1273,123 +793,27 @@
         .popup-overlay[data-view="view1"] .popup-view2,
         .popup-overlay[data-view="view1"] .popup-view3,
         .popup-overlay[data-view="view1"] .popup-view4,
-        .popup-overlay[data-view="view1"] .popup-view5,
-        .popup-overlay[data-view="view1"] .popup-view6,
-        .popup-overlay[data-view="view1"] .popup-view7,
-        .popup-overlay[data-view="view1"] .popup-view8,
-        .popup-overlay[data-view="view1"] .popup-view9,
-        .popup-overlay[data-view="view1"] .popup-view10,
-        .popup-overlay[data-view="view1"] .popup-view11 { display: none; }
-        
+        .popup-overlay[data-view="view1"] .popup-view5 { display: none; }
+
         .popup-overlay[data-view="view2"] .popup-view1,
         .popup-overlay[data-view="view2"] .popup-view3,
         .popup-overlay[data-view="view2"] .popup-view4,
-        .popup-overlay[data-view="view2"] .popup-view5,
-        .popup-overlay[data-view="view2"] .popup-view6,
-        .popup-overlay[data-view="view2"] .popup-view7,
-        .popup-overlay[data-view="view2"] .popup-view8,
-        .popup-overlay[data-view="view2"] .popup-view9,
-        .popup-overlay[data-view="view2"] .popup-view10,
-        .popup-overlay[data-view="view2"] .popup-view11 { display: none; }
-        
+        .popup-overlay[data-view="view2"] .popup-view5 { display: none; }
+
         .popup-overlay[data-view="view3"] .popup-view1,
         .popup-overlay[data-view="view3"] .popup-view2,
         .popup-overlay[data-view="view3"] .popup-view4,
-        .popup-overlay[data-view="view3"] .popup-view5,
-        .popup-overlay[data-view="view3"] .popup-view6,
-        .popup-overlay[data-view="view3"] .popup-view7,
-        .popup-overlay[data-view="view3"] .popup-view8,
-        .popup-overlay[data-view="view3"] .popup-view9,
-        .popup-overlay[data-view="view3"] .popup-view10,
-        .popup-overlay[data-view="view3"] .popup-view11 { display: none; }
-        
+        .popup-overlay[data-view="view3"] .popup-view5 { display: none; }
+
         .popup-overlay[data-view="view4"] .popup-view1,
         .popup-overlay[data-view="view4"] .popup-view2,
         .popup-overlay[data-view="view4"] .popup-view3,
-        .popup-overlay[data-view="view4"] .popup-view5,
-        .popup-overlay[data-view="view4"] .popup-view6,
-        .popup-overlay[data-view="view4"] .popup-view7,
-        .popup-overlay[data-view="view4"] .popup-view8,
-        .popup-overlay[data-view="view4"] .popup-view9,
-        .popup-overlay[data-view="view4"] .popup-view10,
-        .popup-overlay[data-view="view4"] .popup-view11 { display: none; }
+        .popup-overlay[data-view="view4"] .popup-view5 { display: none; }
 
         .popup-overlay[data-view="view5"] .popup-view1,
         .popup-overlay[data-view="view5"] .popup-view2,
         .popup-overlay[data-view="view5"] .popup-view3,
-        .popup-overlay[data-view="view5"] .popup-view4,
-        .popup-overlay[data-view="view5"] .popup-view6,
-        .popup-overlay[data-view="view5"] .popup-view7,
-        .popup-overlay[data-view="view5"] .popup-view8,
-        .popup-overlay[data-view="view5"] .popup-view9,
-        .popup-overlay[data-view="view5"] .popup-view10,
-        .popup-overlay[data-view="view5"] .popup-view11 { display: none; }
-
-        .popup-overlay[data-view="view6"] .popup-view1,
-        .popup-overlay[data-view="view6"] .popup-view2,
-        .popup-overlay[data-view="view6"] .popup-view3,
-        .popup-overlay[data-view="view6"] .popup-view4,
-        .popup-overlay[data-view="view6"] .popup-view5,
-        .popup-overlay[data-view="view6"] .popup-view7,
-        .popup-overlay[data-view="view6"] .popup-view8,
-        .popup-overlay[data-view="view6"] .popup-view9,
-        .popup-overlay[data-view="view6"] .popup-view10,
-        .popup-overlay[data-view="view6"] .popup-view11 { display: none; }
-
-        .popup-overlay[data-view="view7"] .popup-view1,
-        .popup-overlay[data-view="view7"] .popup-view2,
-        .popup-overlay[data-view="view7"] .popup-view3,
-        .popup-overlay[data-view="view7"] .popup-view4,
-        .popup-overlay[data-view="view7"] .popup-view5,
-        .popup-overlay[data-view="view7"] .popup-view6,
-        .popup-overlay[data-view="view7"] .popup-view8,
-        .popup-overlay[data-view="view7"] .popup-view9,
-        .popup-overlay[data-view="view7"] .popup-view10,
-        .popup-overlay[data-view="view7"] .popup-view11 { display: none; }
-        
-        .popup-overlay[data-view="view8"] .popup-view1,
-        .popup-overlay[data-view="view8"] .popup-view2,
-        .popup-overlay[data-view="view8"] .popup-view3,
-        .popup-overlay[data-view="view8"] .popup-view4,
-        .popup-overlay[data-view="view8"] .popup-view5,
-        .popup-overlay[data-view="view8"] .popup-view6,
-        .popup-overlay[data-view="view8"] .popup-view7,
-        .popup-overlay[data-view="view8"] .popup-view9,
-        .popup-overlay[data-view="view8"] .popup-view10,
-        .popup-overlay[data-view="view8"] .popup-view11 { display: none; }
-
-        .popup-overlay[data-view="view9"] .popup-view1,
-        .popup-overlay[data-view="view9"] .popup-view2,
-        .popup-overlay[data-view="view9"] .popup-view3,
-        .popup-overlay[data-view="view9"] .popup-view4,
-        .popup-overlay[data-view="view9"] .popup-view5,
-        .popup-overlay[data-view="view9"] .popup-view6,
-        .popup-overlay[data-view="view9"] .popup-view7,
-        .popup-overlay[data-view="view9"] .popup-view8,
-        .popup-overlay[data-view="view9"] .popup-view10,
-        .popup-overlay[data-view="view9"] .popup-view11 { display: none; }
-
-        .popup-overlay[data-view="view10"] .popup-view1,
-        .popup-overlay[data-view="view10"] .popup-view2,
-        .popup-overlay[data-view="view10"] .popup-view3,
-        .popup-overlay[data-view="view10"] .popup-view4,
-        .popup-overlay[data-view="view10"] .popup-view5,
-        .popup-overlay[data-view="view10"] .popup-view6,
-        .popup-overlay[data-view="view10"] .popup-view7,
-        .popup-overlay[data-view="view10"] .popup-view8,
-        .popup-overlay[data-view="view10"] .popup-view9,
-        .popup-overlay[data-view="view10"] .popup-view11 { display: none; }
-
-        .popup-overlay[data-view="view11"] .popup-view1,
-        .popup-overlay[data-view="view11"] .popup-view2,
-        .popup-overlay[data-view="view11"] .popup-view3,
-        .popup-overlay[data-view="view11"] .popup-view4,
-        .popup-overlay[data-view="view11"] .popup-view5,
-        .popup-overlay[data-view="view11"] .popup-view6,
-        .popup-overlay[data-view="view11"] .popup-view7,
-        .popup-overlay[data-view="view11"] .popup-view8,
-        .popup-overlay[data-view="view11"] .popup-view9,
-        .popup-overlay[data-view="view11"] .popup-view10 { display: none; }
+        .popup-overlay[data-view="view5"] .popup-view4 { display: none; }
 
         @media (prefers-reduced-motion: reduce) {
             .avatar-link,
@@ -1413,9 +837,7 @@
 
         <div class="links reveal">
             <a href="https://github.com/theonlygurt" class="btn" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">GitHub Profile</a>
-            <a href="https://on.soundcloud.com/Q988Svjj6KCiInlOk0" class="btn" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Soundcloud profile</a>
-            <a href="https://x.com/gurtygur?s=11" class="btn" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">X contact</a>
-            <a href="https://discord.com/users/917762961240621067" class="btn" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Discord contact</a>
+            <a href="https://discord.com/users/242726340233658369" class="btn" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Discord contact</a>
         </div>
 
         <hr class="divider reveal">
@@ -1457,7 +879,7 @@
         </div>
 
         <div class="slider-section reveal">
-            <div class="slider-nav" role="tablist" aria-label="Download categories"></div>
+            <div class="slider-nav" role="tablist" aria-label="Sections"></div>
             <div class="slider-content"></div>
         </div>
 
@@ -1527,99 +949,6 @@
                 </div>
                 <span class="popup-toast" id="popupRepoToast">Copied!</span>
             </div>
-            <!-- view 6: Shop -->
-            <div class="popup-view6">
-                <h2 class="popup-title">Shop</h2>
-                <p class="popup-body" style="margin-bottom: 10px;">Spend your hard-earned coins!</p>
-                
-                <div style="text-align: left; font-size: 0.85rem; margin-bottom: 16px; color: #e3b341; font-weight: bold;">
-                    Your Coins: <span id="shopCoins" style="color:#fff;">0</span>
-                </div>
-
-                <div class="shop-item">
-                    <div class="shop-title">Lucky Potion</div>
-                    <div class="shop-desc">Boosts your luck (10x) for the next 50 rolls.</div>
-                    <button class="shop-buy-btn" id="buyPotionBtn" type="button">Buy - 10,000 Coins</button>
-                </div>
-                
-                <div class="shop-item">
-                    <div class="shop-title">Godly Potion</div>
-                    <div class="shop-desc">Boosts your luck (100x) for the next 5 rolls.</div>
-                    <button class="shop-buy-btn" id="buyGodlyBtn" type="button">Buy - 100,000 Coins</button>
-                </div>
-                
-                <div class="shop-item">
-                    <div class="shop-title">Permanent Luck</div>
-                    <div class="shop-desc">Permanently increases your base luck multiplier by +0.1x.</div>
-                    <button class="shop-buy-btn" id="buyPermLuckBtn" type="button">Buy - 50,000 Coins</button>
-                </div>
-                
-                <div class="shop-item">
-                    <div class="shop-title">Coins Boost (x2)</div>
-                    <div class="shop-desc">Permanently doubles the amount of coins you get from selling auras.</div>
-                    <button class="shop-buy-btn" id="buyCoinBoostBtn" type="button">Buy - 500,000 Coins</button>
-                </div>
-                
-                <div class="shop-item">
-                    <div class="shop-title">Auto-Roll Speed</div>
-                    <div class="shop-desc">Halves the delay between auto-rolls.</div>
-                    <button class="shop-buy-btn" id="buyAutoSpeedBtn" type="button">Buy - 250,000 Coins</button>
-                </div>
-
-                <div class="popup-actions" style="margin-top: 10px;">
-                    <button class="popup-btn popup-btn--ghost" id="popupShopBack" type="button">Go back...</button>
-                </div>
-            </div>
-            <!-- view 7: Aura List -->
-            <div class="popup-view7">
-                <h2 class="popup-title">Aura List</h2>
-                <p class="popup-body" style="margin-bottom: 5px;">All auras available.</p>
-                <div class="aura-list-container" id="auraListContainer">
-                    <!-- Injected by JS -->
-                </div>
-                <div class="popup-actions" style="margin-top: 15px;">
-                    <button class="popup-btn popup-btn--ghost" id="popupAuraListBack" type="button">Go back...</button>
-                </div>
-            </div>
-            
-            <!-- view 8: Backup Confirm -->
-            <div class="popup-view8">
-                <h2 class="popup-title">Backup Data</h2>
-                <p class="popup-body">This will back up all your Rolls, Coins & Auras.</p>
-                <div class="popup-actions">
-                    <button class="popup-btn" id="backupContinueBtn" type="button">Continue</button>
-                    <button class="popup-btn popup-btn--ghost" id="backupCancelBtn" type="button">No, thanks.</button>
-                </div>
-            </div>
-            
-            <!-- view 9: Backup Show Code -->
-            <div class="popup-view9">
-                <h2 class="popup-title">Your Save Code</h2>
-                <p class="popup-body" style="margin-bottom: 10px;">Copy this string to keep your data safe.</p>
-                <input type="text" class="backup-input" id="backupOutputCode" readonly>
-                <div class="popup-actions">
-                    <button class="popup-btn" id="backupCopyBtn" type="button">Copy to Clipboard</button>
-                    <button class="popup-btn popup-btn--ghost" id="backupCloseBtn" type="button">Done</button>
-                </div>
-            </div>
-            
-            <!-- view 10: Import Data -->
-            <div class="popup-view10">
-                <h2 class="popup-title">Import Data</h2>
-                <p class="popup-body" style="margin-bottom: 10px;">Paste your Save Code below.</p>
-                <input type="text" class="backup-input" id="importInputCode" placeholder="Paste string here..." autocorrect="off" autocapitalize="off" spellcheck="false" autocomplete="off">
-                <div class="popup-actions">
-                    <button class="popup-btn" id="importContinueBtn" type="button">Continue</button>
-                    <button class="popup-btn popup-btn--ghost" id="importCancelBtn" type="button">Cancel</button>
-                </div>
-            </div>
-            
-            <!-- view 11: Importing Status -->
-            <div class="popup-view11">
-                <h2 class="popup-title" id="importStatusTitle">Importing data...</h2>
-                <p class="popup-body" id="importStatusBody" style="color: #8b949e;">Please wait.</p>
-            </div>
-
         </div>
     </div>
 
@@ -2068,11 +1397,309 @@
                 ]
             },
             {
-                id: 'minigame',
-                label: 'Mini-game',
-                customContent: 'game-hub'
+                id: 'ipa-search',
+                label: 'IPA Searcher',
+                customContent: 'ipa-search'
             }
         ];
+
+        /* ================================================================
+           IPA Searcher (index from fastsign.dev)
+           ================================================================ */
+        var IPA_PAGE = 50;
+        var IPA_ROWS = null;
+        var IPA_LOADING = false;
+        var IPA_WAITERS = [];
+        var IPA_SHOWN = 0;
+        var IPA_HITS = null;
+        var IPA_UI = null;
+
+        function ipaNorm(s) {
+            return String(s || '').toLowerCase()
+                .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+                .replace(/đ/g, 'd')
+                .trim();
+        }
+
+        function ipaFmtDate(d) {
+            d = String(d || '');
+            if (d.length < 10) return d;
+            return d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4);
+        }
+
+        function ipaStatus(text) {
+            if (IPA_UI && IPA_UI.status) IPA_UI.status.textContent = text || '';
+        }
+
+        function ipaBuildIndex() {
+            var raw = Array.isArray(window.IPA_INDEX) ? window.IPA_INDEX : [];
+            var out = [];
+            for (var i = 0; i < raw.length; i++) {
+                var r = raw[i] || [];
+                if (!r[1]) continue;
+                var desc = String(r[8] || '').slice(0, 180);
+                out.push({
+                    id: r[0] || '',
+                    name: String(r[1]),
+                    ver: r[2] || '',
+                    dev: r[3] || '',
+                    bid: r[4] || '',
+                    icon: r[5] || '',
+                    dl: r[6] || '',
+                    date: r[7] || '',
+                    nName: ipaNorm(r[1]),
+                    nDev: ipaNorm(r[3]),
+                    nBid: ipaNorm(r[4]),
+                    nDesc: ipaNorm(desc)
+                });
+            }
+            out.sort(function (a, b) {
+                return String(b.date).localeCompare(String(a.date)) ||
+                       a.name.localeCompare(b.name);
+            });
+            return out;
+        }
+
+        function ipaEnsureData(cb) {
+            if (IPA_ROWS) {
+                if (cb) cb();
+                return;
+            }
+            if (cb) IPA_WAITERS.push(cb);
+            if (IPA_LOADING) return;
+
+            IPA_LOADING = true;
+            ipaStatus('Loading index...');
+
+            var s = document.createElement('script');
+            s.src = 'ipa-index.js';
+            s.async = true;
+            s.onload = function () {
+                IPA_ROWS = ipaBuildIndex();
+                IPA_LOADING = false;
+                var waiters = IPA_WAITERS;
+                IPA_WAITERS = [];
+                for (var i = 0; i < waiters.length; i++) {
+                    try { waiters[i](); } catch (e) {}
+                }
+            };
+            s.onerror = function () {
+                IPA_LOADING = false;
+                IPA_WAITERS = [];
+                ipaStatus('Index not loaded - make sure ipa-index.js sits next to index.html.');
+            };
+            document.head.appendChild(s);
+        }
+
+        function ipaScore(it, terms) {
+            var score = 0;
+            for (var i = 0; i < terms.length; i++) {
+                var t = terms[i];
+                var hit = 0;
+
+                if (it.nName === t) hit += 120;
+                else if (it.nName.indexOf(t) === 0) hit += 80;
+                else if (it.nName.indexOf(t) !== -1) hit += 55;
+
+                if (it.nBid.indexOf(t) !== -1) hit += 40;
+                if (it.nDev.indexOf(t) !== -1) hit += 25;
+                if (it.nDesc.indexOf(t) !== -1) hit += 8;
+
+                if (!hit) return -1;
+                score += hit;
+            }
+            return score;
+        }
+
+        function ipaRun() {
+            if (!IPA_ROWS || !IPA_UI) return;
+
+            var value = IPA_UI.input.value;
+            var q = ipaNorm(value);
+            var total;
+
+            IPA_UI.scroll.textContent = '';
+            IPA_SHOWN = 0;
+
+            if (!q) {
+                IPA_HITS = null;
+                total = IPA_ROWS.length;
+                ipaStatus(total.toLocaleString('en-US') + ' IPAs indexed (fastsign.dev) - newest first');
+            } else {
+                var terms = q.split(/\s+/).filter(Boolean);
+                var hits = [];
+                for (var i = 0; i < IPA_ROWS.length; i++) {
+                    var sc = ipaScore(IPA_ROWS[i], terms);
+                    if (sc >= 0) hits.push([sc, IPA_ROWS[i]]);
+                }
+                hits.sort(function (a, b) {
+                    return b[0] - a[0] || a[1].name.localeCompare(b[1].name);
+                });
+                IPA_HITS = hits.map(function (h) { return h[1]; });
+                total = IPA_HITS.length;
+                ipaStatus(total.toLocaleString('en-US') + ' result' + (total === 1 ? '' : 's') +
+                    ' for "' + value.trim() + '"');
+            }
+
+            if (total === 0) {
+                var empty = document.createElement('div');
+                empty.className = 'search-empty';
+                empty.textContent = 'No app found. Try a shorter name, English title, or a bundle ID like com.google.ios.youtube.';
+                IPA_UI.scroll.appendChild(empty);
+                IPA_UI.more.style.display = 'none';
+                return;
+            }
+
+            ipaAppend();
+        }
+
+        function ipaAppend() {
+            if (!IPA_ROWS || !IPA_UI) return;
+
+            var list = IPA_HITS || IPA_ROWS;
+            if (!list.length) return;
+
+            var end = Math.min(list.length, IPA_SHOWN + IPA_PAGE);
+            var frag = document.createDocumentFragment();
+
+            for (var i = IPA_SHOWN; i < end; i++) {
+                frag.appendChild(ipaRow(list[i]));
+            }
+            IPA_UI.scroll.appendChild(frag);
+            IPA_SHOWN = end;
+
+            if (end < list.length) {
+                IPA_UI.more.style.display = 'block';
+                IPA_UI.more.textContent = 'Load more (' +
+                    (list.length - end).toLocaleString('en-US') + ' left)';
+            } else {
+                IPA_UI.more.style.display = 'none';
+            }
+        }
+
+        function ipaRow(it) {
+            var row = document.createElement('div');
+            row.className = 'app-item';
+
+            var left = document.createElement('div');
+            left.className = 'app-left';
+
+            left.appendChild(buildIcon({
+                icon: it.icon,
+                iconAlt: it.name,
+                placeholder: (it.name.trim().charAt(0) || '?').toUpperCase()
+            }));
+
+            var info = document.createElement('div');
+            info.className = 'app-info';
+
+            var title = document.createElement('span');
+            title.className = 'app-title';
+            title.textContent = it.name;
+            info.appendChild(title);
+
+            var bits = [];
+            if (it.ver) bits.push('v' + it.ver);
+            if (it.dev) bits.push(it.dev);
+            if (it.bid) bits.push(it.bid);
+            if (bits.length) {
+                var desc = document.createElement('span');
+                desc.className = 'app-desc';
+                desc.textContent = bits.join('  ·  ');
+                info.appendChild(desc);
+            }
+
+            if (it.date) {
+                var meta = document.createElement('span');
+                meta.className = 'app-meta';
+                meta.textContent = ipaFmtDate(it.date);
+                info.appendChild(meta);
+            }
+
+            left.appendChild(info);
+            row.appendChild(left);
+
+            var infoUrl = 'https://fastsign.dev/app/' + encodeURIComponent(it.id);
+            var dlUrl = isSafeHref(it.dl) ? it.dl.trim() : infoUrl;
+
+            var acts = document.createElement('div');
+            acts.className = 'ipa-acts';
+
+            var get = document.createElement('a');
+            get.className = 'ipa-mini ipa-mini--primary';
+            get.href = dlUrl;
+            get.target = '_blank';
+            get.rel = 'noopener noreferrer';
+            get.setAttribute('referrerpolicy', 'no-referrer');
+            get.textContent = 'Get';
+            get.setAttribute('aria-label', 'Download ' + it.name);
+            acts.appendChild(get);
+
+            var detail = document.createElement('a');
+            detail.className = 'ipa-mini';
+            detail.href = infoUrl;
+            detail.target = '_blank';
+            detail.rel = 'noopener noreferrer';
+            detail.setAttribute('referrerpolicy', 'no-referrer');
+            detail.textContent = 'Info';
+            detail.setAttribute('aria-label', 'Details for ' + it.name);
+            acts.appendChild(detail);
+
+            row.appendChild(acts);
+            return row;
+        }
+
+        function buildIpaSearch(panel) {
+            var wrap = document.createElement('div');
+            wrap.className = 'ipa-search';
+
+            var searchWrap = document.createElement('div');
+            searchWrap.className = 'search-wrap';
+
+            var input = document.createElement('input');
+            input.type = 'search';
+            input.className = 'search-input';
+            input.placeholder = 'Search app, bundle ID or developer...';
+            input.setAttribute('aria-label', 'Search IPAs');
+            input.setAttribute('autocomplete', 'off');
+            input.setAttribute('autocorrect', 'off');
+            input.setAttribute('autocapitalize', 'off');
+            input.setAttribute('spellcheck', 'false');
+            input.setAttribute('enterkeyhint', 'search');
+            input.setAttribute('inputmode', 'search');
+            searchWrap.appendChild(input);
+
+            var status = document.createElement('div');
+            status.className = 'ipa-status';
+            status.textContent = 'Select this tab to load the index.';
+
+            var scroll = document.createElement('div');
+            scroll.className = 'scroll-container';
+
+            var more = document.createElement('button');
+            more.type = 'button';
+            more.className = 'ipa-more';
+            more.textContent = 'Load more';
+
+            wrap.appendChild(searchWrap);
+            wrap.appendChild(status);
+            wrap.appendChild(scroll);
+            wrap.appendChild(more);
+            panel.appendChild(wrap);
+
+            IPA_UI = { input: input, status: status, scroll: scroll, more: more };
+
+            var timer = null;
+            input.addEventListener('input', function () {
+                clearTimeout(timer);
+                timer = setTimeout(ipaRun, 140);
+            });
+            input.addEventListener('search', function () {
+                clearTimeout(timer);
+                ipaRun();
+            });
+            more.addEventListener('click', ipaAppend);
+        }
 
         function sortTabItems(items, mode) {
             if (mode !== 'az-num-last') return items;
@@ -2207,7 +1834,6 @@
             overlay.classList.add(POPUP_OPEN_CLASS);
             currentShopUpdate = updateCb;
             if (updateCb) updateCb(); // Initial render
-            var btn = document.getElementById('popupShopBack');
             if (btn) btn.focus();
         }
         
@@ -2231,7 +1857,6 @@
             setPopupView('view7');
             popupLastFocus = document.activeElement;
             overlay.classList.add(POPUP_OPEN_CLASS);
-            var btn = document.getElementById('popupAuraListBack');
             if (btn) btn.focus();
         }
 
@@ -2296,12 +1921,7 @@
             var repoToast = document.getElementById('popupRepoToast');
             var repoBackBtn = document.getElementById('popupRepoBack');
             
-            var shopBackBtn = document.getElementById('popupShopBack');
-            var auraListBackBtn = document.getElementById('popupAuraListBack');
             
-            var backupCancelBtn = document.getElementById('backupCancelBtn');
-            var backupCloseBtn = document.getElementById('backupCloseBtn');
-            var importCancelBtn = document.getElementById('importCancelBtn');
             
             if (!overlay) return;
 
@@ -2309,11 +1929,6 @@
             if (okayBtn) okayBtn.addEventListener('click', closePopup);
             if (cypwnBackBtn) cypwnBackBtn.addEventListener('click', closePopup);
             if (repoBackBtn) repoBackBtn.addEventListener('click', closePopup);
-            if (shopBackBtn) shopBackBtn.addEventListener('click', closePopup);
-            if (auraListBackBtn) auraListBackBtn.addEventListener('click', closePopup);
-            if (backupCancelBtn) backupCancelBtn.addEventListener('click', closePopup);
-            if (backupCloseBtn) backupCloseBtn.addEventListener('click', closePopup);
-            if (importCancelBtn) importCancelBtn.addEventListener('click', closePopup);
 
             if (ignoreBtn) {
                 ignoreBtn.addEventListener('click', function() {
@@ -2655,91 +2270,8 @@
                 panel.setAttribute('role', 'tabpanel');
                 panel.setAttribute('aria-labelledby', 'tab-' + tab.id);
 
-                if (tab.customContent === 'game-hub') {
-                    panel.innerHTML = `
-                        <div class="game-wrapper">
-                            <div class="game-select-wrapper">
-                                <select class="game-select" id="gameSelect">
-                                    <option value="none" disabled selected>Choose your game...</option>
-                                    <option value="ms">Minesweeper</option>
-                                    <option value="snake">Snake</option>
-                                    <option value="rng">Randomizer</option>
-                                </select>
-                            </div>
-                            
-                            <!-- Minesweeper Pane -->
-                            <div class="game-pane" id="game-ms">
-                                <div class="ms-container">
-                                    <div class="ms-header">
-                                        <div class="ms-status" id="msMines">💣 10</div>
-                                        <button type="button" class="ms-flag-btn" id="msFlagBtn">🚩 Flag Mode</button>
-                                        <div class="ms-status" id="msTime">⏱️ 0</div>
-                                    </div>
-                                    <div class="ms-board" id="msBoard"></div>
-                                    <button type="button" class="popup-btn" id="msResetBtn" style="margin-top:12px; font-size: 0.8rem; padding: 8px;">Restart Game</button>
-                                </div>
-                            </div>
-
-                            <!-- Snake Pane -->
-                            <div class="game-pane" id="game-snake">
-                                <div class="snake-container">
-                                    <div class="snake-header">
-                                        <span id="snakeScore">SCORE: 0</span>
-                                        <span id="snakeHigh">HI: 0</span>
-                                    </div>
-                                    <div class="snake-board-wrap">
-                                        <div class="snake-board" id="snakeBoard"></div>
-                                        <div class="snake-overlay" id="snakeOverlay">
-                                            <h2>SNAKE</h2>
-                                            <p>Eat the food, don't hit yourself.<br>(Walls wrap around!)</p>
-                                            <button type="button" id="snakeStartBtn">START</button>
-                                        </div>
-                                    </div>
-                                    <div class="snake-controls">
-                                        <button class="snake-dpad up" data-dir="up">▲</button>
-                                        <button class="snake-dpad left" data-dir="left">◀</button>
-                                        <button class="snake-dpad down" data-dir="down">▼</button>
-                                        <button class="snake-dpad right" data-dir="right">▶</button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Randomizer Pane -->
-                            <div class="game-pane" id="game-rng">
-                                <div class="rng-container">
-                                    <div class="rng-stats">
-                                        <div class="rng-stat">Rolls: <span id="rngRolls">0</span></div>
-                                        <div class="rng-stat">Coins: <span id="rngCoins" style="color:#e3b341">0</span></div>
-                                        <div class="rng-stat">Base Luck: <span id="rngBaseLuck" style="color:#3fb950">1.0x</span></div>
-                                    </div>
-                                    
-                                    <div class="rng-backup-actions">
-                                        <button class="rng-backup-btn" id="rngBackupBtn" type="button">Backup Data</button>
-                                        <button class="rng-backup-btn" id="rngImportBtn" type="button">Import Data</button>
-                                    </div>
-
-                                    <div class="rng-display">
-                                        <div class="rng-aura-name" id="rngResult">-</div>
-                                        <div class="rng-pity-text" id="rngPityText"></div>
-                                        <div class="rng-luck-text" id="rngLuckText"></div>
-                                    </div>
-                                    
-                                    <div class="rng-shop-actions">
-                                        <button class="rng-btn secondary tiny" id="rngShopBtn" type="button">Shop</button>
-                                        <button class="rng-btn secondary tiny" id="rngAuraListBtn" type="button">Aura list</button>
-                                    </div>
-
-                                    <div class="rng-buttons">
-                                        <button class="rng-btn secondary" id="rngAutoBtn" type="button">Auto Roll</button>
-                                        <button class="rng-btn" id="rngRollBtn" type="button">Roll!</button>
-                                    </div>
-                                    <div class="rng-inventory" id="rngInventory">
-                                        <div style="text-align:center; padding: 10px;">No auras yet.</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    `;
+                if (tab.customContent === 'ipa-search') {
+                    buildIpaSearch(panel);
                 } else {
                     if (tab.searchable) {
                         panel.appendChild(buildSearchInput(tab, panel));
@@ -2767,972 +2299,6 @@
                 content.appendChild(panel);
             });
 
-            /* Dropdown logic */
-            var gameSelect = document.getElementById('gameSelect');
-            var gamePanes = document.querySelectorAll('.game-pane');
-
-            if (gameSelect) {
-                gameSelect.addEventListener('change', function() {
-                    var val = this.value;
-                    Array.prototype.forEach.call(gamePanes, function(pane) {
-                        pane.classList.remove('active');
-                    });
-                    var selectedPane = document.getElementById('game-' + val);
-                    if (selectedPane) selectedPane.classList.add('active');
-                });
-            }
-        }
-
-        /* ================================================================
-           Minesweeper Logic
-           ================================================================ */
-        function initMinesweeper() {
-            var boardEl = document.getElementById('msBoard');
-            if (!boardEl) return;
-
-            var minesDisplay = document.getElementById('msMines');
-            var timeDisplay = document.getElementById('msTime');
-            var resetBtn = document.getElementById('msResetBtn');
-            var flagBtn = document.getElementById('msFlagBtn');
-
-            var ROWS = 9;
-            var COLS = 9;
-            var MINES = 10;
-
-            var board = [];
-            var revealedCount = 0;
-            var flagsPlaced = 0;
-            var isGameOver = false;
-            var isWin = false;
-            var flagMode = false;
-            var timer = null;
-            var seconds = 0;
-
-            function startTimer() {
-                if (timer) clearInterval(timer);
-                seconds = 0;
-                timeDisplay.textContent = '⏱️ 0';
-                timer = setInterval(function() {
-                    seconds++;
-                    timeDisplay.textContent = '⏱️ ' + seconds;
-                }, 1000);
-            }
-
-            function stopTimer() {
-                if (timer) clearInterval(timer);
-                timer = null;
-            }
-
-            function updateMinesDisplay() {
-                minesDisplay.textContent = '💣 ' + (MINES - flagsPlaced);
-            }
-
-            function initBoard() {
-                boardEl.style.gridTemplateColumns = 'repeat(' + COLS + ', 32px)';
-                boardEl.innerHTML = '';
-                board = [];
-                revealedCount = 0;
-                flagsPlaced = 0;
-                isGameOver = false;
-                isWin = false;
-                stopTimer();
-                updateMinesDisplay();
-                timeDisplay.textContent = '⏱️ 0';
-
-                var minesLeft = MINES;
-                for (var r = 0; r < ROWS; r++) {
-                    var row = [];
-                    for (var c = 0; c < COLS; c++) {
-                        row.push({
-                            isMine: false,
-                            isRevealed: false,
-                            isFlagged: false,
-                            neighborCount: 0
-                        });
-                    }
-                    board.push(row);
-                }
-
-                while (minesLeft > 0) {
-                    var mr = Math.floor(Math.random() * ROWS);
-                    var mc = Math.floor(Math.random() * COLS);
-                    if (!board[mr][mc].isMine) {
-                        board[mr][mc].isMine = true;
-                        minesLeft--;
-                    }
-                }
-
-                for (var r = 0; r < ROWS; r++) {
-                    for (var c = 0; c < COLS; c++) {
-                        if (board[r][c].isMine) continue;
-                        var count = 0;
-                        for (var dr = -1; dr <= 1; dr++) {
-                            for (var dc = -1; dc <= 1; dc++) {
-                                var nr = r + dr;
-                                var nc = c + dc;
-                                if (nr >= 0 && nr < ROWS && nc >= 0 && nc < COLS) {
-                                    if (board[nr][nc].isMine) count++;
-                                }
-                            }
-                        }
-                        board[r][c].neighborCount = count;
-                    }
-                }
-
-                for (var r = 0; r < ROWS; r++) {
-                    for (var c = 0; c < COLS; c++) {
-                        var cell = document.createElement('div');
-                        cell.className = 'ms-cell';
-                        cell.dataset.r = r;
-                        cell.dataset.c = c;
-                        cell.tabIndex = 0;
-
-                        cell.addEventListener('click', function(e) {
-                            handleCellClick(e.currentTarget);
-                        });
-                        cell.addEventListener('contextmenu', function(e) {
-                            e.preventDefault();
-                            toggleFlag(e.currentTarget);
-                        });
-
-                        var holdTimer = null;
-                        cell.addEventListener('touchstart', function(e) {
-                            holdTimer = setTimeout(function() {
-                                toggleFlag(e.currentTarget);
-                                holdTimer = null;
-                            }, 400);
-                        }, { passive: true });
-                        cell.addEventListener('touchend', function(e) {
-                            if (holdTimer) clearTimeout(holdTimer);
-                        });
-                        cell.addEventListener('touchmove', function(e) {
-                            if (holdTimer) clearTimeout(holdTimer);
-                        });
-
-                        boardEl.appendChild(cell);
-                    }
-                }
-            }
-
-            function handleCellClick(cellEl) {
-                if (isGameOver) return;
-                if (!timer && !isWin) startTimer();
-
-                var r = parseInt(cellEl.dataset.r, 10);
-                var c = parseInt(cellEl.dataset.c, 10);
-                var cell = board[r][c];
-
-                if (cell.isRevealed) return;
-
-                if (flagMode) {
-                    toggleFlag(cellEl);
-                    return;
-                }
-
-                if (cell.isFlagged) return;
-
-                if (cell.isMine) {
-                    cell.isRevealed = true;
-                    cellEl.classList.add('revealed', 'mine');
-                    cellEl.textContent = '💥';
-                    gameOver(false);
-                } else {
-                    revealCell(r, c);
-                    checkWin();
-                }
-            }
-
-            function toggleFlag(cellEl) {
-                if (isGameOver) return;
-                var r = parseInt(cellEl.dataset.r, 10);
-                var c = parseInt(cellEl.dataset.c, 10);
-                var cell = board[r][c];
-                if (cell.isRevealed) return;
-
-                cell.isFlagged = !cell.isFlagged;
-                if (cell.isFlagged) {
-                    flagsPlaced++;
-                    cellEl.classList.add('flag');
-                    cellEl.textContent = '🚩';
-                } else {
-                    flagsPlaced--;
-                    cellEl.classList.remove('flag');
-                    cellEl.textContent = '';
-                }
-                updateMinesDisplay();
-            }
-
-            function revealCell(r, c) {
-                if (r < 0 || r >= ROWS || c < 0 || c >= COLS) return;
-                var cell = board[r][c];
-                if (cell.isRevealed || cell.isFlagged) return;
-
-                cell.isRevealed = true;
-                revealedCount++;
-                
-                var cellEl = boardEl.children[r * COLS + c];
-                cellEl.classList.add('revealed');
-                
-                if (cell.neighborCount > 0) {
-                    cellEl.textContent = cell.neighborCount;
-                    cellEl.dataset.num = cell.neighborCount;
-                } else {
-                    cellEl.textContent = '';
-                    for (var dr = -1; dr <= 1; dr++) {
-                        for (var dc = -1; dc <= 1; dc++) {
-                            if (dr === 0 && dc === 0) continue;
-                            revealCell(r + dr, c + dc);
-                        }
-                    }
-                }
-            }
-
-            function checkWin() {
-                if (revealedCount === ROWS * COLS - MINES) {
-                    isWin = true;
-                    gameOver(true);
-                }
-            }
-
-            function gameOver(win) {
-                isGameOver = true;
-                stopTimer();
-
-                if (win) {
-                    minesDisplay.textContent = '🎉 Win!';
-                    for (var r = 0; r < ROWS; r++) {
-                        for (var c = 0; c < COLS; c++) {
-                            if (board[r][c].isMine && !board[r][c].isFlagged) {
-                                var cellEl = boardEl.children[r * COLS + c];
-                                cellEl.textContent = '🚩';
-                                cellEl.classList.add('flag');
-                            }
-                        }
-                    }
-                } else {
-                    for (var r = 0; r < ROWS; r++) {
-                        for (var c = 0; c < COLS; c++) {
-                            if (board[r][c].isMine && !board[r][c].isRevealed) {
-                                var cellEl = boardEl.children[r * COLS + c];
-                                if (board[r][c].isFlagged) {
-                                    cellEl.textContent = '🚩';
-                                    cellEl.classList.add('flag');
-                                } else {
-                                    cellEl.textContent = '💣';
-                                    cellEl.classList.add('revealed');
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            if (flagBtn) {
-                flagBtn.addEventListener('click', function() {
-                    flagMode = !flagMode;
-                    if (flagMode) {
-                        flagBtn.classList.add('active');
-                        flagBtn.textContent = '⛏️ Dig Mode';
-                    } else {
-                        flagBtn.classList.remove('active');
-                        flagBtn.textContent = '🚩 Flag Mode';
-                    }
-                });
-            }
-
-            if (resetBtn) {
-                resetBtn.addEventListener('click', function() {
-                    initBoard();
-                    flagMode = false;
-                    flagBtn.classList.remove('active');
-                    flagBtn.textContent = '🚩 Flag Mode';
-                });
-            }
-
-            initBoard();
-        }
-
-        /* ================================================================
-           Snake Logic (Nokia Style, wall-wrapping)
-           ================================================================ */
-        function initSnake() {
-            var boardEl = document.getElementById('snakeBoard');
-            if (!boardEl) return;
-
-            var scoreEl = document.getElementById('snakeScore');
-            var highEl = document.getElementById('snakeHigh');
-            var overlay = document.getElementById('snakeOverlay');
-            var startBtn = document.getElementById('snakeStartBtn');
-
-            var ROWS = 17;
-            var COLS = 15;
-            var CELL_SIZE = 16; 
-
-            var snake = [];
-            var dir = { x: 0, y: 0 };
-            var nextDir = { x: 0, y: 0 };
-            var food = { x: 0, y: 0 };
-            var score = 0;
-            var highScore = parseInt(localStorage.getItem('gurt-snake-high')) || 0;
-            var gameLoop = null;
-            var speed = 120;
-            var isPlaying = false;
-
-            highEl.textContent = 'HI: ' + highScore;
-
-            function init() {
-                boardEl.style.gridTemplateColumns = 'repeat(' + COLS + ', ' + CELL_SIZE + 'px)';
-                boardEl.innerHTML = '';
-                for (var i = 0; i < ROWS * COLS; i++) {
-                    var cell = document.createElement('div');
-                    cell.className = 'snake-cell';
-                    boardEl.appendChild(cell);
-                }
-            }
-
-            function render() {
-                var cells = boardEl.children;
-                
-                for (var i = 0; i < cells.length; i++) {
-                    cells[i].className = 'snake-cell';
-                }
-
-                for (var i = 0; i < snake.length; i++) {
-                    var p = snake[i];
-                    var idx = p.y * COLS + p.x;
-                    if (idx >= 0 && idx < cells.length) {
-                        if (i === 0) {
-                            cells[idx].classList.add('snake-head');
-                        } else {
-                            cells[idx].classList.add('snake-body');
-                        }
-                    }
-                }
-
-                var fIdx = food.y * COLS + food.x;
-                if (fIdx >= 0 && fIdx < cells.length) {
-                    cells[fIdx].classList.add('snake-food');
-                }
-
-                scoreEl.textContent = 'SCORE: ' + score;
-            }
-
-            function spawnFood() {
-                var emptySpots = [];
-                for (var r = 0; r < ROWS; r++) {
-                    for (var c = 0; c < COLS; c++) {
-                        var isBody = snake.some(function(s) { return s.x === c && s.y === r; });
-                        if (!isBody) emptySpots.push({ x: c, y: r });
-                    }
-                }
-                if (emptySpots.length > 0) {
-                    var spot = emptySpots[Math.floor(Math.random() * emptySpots.length)];
-                    food = spot;
-                }
-            }
-
-            function tick() {
-                if (!isPlaying) return;
-
-                dir = nextDir;
-
-                var head = { x: snake[0].x + dir.x, y: snake[0].y + dir.y };
-
-                // WALL WRAPPING LOGIC
-                if (head.x < 0) head.x = COLS - 1;
-                else if (head.x >= COLS) head.x = 0;
-                
-                if (head.y < 0) head.y = ROWS - 1;
-                else if (head.y >= ROWS) head.y = 0;
-
-                // Check self collision
-                for (var i = 0; i < snake.length - 1; i++) {
-                    if (snake[i].x === head.x && snake[i].y === head.y) {
-                        return gameOver();
-                    }
-                }
-
-                snake.unshift(head);
-
-                if (head.x === food.x && head.y === food.y) {
-                    score += 10;
-                    if (score > highScore) {
-                        highScore = score;
-                        localStorage.setItem('gurt-snake-high', highScore);
-                        highEl.textContent = 'HI: ' + highScore;
-                    }
-                    spawnFood();
-                    if (speed > 60) {
-                        speed -= 2;
-                        clearInterval(gameLoop);
-                        gameLoop = setInterval(tick, speed);
-                    }
-                } else {
-                    snake.pop();
-                }
-
-                render();
-            }
-
-            function start() {
-                init();
-                snake = [
-                    { x: 5, y: 8 },
-                    { x: 4, y: 8 },
-                    { x: 3, y: 8 }
-                ];
-                dir = { x: 1, y: 0 };
-                nextDir = { x: 1, y: 0 };
-                score = 0;
-                speed = 120;
-                isPlaying = true;
-                overlay.style.display = 'none';
-                
-                spawnFood();
-                render();
-
-                if (gameLoop) clearInterval(gameLoop);
-                gameLoop = setInterval(tick, speed);
-            }
-
-            function gameOver() {
-                isPlaying = false;
-                if (gameLoop) clearInterval(gameLoop);
-                overlay.style.display = 'flex';
-                overlay.innerHTML = `
-                    <h2>GAME OVER</h2>
-                    <p>Score: ${score}</p>
-                    <button type="button" id="snakeStartBtn">TRY AGAIN</button>
-                `;
-                var newBtn = document.getElementById('snakeStartBtn');
-                if (newBtn) {
-                    newBtn.addEventListener('click', start);
-                    newBtn.addEventListener('touchstart', function(e) {
-                        e.preventDefault();
-                        start();
-                    }, {passive: false});
-                }
-            }
-
-            function changeDir(newDir) {
-                if (dir.x === -newDir.x && dir.y === -newDir.y) return;
-                nextDir = newDir;
-            }
-
-            startBtn.addEventListener('click', start);
-            startBtn.addEventListener('touchstart', function(e) {
-                e.preventDefault();
-                start();
-            }, {passive: false});
-
-            document.addEventListener('keydown', function(e) {
-                if (!isPlaying) return;
-                if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') changeDir({x:0, y:-1});
-                else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') changeDir({x:0, y:1});
-                else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') changeDir({x:-1, y:0});
-                else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') changeDir({x:1, y:0});
-            });
-
-            // Touch controls
-            var dpads = document.querySelectorAll('.snake-dpad');
-            Array.prototype.forEach.call(dpads, function(btn) {
-                btn.addEventListener('touchstart', function(e) {
-                    e.preventDefault(); 
-                    if (!isPlaying) return;
-                    var d = this.getAttribute('data-dir');
-                    if (d === 'up') changeDir({x:0, y:-1});
-                    if (d === 'down') changeDir({x:0, y:1});
-                    if (d === 'left') changeDir({x:-1, y:0});
-                    if (d === 'right') changeDir({x:1, y:0});
-                }, { passive: false });
-
-                btn.addEventListener('mousedown', function(e) {
-                    if (!isPlaying) return;
-                    var d = this.getAttribute('data-dir');
-                    if (d === 'up') changeDir({x:0, y:-1});
-                    if (d === 'down') changeDir({x:0, y:1});
-                    if (d === 'left') changeDir({x:-1, y:0});
-                    if (d === 'right') changeDir({x:1, y:0});
-                });
-            });
-        }
-
-        /* ================================================================
-           Randomizer Logic (Sol's RNG Clone)
-           ================================================================ */
-        function initRandomizer() {
-            var rngRollBtn = document.getElementById('rngRollBtn');
-            var rngAutoBtn = document.getElementById('rngAutoBtn');
-            var rngResult = document.getElementById('rngResult');
-            var rngPityText = document.getElementById('rngPityText');
-            var rngLuckText = document.getElementById('rngLuckText');
-            var rngRollsEl = document.getElementById('rngRolls');
-            var rngCoinsEl = document.getElementById('rngCoins');
-            var rngBaseLuckEl = document.getElementById('rngBaseLuck');
-            var rngInventory = document.getElementById('rngInventory');
-            var rngDisplay = document.querySelector('.rng-display');
-            var rngShopBtn = document.getElementById('rngShopBtn');
-            var rngAuraListBtn = document.getElementById('rngAuraListBtn');
-            
-            var rngBackupBtn = document.getElementById('rngBackupBtn');
-            var rngImportBtn = document.getElementById('rngImportBtn');
-
-            if (!rngRollBtn) return;
-
-            var RARITIES = [
-                { name: 'Common', chance: 50, class: 'glow-common', value: 1 },
-                { name: 'Uncommon', chance: 25, class: 'glow-uncommon', value: 5 },
-                { name: 'Good', chance: 15, class: 'glow-good', value: 15 },
-                { name: 'Natural', chance: 6, class: 'glow-natural', value: 50 },
-                { name: 'Rare', chance: 2.5, class: 'glow-rare', value: 150 },
-                { name: 'Divine', chance: 1, class: 'glow-divine', value: 500 },
-                { name: 'Exotic', chance: 0.4, class: 'glow-exotic', value: 2500 },
-                { name: 'Mythic', chance: 0.09, class: 'glow-mythic', value: 10000 },
-                { name: 'Legendary', chance: 0.01, class: 'glow-legendary', value: 50000 },
-                { name: 'Celestial', chance: 0.005, class: 'glow-celestial', value: 100000 },
-                { name: 'Ethereal', chance: 0.001, class: 'glow-ethereal', value: 500000 },
-                { name: 'Glitched', chance: 0.0005, class: 'glow-glitched', value: 1000000 },
-                { name: 'Chromatic', chance: 0.0001, class: 'glow-chromatic', value: 5000000 },
-                { name: 'Starlight', chance: 0.00005, class: 'glow-starlight', value: 10000000 },
-                { name: 'Corrupted', chance: 0.00001, class: 'glow-corrupted', value: 20000000 },
-                { name: 'Abyssal', chance: 0.000005, class: 'glow-abyssal', value: 30000000 },
-                { name: 'Timeless', chance: 0.000001, class: 'glow-timeless', value: 40000000 },
-                { name: 'Genesis', chance: 0.0000005, class: 'glow-genesis', value: 50000000 },
-                { name: 'Omnipotent', chance: 0.0000001, class: 'glow-omnipotent', value: 100000000 },
-                { name: 'Transcendent', chance: 0.0000001, class: 'glow-transcendent', value: 500000000 }
-            ];
-
-            var rolls = parseInt(localStorage.getItem('gurt-rng-rolls')) || 0;
-            var coins = parseInt(localStorage.getItem('gurt-rng-coins')) || 0;
-            var pityCounter = parseInt(localStorage.getItem('gurt-rng-pity')) || 0;
-            var luckPotions = parseInt(localStorage.getItem('gurt-rng-luckpotion')) || 0; // remaining rolls
-            var permLuck = parseFloat(localStorage.getItem('gurt-rng-permluck')) || 0;
-            var coinMult = parseFloat(localStorage.getItem('gurt-rng-coinmult')) || 1;
-            var autoSpeed = parseFloat(localStorage.getItem('gurt-rng-autospeed')) || 1;
-            var godlyPotions = parseInt(localStorage.getItem('gurt-rng-godlypotion')) || 0;
-            var inventory = {};
-            try {
-                inventory = JSON.parse(localStorage.getItem('gurt-rng-inv')) || {};
-            } catch (e) { inventory = {}; }
-
-            var autoRollInterval = null;
-
-            function updateStats() {
-                rngRollsEl.textContent = rolls;
-                rngCoinsEl.textContent = coins.toLocaleString();
-                rngBaseLuckEl.textContent = (1.0 + permLuck).toFixed(1) + 'x';
-                
-                if (pityCounter >= 29) {
-                    rngPityText.textContent = 'PITY ACTIVE! (10x Luck)';
-                    rngPityText.style.color = '#3fb950'; 
-                } else {
-                    rngPityText.textContent = (pityCounter + 1) + '/30 (every 30 rolls, the 30th has 10x luck)';
-                    rngPityText.style.color = '#e3b341';
-                }
-                
-                if (luckPotions > 0 || godlyPotions > 0) {
-                    var txt = '';
-                    if (luckPotions > 0) txt += 'LUCK POTION: ' + luckPotions + ' rolls left. ';
-                    if (godlyPotions > 0) txt += 'GODLY POTION: ' + godlyPotions + ' rolls left.';
-                    rngLuckText.textContent = txt;
-                    rngLuckText.style.display = 'block';
-                } else {
-                    rngLuckText.style.display = 'none';
-                }
-
-                renderInventory();
-            }
-
-            function renderInventory() {
-                if (Object.keys(inventory).length === 0) {
-                    rngInventory.innerHTML = '<div style="text-align:center; padding: 10px;">No auras yet.</div>';
-                    return;
-                }
-                var html = '';
-                for (var i = RARITIES.length - 1; i >= 0; i--) {
-                    var r = RARITIES[i];
-                    if (inventory[r.name] > 0) {
-                        var inv = 100 / r.chance;
-                        var invStr = inv % 1 === 0 ? inv.toLocaleString() : inv.toFixed(1);
-                        
-                        html += '<div class="rng-inv-item">';
-                        html += '<div>';
-                        html += '<span class="' + r.class + '" style="font-size:0.8rem">' + r.name + '</span> ';
-                        html += '<span style="color:#666; font-size:0.7rem;">(1/' + invStr + ')</span>';
-                        html += '</div>';
-                        html += '<div style="display:flex; align-items:center; gap:8px;">';
-                        html += '<span>x' + inventory[r.name] + '</span>';
-                        html += '<button class="rng-inv-sell" data-aura="'+r.name+'" data-val="'+r.value+'">Sell ('+(r.value*coinMult)+')</button>';
-                        html += '</div>';
-                        html += '</div>';
-                    }
-                }
-                rngInventory.innerHTML = html;
-
-                var sellBtns = rngInventory.querySelectorAll('.rng-inv-sell');
-                Array.prototype.forEach.call(sellBtns, function(btn) {
-                    btn.addEventListener('touchstart', function(e) {
-                        e.preventDefault(); 
-                        if (navigator.vibrate) navigator.vibrate(10); 
-                        handleSell(this);
-                    }, { passive: false });
-
-                    btn.addEventListener('click', function(e) {
-                        if (e.detail === 0) return; 
-                        handleSell(this);
-                    });
-                });
-            }
-
-            function handleSell(btn) {
-                var auraName = btn.getAttribute('data-aura');
-                var val = parseInt(btn.getAttribute('data-val'), 10);
-                if (inventory[auraName] > 0) {
-                    inventory[auraName]--;
-                    coins += val;
-                    localStorage.setItem('gurt-rng-inv', JSON.stringify(inventory));
-                    localStorage.setItem('gurt-rng-coins', coins);
-                    updateStats();
-                    if (currentShopUpdate) currentShopUpdate();
-                }
-            }
-
-            function getWeightedRarity(isLuckActive, luckMult) {
-                var rand = Math.random() * 100;
-                var cumulative = 0;
-                
-                if (isLuckActive) {
-                    var boostedRates = [];
-                    var totalBoosted = 0;
-                    
-                    for (var i = 0; i < RARITIES.length; i++) {
-                        var boost = 1;
-                        if (RARITIES[i].name === 'Common') boost = 0.02 / luckMult; 
-                        else if (RARITIES[i].name === 'Uncommon') boost = 0.1 / luckMult;
-                        else if (RARITIES[i].name === 'Good') boost = 0.5 / luckMult;
-                        else boost = luckMult; 
-                        
-                        var newChance = RARITIES[i].chance * boost;
-                        boostedRates.push({ item: RARITIES[i], rate: newChance });
-                        totalBoosted += newChance;
-                    }
-                    
-                    rand = Math.random() * totalBoosted;
-                    for (var i = 0; i < boostedRates.length; i++) {
-                        cumulative += boostedRates[i].rate;
-                        if (rand <= cumulative) return boostedRates[i].item;
-                    }
-                    return boostedRates[boostedRates.length-1].item;
-                    
-                } else {
-                    for (var i = 0; i < RARITIES.length; i++) {
-                        cumulative += RARITIES[i].chance;
-                        if (rand <= cumulative) {
-                            return RARITIES[i];
-                        }
-                    }
-                    return RARITIES[0];
-                }
-            }
-
-            function roll() {
-                var isPity = (pityCounter >= 29);
-                var isPotion = (luckPotions > 0);
-                var isGodly = (godlyPotions > 0);
-                var isLucky = isPity || isPotion || isGodly || (permLuck > 0);
-                
-                var luckMult = 10 * (1 + permLuck);
-                if (isGodly) luckMult = 100 * (1 + permLuck);
-                if (isPity) luckMult = Math.max(luckMult, 10);
-                
-                var rolledAura = getWeightedRarity(isLucky, luckMult);
-
-                rolls++;
-                inventory[rolledAura.name] = (inventory[rolledAura.name] || 0) + 1;
-                
-                if (isPity) {
-                    pityCounter = 0;
-                } else {
-                    pityCounter++;
-                }
-                
-                if (isPotion) {
-                    luckPotions--;
-                }
-                if (isGodly) {
-                    godlyPotions--;
-                }
-
-                localStorage.setItem('gurt-rng-rolls', rolls);
-                localStorage.setItem('gurt-rng-inv', JSON.stringify(inventory));
-                localStorage.setItem('gurt-rng-pity', pityCounter);
-                localStorage.setItem('gurt-rng-luckpotion', luckPotions);
-                localStorage.setItem('gurt-rng-godlypotion', godlyPotions);
-
-                var inv = 100 / rolledAura.chance;
-                var invStr = inv % 1 === 0 ? inv.toLocaleString() : inv.toFixed(1);
-                
-                rngResult.innerHTML = rolledAura.name + '<br><span style="font-size:0.8rem; font-weight:normal; opacity:0.8;">(1/' + invStr + ')</span>';
-                rngResult.className = 'rng-aura-name ' + rolledAura.class;
-
-                rngDisplay.classList.remove('shake');
-                void rngDisplay.offsetWidth; 
-                
-                if (rolledAura.chance <= 0.01 || isLucky) {
-                    rngDisplay.classList.add('shake');
-                }
-
-                updateStats();
-                if (currentShopUpdate) currentShopUpdate();
-            }
-
-            rngRollBtn.addEventListener('click', roll);
-
-            rngAutoBtn.addEventListener('click', function() {
-                if (autoRollInterval) {
-                    clearInterval(autoRollInterval);
-                    autoRollInterval = null;
-                    rngAutoBtn.textContent = 'Auto Roll';
-                    rngAutoBtn.style.backgroundColor = '#1f6feb';
-                } else {
-                    var delay = 300 / autoSpeed;
-                    autoRollInterval = setInterval(roll, delay);
-                    rngAutoBtn.textContent = 'Stop Auto';
-                    rngAutoBtn.style.backgroundColor = '#da3633';
-                }
-            });
-            
-            function renderShop() {
-                var shopCoinsEl = document.getElementById('shopCoins');
-                var btnPotion = document.getElementById('buyPotionBtn');
-                var btnGodly = document.getElementById('buyGodlyBtn');
-                var btnPerm = document.getElementById('buyPermLuckBtn');
-                var btnCoin = document.getElementById('buyCoinBoostBtn');
-                var btnSpeed = document.getElementById('buyAutoSpeedBtn');
-                
-                if (shopCoinsEl) shopCoinsEl.textContent = coins.toLocaleString();
-                
-                function setBtn(btn, price) {
-                    if (!btn) return;
-                    if (coins >= price) {
-                        btn.disabled = false;
-                        btn.style.background = '#238636';
-                        btn.style.color = '#fff';
-                    } else {
-                        btn.disabled = true;
-                        btn.style.background = '#21262d';
-                        btn.style.color = '#6e7681';
-                    }
-                }
-                
-                setBtn(btnPotion, 10000);
-                setBtn(btnGodly, 100000);
-                setBtn(btnPerm, 50000);
-                setBtn(btnCoin, 500000);
-                setBtn(btnSpeed, 250000);
-            }
-            
-            if (rngShopBtn) {
-                rngShopBtn.addEventListener('click', function() {
-                    openShopPopup(renderShop);
-                });
-            }
-            
-            if (rngAuraListBtn) {
-                rngAuraListBtn.addEventListener('click', function() {
-                    openAuraListPopup(RARITIES);
-                });
-            }
-            
-            function buyItem(price, action) {
-                if (coins >= price) {
-                    coins -= price;
-                    action();
-                    localStorage.setItem('gurt-rng-coins', coins);
-                    updateStats();
-                    renderShop();
-                }
-            }
-            
-            var buyPotionBtn = document.getElementById('buyPotionBtn');
-            if (buyPotionBtn) buyPotionBtn.addEventListener('click', function() {
-                buyItem(10000, function() {
-                    luckPotions += 50;
-                    localStorage.setItem('gurt-rng-luckpotion', luckPotions);
-                });
-            });
-            
-            var buyGodlyBtn = document.getElementById('buyGodlyBtn');
-            if (buyGodlyBtn) buyGodlyBtn.addEventListener('click', function() {
-                buyItem(100000, function() {
-                    godlyPotions += 5;
-                    localStorage.setItem('gurt-rng-godlypotion', godlyPotions);
-                });
-            });
-            
-            var buyPermLuckBtn = document.getElementById('buyPermLuckBtn');
-            if (buyPermLuckBtn) buyPermLuckBtn.addEventListener('click', function() {
-                buyItem(50000, function() {
-                    permLuck += 0.1;
-                    localStorage.setItem('gurt-rng-permluck', permLuck);
-                });
-            });
-            
-            var buyCoinBoostBtn = document.getElementById('buyCoinBoostBtn');
-            if (buyCoinBoostBtn) buyCoinBoostBtn.addEventListener('click', function() {
-                buyItem(500000, function() {
-                    coinMult = 2;
-                    localStorage.setItem('gurt-rng-coinmult', coinMult);
-                });
-            });
-            
-            var buyAutoSpeedBtn = document.getElementById('buyAutoSpeedBtn');
-            if (buyAutoSpeedBtn) buyAutoSpeedBtn.addEventListener('click', function() {
-                buyItem(250000, function() {
-                    autoSpeed = 2;
-                    localStorage.setItem('gurt-rng-autospeed', autoSpeed);
-                });
-            });
-
-            /* Backup & Import Logic */
-            if (rngBackupBtn) {
-                rngBackupBtn.addEventListener('click', function() {
-                    setPopupView('view8');
-                    var overlay = document.getElementById('popupOverlay');
-                    overlay.classList.add(POPUP_OPEN_CLASS);
-                });
-            }
-            
-            var backupContinueBtn = document.getElementById('backupContinueBtn');
-            if (backupContinueBtn) {
-                backupContinueBtn.addEventListener('click', function() {
-                    setPopupView('view9');
-                    var code = generateSaveCode(rolls, coins, pityCounter, luckPotions, permLuck, inventory);
-                    document.getElementById('backupOutputCode').value = code;
-                });
-            }
-            
-            var backupCopyBtn = document.getElementById('backupCopyBtn');
-            if (backupCopyBtn) {
-                backupCopyBtn.addEventListener('click', function() {
-                    var input = document.getElementById('backupOutputCode');
-                    input.select();
-                    input.setSelectionRange(0, 99999);
-                    copyText(input.value, function(ok) {
-                        if (ok) {
-                            backupCopyBtn.textContent = 'Copied!';
-                            setTimeout(function() { backupCopyBtn.textContent = 'Copy to Clipboard'; }, 2000);
-                        }
-                    });
-                });
-            }
-            
-            if (rngImportBtn) {
-                rngImportBtn.addEventListener('click', function() {
-                    setPopupView('view10');
-                    document.getElementById('importInputCode').value = '';
-                    var overlay = document.getElementById('popupOverlay');
-                    overlay.classList.add(POPUP_OPEN_CLASS);
-                });
-            }
-            
-            var importContinueBtn = document.getElementById('importContinueBtn');
-            if (importContinueBtn) {
-                importContinueBtn.addEventListener('click', function() {
-                    var rawInput = document.getElementById('importInputCode').value;
-                    // Thoroughly clean the input string
-                    var code = rawInput.replace(/\s+/g, '').replace(/[“”]/g, '"').replace(/[‘’]/g, "'");
-                    
-                    setPopupView('view11');
-                    document.getElementById('importStatusTitle').textContent = 'Importing data...';
-                    document.getElementById('importStatusTitle').style.color = '#ffffff';
-                    document.getElementById('importStatusBody').textContent = 'Please wait...';
-                    
-                    setTimeout(function() {
-                        var data = parseSaveCode(code);
-                        if (data) {
-                            rolls = data.r;
-                            coins = data.c;
-                            pityCounter = data.p;
-                            luckPotions = data.l;
-                            permLuck = data.pl || 0;
-                            inventory = data.i;
-                            
-                            localStorage.setItem('gurt-rng-rolls', rolls);
-                            localStorage.setItem('gurt-rng-coins', coins);
-                            localStorage.setItem('gurt-rng-pity', pityCounter);
-                            localStorage.setItem('gurt-rng-luckpotion', luckPotions);
-                            localStorage.setItem('gurt-rng-permluck', permLuck);
-                            localStorage.setItem('gurt-rng-inv', JSON.stringify(inventory));
-                            
-                            updateStats();
-                            showImportResult(true);
-                        } else {
-                            showImportResult(false);
-                        }
-                    }, 500);
-                });
-            }
-            
-            function showImportResult(success) {
-                setPopupView('view11');
-                var title = document.getElementById('importStatusTitle');
-                var body = document.getElementById('importStatusBody');
-                
-                if (success) {
-                    title.textContent = 'Import successful!';
-                    title.style.color = '#3fb950';
-                    body.textContent = 'Your data has been restored.';
-                } else {
-                    title.textContent = 'Import failed!';
-                    title.style.color = '#f85149';
-                    body.textContent = 'Invalid code or code not found.';
-                }
-                
-                setTimeout(function() {
-                    closePopup();
-                }, 5000);
-            }
-
-            updateStats();
-        }
-        
-        /* ================================================================
-           Save Code Generator & Parser (Base64 URL-Safe)
-           ================================================================ */
-        function generateSaveCode(r, c, p, l, pl, inv) {
-            var data = { r: r, c: c, p: p, l: l, pl: pl, i: inv };
-            var str = JSON.stringify(data);
-            try {
-                // Encode to standard base64, then make it URL-safe
-                var b64 = btoa(unescape(encodeURIComponent(str)));
-                return b64.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-            } catch (e) {
-                return '';
-            }
-        }
-        
-        function parseSaveCode(code) {
-            if (!code) return null;
-            try {
-                // Restore URL-safe characters back to standard base64
-                var b64 = code.replace(/-/g, '+').replace(/_/g, '/');
-                
-                // Add padding back
-                while (b64.length % 4) {
-                    b64 += '=';
-                }
-                
-                var jsonStr = decodeURIComponent(escape(atob(b64)));
-                var data = JSON.parse(jsonStr);
-                
-                if (typeof data.r !== 'undefined' && typeof data.c !== 'undefined' && data.i) {
-                    return data;
-                }
-                return null;
-            } catch (e) {
-                return null;
-            }
         }
 
         /* ================================================================
@@ -3881,9 +2447,15 @@
                 panel.classList.toggle('active', on);
                 if (on) {
                     var scroller = panel.querySelector('.scroll-container');
-                    if (scroller) scroller.scrollTop = 0;
+                    if (scroller && panel.id !== 'panel-ipa-search') scroller.scrollTop = 0;
                 }
             });
+
+            if (tabId === 'ipa-search') {
+                ipaEnsureData(function () {
+                    if (!IPA_SHOWN) ipaRun();
+                });
+            }
         }
 
         function onTabKeydown(event) {
@@ -3947,9 +2519,6 @@
 
         initPopup();
         buildTabs();
-        initMinesweeper();
-        initSnake();
-        initRandomizer();
         refreshLatestLinks();
     })();
     </script>
