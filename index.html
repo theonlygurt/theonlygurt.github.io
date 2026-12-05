@@ -493,17 +493,6 @@
             font-weight: 400;
             margin-top: 4px;
         }
-        .contributions-section {
-            margin-bottom: 16px;
-            text-align: left;
-        }
-        .contributions-section p {
-            color: #ffffff;
-            font-size: 0.8rem;
-            font-weight: 400;
-            margin: 0;
-        }
-        .contributions-section .note-list li { font-size: 0.8rem; }
         /* ---- IPA Searcher ---- */
         .ipa-search { width: 100%; }
         .ipa-status {
@@ -809,7 +798,7 @@
         <hr class="divider reveal">
         <div class="about-section reveal">
             <h2 class="section-title">About</h2>
-            <p class="about-text">Hello, I am Gurt! I am a 15 years old student who learns about coding in Rust, Javascript and HTML!</p>
+            <p class="about-text">Hello, I am Gurt! I am a [Insert age] years old student who learns about coding in Rust, Javascript and HTML!</p>
         </div>
         <div class="skills-container reveal">
             <h2 class="section-title">Skills</h2>
@@ -843,14 +832,6 @@
         <div class="slider-section reveal">
             <div class="slider-nav" role="tablist" aria-label="Sections"></div>
             <div class="slider-content"></div>
-        </div>
-        <div class="contributions-section reveal">
-            <h2 class="section-title">Contributions</h2>
-            <ul class="note-list">
-                <li>@kysonloll, @pizzaman590, @2p4j, @3v9h, @oed6, @khoilovesyou: suggesting IPAs, helping me getting IPAs</li>
-                <li>@diewhip, @meowlbee : motivated me</li>
-                <li>@Nyasami: letting me use her Ksign and dns links</li>
-            </ul>
         </div>
         <hr class="divider reveal">
         <p class="footer-text reveal">Made with ❤️ by Gurt</p>
@@ -924,6 +905,10 @@
         function ghLatest(repo, filename) {
             return 'https://github.com/' + repo + '/releases/latest/download/' + filename;
         }
+        
+        // Đã cập nhật toàn bộ icon thành link ảnh chung (giống CYPWN / Delta)
+        var SHARED_ICON = 'https://raw.githubusercontent.com/theonlygurt/theonlygurt.github.io/main/Images/IMG_2084.jpeg';
+
         var TABS = [
             {
                 id: 'repos',
@@ -931,7 +916,7 @@
                 items: [
                     {
                         title: 'Arceus X',
-                        icon: 'Images/IMG_2084.jpeg',
+                        icon: SHARED_ICON,
                         iconAlt: 'Arceus X',
                         desc: 'Roblox executor for Android (iOS soon)',
                         btn: 'Go there!',
@@ -940,7 +925,7 @@
                     },
                     {
                         title: 'Delta',
-                        icon: 'Images/IMG_2084.jpeg',
+                        icon: SHARED_ICON,
                         iconAlt: 'Delta',
                         desc: 'Roblox Executor. Supports iOS and Android',
                         btn: 'Go there!',
@@ -949,7 +934,7 @@
                     },
                     {
                         title: 'CYPWN discord server',
-                        icon: 'Images/IMG_2084.jpeg',
+                        icon: SHARED_ICON,
                         iconAlt: 'CYPWN',
                         desc: 'Join the official CYPWN Discord community.',
                         btn: 'Go there!',
@@ -957,7 +942,7 @@
                     },
                     {
                         title: 'CYPWN Repo',
-                        icon: 'Images/IMG_2084.jpeg',
+                        icon: SHARED_ICON,
                         iconAlt: 'CYPWN Repo',
                         desc: 'Add the CYPWN repo to your signer.',
                         btn: 'Go there!',
@@ -965,7 +950,7 @@
                     },
                     {
                         title: 'BVN REPO telegram',
-                        icon: 'https://telegram.org/img/t_logo.png',
+                        icon: SHARED_ICON,
                         iconAlt: 'BVN Repo Telegram',
                         desc: 'Join the official BVN Repo Telegram channel - new IPAs, updates and support.',
                         btn: 'Go there!',
@@ -974,9 +959,8 @@
                     },
                     {
                         title: 'BVN REPO',
-                        icon: '',
+                        icon: SHARED_ICON,
                         iconAlt: 'BVN Repo',
-                        placeholder: 'B',
                         desc: 'Browse the BVN Repo website - full IPA library, updated daily.',
                         btn: 'Go there!',
                         href: 'https://bvnrepo.xyz/',
@@ -984,10 +968,8 @@
                     },
                     {
                         title: 'BCSFE discord server',
-                        icon: '',
+                        icon: SHARED_ICON,
                         iconAlt: 'BCSFE',
-                        placeholder: 'B',
-                        placeholderVariant: 'discord',
                         desc: 'Join the BCSFE Discord community.',
                         btn: 'Go there!',
                         href: 'https://discord.gg/xfD72CDPj5',
@@ -995,10 +977,8 @@
                     },
                     {
                         title: 'Taurus spotify discord server',
-                        icon: '',
+                        icon: SHARED_ICON,
                         iconAlt: 'Taurus Spotify',
-                        placeholder: 'T',
-                        placeholderVariant: 'spotify',
                         desc: 'Join the Taurus Spotify Discord community.',
                         btn: 'Go there!',
                         href: 'https://discord.gg/f7DG3nBtmC',
@@ -1006,10 +986,8 @@
                     },
                     {
                         title: 'robuxvien.com',
-                        icon: '',
+                        icon: SHARED_ICON,
                         iconAlt: 'robuxvien.com',
-                        placeholder: 'R',
-                        placeholderVariant: 'robux',
                         desc: 'web cày thuê gamepass blox robux vv ut',
                         btn: 'Go there!',
                         href: 'https://robuxvien.com/',
@@ -1017,10 +995,8 @@
                     },
                     {
                         title: 'robuxvien.com server hỗ trợ',
-                        icon: '',
+                        icon: SHARED_ICON,
                         iconAlt: 'robuxvien.com server hỗ trợ',
-                        placeholder: 'R',
-                        placeholderVariant: 'discord',
                         desc: 'Discord server hỗ trợ của robuxvien.com.',
                         btn: 'Go there!',
                         href: 'https://discord.gg/mdJw7pJkaP',
@@ -1515,38 +1491,6 @@
             if (btn) btn.focus();
         }
         
-        var currentShopUpdate = null;
-        function openShopPopup(updateCb) {
-            var overlay = document.getElementById('popupOverlay');
-            if (!overlay) return;
-            setPopupView('view6');
-            popupLastFocus = document.activeElement;
-            overlay.classList.add(POPUP_OPEN_CLASS);
-            currentShopUpdate = updateCb;
-            if (updateCb) updateCb(); // Initial render
-        }
-        
-        function openAuraListPopup(rarities) {
-            var overlay = document.getElementById('popupOverlay');
-            var container = document.getElementById('auraListContainer');
-            if (!overlay || !container) return;
-            
-            var html = '';
-            for (var i = 0; i < rarities.length; i++) {
-                var r = rarities[i];
-                var inv = 100 / r.chance;
-                var invStr = inv % 1 === 0 ? inv.toLocaleString() : inv.toFixed(1);
-                html += '<div class="aura-list-item">';
-                html += '<span class="' + r.class + '">' + r.name + '</span>';
-                html += '<span>1/' + invStr + '</span>';
-                html += '</div>';
-            }
-            container.innerHTML = html;
-            
-            setPopupView('view7');
-            popupLastFocus = document.activeElement;
-            overlay.classList.add(POPUP_OPEN_CLASS);
-        }
         function closePopup() {
             var overlay = document.getElementById('popupOverlay');
             if (!overlay) return;
@@ -1557,7 +1501,6 @@
             popupLastFocus = null;
             popupCurrentSecondView = null;
             pendingActionUrl = null;
-            currentShopUpdate = null;
             
             var toasts = document.querySelectorAll('.popup-toast');
             for (var i = 0; i < toasts.length; i++) {
