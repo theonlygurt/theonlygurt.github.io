@@ -570,7 +570,11 @@
 
         .ipa-search .scroll-container { max-height: 62vh; }
 
-        .ipa-search .app-item { padding: 10px 12px; }
+        .ipa-search .app-item {
+            padding: 10px 12px;
+            background-color: rgba(13, 17, 23, 0.72);
+            border-color: rgba(48, 54, 61, 0.55);
+        }
 
         .ipa-search .app-icon,
         .ipa-search .app-icon-placeholder {
@@ -586,15 +590,72 @@
         }
 
         .ipa-search .app-desc {
-            font-size: 0.7rem;
-            color: #8b949e;
+            font-size: 0.78rem;
+            color: #c9d1d9;
+            line-height: 1.4;
             overflow-wrap: break-word;
             word-break: break-word;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
         }
 
         .ipa-search .app-meta {
-            font-size: 0.66rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3px 8px;
+            font-size: 0.72rem;
+            color: #98a3ae;
+            line-height: 1.4;
+        }
+
+        .ipa-search .app-tag { white-space: nowrap; }
+
+        .ipa-search .app-bid {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.68rem;
+            color: #8b949e;
+            overflow-wrap: break-word;
+            word-break: break-all;
+        }
+
+        .ipa-providers {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 8px 0 4px;
+            text-align: left;
+        }
+
+        .ipa-provider {
+            font-family: inherit;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #c9d1d9;
+            background-color: rgba(33, 38, 45, 0.6);
+            border: 1px solid rgba(48, 54, 61, 0.9);
+            padding: 6px 10px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .ipa-provider:hover {
+            border-color: #1f6feb;
+            color: #ffffff;
+        }
+
+        .ipa-provider.active {
+            background-color: #1f6feb;
+            border-color: #1f6feb;
+            color: #ffffff;
+        }
+
+        .ipa-provider-hint {
             color: #6e7681;
+            font-size: 0.66rem;
+            text-align: left;
+            margin-bottom: 6px;
         }
 
         .ipa-acts {
@@ -973,392 +1034,8 @@
 
         var TABS = [
             {
-                id: 'ipas-tipas',
-                label: 'IPAs/TIPAs/DEBs',
-                searchable: true,
-                sort: 'az-num-last',
-                items: [
-                    {
-                        title: 'TrollinstallerDark IPA',
-                        icon: 'https://raw.githubusercontent.com/rockylabs-dev/TrollInstallerDark/main/Resources/Icon.png',
-                        iconAlt: 'TrollinstallerDark',
-                        desc: 'Supports iOS 14.0-16.6.1 on arm64',
-                        href: ghLatest('rockylabs-dev/TrollInstallerDark', 'TrollInstallerDark.ipa')
-                    },
-                    {
-                        title: 'TrollinstallerX IPA',
-                        icon: 'https://raw.githubusercontent.com/alfiecg24/TrollInstallerX/main/Resources/Icon.png',
-                        iconAlt: 'TrollinstallerX',
-                        desc: 'Supports iOS 14.0-15.8.6, iOS 16.0-16.6.1 on both arm64 and arm64e, recommended unless on iOS 15.8.7-15.8.8',
-                        href: ghLatest('alfiecg24/TrollInstallerX', 'TrollInstallerX.ipa')
-                    },
-                    {
-                        title: 'Dopamine rootless IPA',
-                        icon: 'Images/IMG_3003.png',
-                        iconAlt: 'Dopamine',
-                        desc: 'A rootless semi-untethered jailbreak for iOS 15.0 - 17.3.1 (arm64e), iOS 15.0 - 18.7.1, 26.0 - 26.0.1 (A12/A13) and iOS 15.0 - 18.7.1 (arm64)',
-                        href: ghLatest('opa334/Dopamine', 'Dopamine.ipa')
-                    },
-                    {
-                        title: 'Dopamine2 Roothide IPA',
-                        icon: 'https://raw.githubusercontent.com/roothide/Dopamine2-roothide/2.x/Application/Dopamine/Assets.xcassets/AppIcon.appiconset/Icon-60%403x.png',
-                        iconAlt: 'Dopamine2 Roothide',
-                        desc: 'Roothide jailbreak for ios 15-16.7.16(arm64) and 15.0-16.5.1(arm64e)',
-                        href: ghLatest('roothide/Dopamine2-roothide', 'Dopamine.ipa')
-                    },
-                    {
-                        title: 'Relaxin IPA',
-                        placeholder: '?',
-                        desc: 'Roothide jailbreak for A12-M2 idevices. Supports iOS 16.5-18.7.1, 26.0-26.0.1 for A12-13, iOS 16.5-17.3.1 for A14+',
-                        href: 'https://github.com/5hux1n/relaxin/releases/download/v0.5.4/Relaxin-v0.5.4.ipa',
-                        repo: '5hux1n/relaxin',
-                        assetMatch: /^Relaxin-v[\d.]+\.ipa$/i
-                    },
-                    {
-                        title: 'Appstore++ TIPA',
-                        icon: 'Images/IMG_3090.jpeg',
-                        iconAlt: 'Appstore++',
-                        desc: "An App that's used to downgrade appstore-installed apps!",
-                        href: 'https://github.com/CokePokes/AppStorePlus-TrollStore/releases/download/v2.2.14-1/AppStorePlus-v2.2.14-1.tipa',
-                        repo: 'CokePokes/AppStorePlus-TrollStore',
-                        assetMatch: /^AppStorePlus-v[\d.\-]+\.tipa$/i
-                    },
-                    {
-                        title: 'TrollDecrypt TIPA',
-                        icon: 'Images/IMG_3131.jpeg',
-                        iconAlt: 'TrollDecrypt',
-                        desc: 'iOS IPA Decrypter for TrollStore',
-                        href: ghLatest('donato-fiore/TrollDecrypt', 'TrollDecrypt.tipa')
-                    },
-                    {
-                        title: 'TrollTools TIPA',
-                        icon: 'https://raw.githubusercontent.com/sourcelocation/TrollTools/main/TrollTools/Assets.xcassets/64.imageset/TrollUtils.png',
-                        iconAlt: 'TrollTools',
-                        desc: 'Revolutionizing iOS 15 customisation',
-                        href: ghLatest('sourcelocation/TrollTools', 'TrollTools.tipa')
-                    },
-                    {
-                        title: 'TrollFools TIPA',
-                        icon: 'https://raw.githubusercontent.com/Lessica/TrollFools/main/Artworks/AppIconMarketing-240.png',
-                        iconAlt: 'TrollFools',
-                        desc: 'In-place tweak injection with insert_dylib and ChOma',
-                        href: 'https://github.com/Lessica/TrollFools/releases/download/v4.3-253/TrollFools_4.3-253.tipa',
-                        repo: 'Lessica/TrollFools',
-                        assetMatch: /^TrollFools_[\d.\-]+\.tipa$/i
-                    },
-                    {
-                        title: 'AirTroller TIPA',
-                        icon: 'https://raw.githubusercontent.com/sourcelocation/AirTroller/main/AirTroller/Assets.xcassets/AppIcon.appiconset/Artboard.png',
-                        iconAlt: 'AirTroller',
-                        desc: 'AirDrop spammer / flooder to troll friends. Sends AirDrops until the receiving device explodes :D',
-                        href: 'https://github.com/sourcelocation/AirTroller/releases/download/1.1.1/AirTroller-1.1.1.tipa',
-                        repo: 'sourcelocation/AirTroller',
-                        assetMatch: /^AirTroller-[\d.]+\.tipa$/i
-                    },
-                    {
-                        title: 'The Free VPN IPA',
-                        placeholder: 'VPN',
-                        desc: "A cracked VPN, very good to use(yes, the name's literally The Free VPN 😭, credits to CYPWN repo)",
-                        href: 'https://ipa.cypwn.xyz/serve/get.php?md5=7dbdef6206049effaa5847f0fe195459'
-                    },
-                    {
-                        title: 'ClassiCube IPA',
-                        icon: 'Images/IMG_3133.jpeg',
-                        iconAlt: 'ClassiCube',
-                        desc: 'a minecraft old beta emulator(pretty light)',
-                        href: 'https://cdn.classiccube.net/client/latest/ClassiCube.ipa'
-                    },
-                    {
-                        title: 'Nyxian IPA',
-                        placeholder: '?',
-                        desc: 'A full native IDE and a userspace microkernel for building and running iOS apps entirely on-device. offline, unjailbroken, iOS 18.4 through iOS 27 Beta 4',
-                        href: ghLatest('emexlab/Nyxian', 'Nyxian.ipa')
-                    },
-                    {
-                        title: 'Raincord IPA',
-                        icon: 'https://github.com/ra1ncord/rain/blob/main/src/assets/rain.png?raw=true',
-                        iconAlt: 'Raincord',
-                        desc: 'A custom Discord client for Mobile! Designed to be lightweight and feature packed',
-                        href: ghLatest('ra1ncord/RainTweak', 'RainTweak.ipa')
-                    },
-                    {
-                        title: 'Reynard IPA',
-                        icon: 'https://github.com/minh-ton/reynard-browser/blob/main/browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png?raw=true',
-                        iconAlt: 'Reynard',
-                        desc: "Reynard is a Gecko-based web browser for iOS 13+. Unlike other browsers on iOS that are forced to use Apple's WebKit engine (including Safari and all third-party browsers), Reynard uses Gecko. This is the same engine that powers the Firefox browser on desktop and Android devices. Requires JIT",
-                        href: ghLatest('minh-ton/reynard-browser', 'Reynard.ipa')
-                    },
-                    {
-                        title: 'Blinker Fluid IPA',
-                        placeholder: 'Browser',
-                        desc: "An experimental Chromium Blink + V8 browser for iOS. Runs without Apple's WebKit engine. Requires JIT",
-                        popup: {
-                            title: 'HEADS UP!',
-                            body: 'Download the ipa/tipa suitable for your phone then (sign and) install it!',
-                            goText: 'Go there!',
-                            goUrl: 'https://github.com/Nodesclock/Blinker-Fluid/releases/tag/v.0.3.1'
-                        }
-                    },
-                    {
-                        title: 'Soundcloud modded IPA',
-                        icon: 'Images/IMG_3210.jpeg',
-                        iconAlt: 'Soundcloud',
-                        desc: 'Modded version of Soundcloud. Made by GLESign',
-                        btn: 'Unavailable',
-                        blockedStyle: true,
-                        popup: {
-                            title: 'HEADS UP!',
-                            body: "Join their official Telegram group to get the IPA.",
-                            goText: 'Go there!',
-                            goUrl: 'https://t.me/glesign',
-                            secondView: {
-                                title: 'LINK READY',
-                                body: 'Copy the link or jump straight to Telegram.',
-                                copyText: 'https://t.me/glesign',
-                                redirectUrl: 'https://t.me/glesign'
-                            }
-                        }
-                    },
-                    {
-                        title: 'EeveeSpotify IPA',
-                        icon: 'Images/IMG_4357.jpeg',
-                        iconAlt: 'EeveeSpotify',
-                        desc: 'Spotify modded. From Apptesters',
-                        forceUnavailable: true,
-                        warnTitle: 'WARNING!',
-                        warnBody: 'This specific version on this website is out of date. Please go to their official Telegram server to get the newest ipa file.',
-                        btn: 'Unavailable',
-                        href: 'https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-06-2026/EeveeSpotify_9.1.50_Premium_%40thisismanpreets_apptesters.org.ipa',
-                        repo: 'apptesters-org/AppTesters_Repo',
-                        assetMatch: /EeveeSpotify.*\.ipa$/i
-                    },
-                    {
-                        title: 'Eeveespotifyrepublic IPA',
-                        icon: 'Images/IMG_4357.jpeg',
-                        iconAlt: 'Eeveespotifyrepublic',
-                        desc: 'EeveeSpotify Republic version',
-                        forceUnavailable: true,
-                        warnTitle: 'WARNING!',
-                        warnBody: 'This specific version on this website is out of date. Please go to their official Telegram server to get the newest ipa file.',
-                        btn: 'Unavailable',
-                        href: 'https://github.com/v8vptjgydb-svg/Eeveespotify-IPA-Link/releases/download/Cracks/EeveeSpotify-6.6.2-9.1.28-patched.ipa',
-                        repo: 'v8vptjgydb-svg/Eeveespotify-IPA-Link',
-                        assetMatch: /EeveeSpotify.*patched\.ipa$/i
-                    },
-                    {
-                        title: 'Eeveespotify Reincarnated IPA',
-                        icon: 'https://raw.githubusercontent.com/SideloadLabs/EeveeSpotifyReincarnated/refs/heads/Master/Assets/AppIcon/EeveeCustom%402x.png',
-                        iconAlt: 'Eeveespotify Reincarnated',
-                        desc: 'Self-explanatory',
-                        forceUnavailable: true,
-                        blueUnavailable: true,
-                        warnTitle: 'WARNING!',
-                        warnBody: 'This specific version on this website is out of date. Please go to their official Telegram server to get the newest ipa file.',
-                        btn: 'Unavailable',
-                        href: 'https://files.catbox.moe/1qbbn8.ipa'
-                    },
-                    {
-                        title: 'Taurus Spotify',
-                        icon: 'Images/IMG_4357.jpeg',
-                        iconAlt: 'Taurus Spotify',
-                        desc: 'A better spotify mod, recommended',
-                        href: 'https://drive.google.com/drive/folders/1t4_9uHxkEvNb_kaJYROa64U5VGzoRoqc?usp=sharing',
-                        btn: 'Download',
-                        external: true
-                    },
-                    {
-                        title: 'Vibetok IPA',
-                        icon: 'Images/IMG_3246.jpeg',
-                        iconAlt: 'Vibetok',
-                        desc: 'Best tiktok mod for iOS besides BHtiktok+',
-                        btn: 'Unavailable',
-                        blockedStyle: true,
-                        popup: {
-                            title: 'HEADS UP!',
-                            body: "Join their official Telegram channel to get the IPA.",
-                            goText: 'Go there!',
-                            goUrl: 'https://t.me/DENS0R',
-                            secondView: {
-                                title: 'LINK READY',
-                                body: 'Copy the link or jump straight to Telegram.',
-                                copyText: 'https://t.me/DENS0R',
-                                redirectUrl: 'https://t.me/DENS0R'
-                            }
-                        }
-                    },
-                    {
-                        title: 'Gtok DEB',
-                        icon: 'Images/IMG_2084.jpeg',
-                        iconAlt: 'Gtok',
-                        desc: 'A tiktok mod better than vibetok. inject this using Ksign/Feather or any signer than can inject. works well on rootless jailbroken phones but not on roothide(may not work properly)',
-                        btn: 'Unavailable',
-                        blockedStyle: true,
-                        popup: {
-                            title: 'HEADS UP!',
-                            body: "Due to the fact that i can't keep up with the updates, Kindly go to their official Telegram channel for ipa/deb files!",
-                            goText: 'Go there!',
-                            goUrl: 'https://t.me/g_tweaks',
-                            secondView: {
-                                title: 'LINK READY',
-                                body: 'Copy the link or jump straight to Telegram.',
-                                copyText: 'https://t.me/g_tweaks',
-                                redirectUrl: 'https://t.me/g_tweaks'
-                            }
-                        }
-                    },
-                    {
-                        title: 'Henge IPA',
-                        icon: 'https://raw.githubusercontent.com/Leviidev/Henge/refs/heads/main/docs/icon.png',
-                        iconAlt: 'Henge',
-                        desc: 'An App that runs MacOS on your iPhone! requires ios 17.0 and newer, A14/M1 or newer chip & >43gb free.',
-                        repo: 'Leviidev/Henge',
-                        assetMatch: /^Henge.*\.ipa$/i
-                    },
-                    {
-                        title: 'Husk IPA',
-                        icon: 'https://raw.githubusercontent.com/Leviidev/Husk/refs/heads/main/src/app/Husk/Assets.xcassets/AppIcon.appiconset/Icon-Default.png',
-                        iconAlt: 'Husk',
-                        desc: 'Runs APK files and its variations on iOS gpu! requires JIT.',
-                        repo: 'Leviidev/Husk',
-                        assetMatch: /^Husk.*\.ipa$/i
-                    },
-                    {
-                        title: 'Utsuro IPA',
-                        icon: 'https://raw.githubusercontent.com/Leviidev/Utsuro/refs/heads/main/docs/icon.png',
-                        iconAlt: 'Utsuro',
-                        desc: 'Runs Xbox games on iOS and ipadOS! Requires JIT.',
-                        repo: 'Leviidev/Utsuro',
-                        assetMatch: /^Utsuro.*\.ipa$/i
-                    },
-                    {
-                        title: 'OldOS IPA',
-                        icon: 'Images/IMG_3257.jpeg',
-                        iconAlt: 'OldOS',
-                        desc: 'Recreating a fully functional version of iOS 4 in SwiftUI.',
-                        href: ghLatest('zzanehip/The-OldOS-Project', 'OldOS.ipa')
-                    },
-                    {
-                        title: 'Amethyst Remastered IPA',
-                        icon: 'https://raw.githubusercontent.com/herbrine8403/Amethyst-iOS-MyRemastered/refs/heads/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png',
-                        iconAlt: 'Amethyst',
-                        desc: 'The remastered version of Amethyst Launcher',
-                        href: 'https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/releases/download/5.0.0/Air-5.0.0.ipa',
-                        repo: 'herbrine8403/Amethyst-iOS-MyRemastered',
-                        assetMatch: /\.ipa$/i
-                    },
-                    {
-                        title: 'Minecraft IPA',
-                        placeholder: '🟫',
-                        placeholderVariant: 'minecraft',
-                        desc: 'Minecraft bedrock cracked',
-                        href: 'https://github.com/v8vptjgydb-svg/Eeveespotify-IPA-Link/releases/download/Cracks2/Minecraft_1.21.124_1788118038.ipa',
-                        repo: 'v8vptjgydb-svg/Eeveespotify-IPA-Link',
-                        assetMatch: /^Minecraft_.*\.ipa$/i
-                    },
-                    {
-                        title: 'ByeTunes IPA',
-                        placeholder: '🎵',
-                        placeholderVariant: 'music',
-                        desc: "ByeTunes is a native iOS app that lets you inject music (MP3, M4A, FLAC, WAV) and ringtones directly into your device's media library—without needing a computer connection for every sync. It communicates directly with the iOS media database, giving you the power to manage your music on your terms.",
-                        href: ghLatest('EduAlexxis/ByeTunes', 'ByeTunes.ipa')
-                    },
-                    {
-                        title: 'IbisPaint prime X',
-                        icon: 'Images/IMG_2084.jpeg',
-                        iconAlt: 'IbisPaint prime X',
-                        desc: 'IbisPaint X++ premium unlocked. Signed by LeTi.',
-                        href: 'https://github.com/theonlygurt/theonlygurt.github.io/releases/download/1.0.11/ibis.Paint.X++_14.0.0_15.0_LeTi.ipa'
-                    },
-                    {
-                        title: 'YouProEXTRA',
-                        icon: 'https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png',
-                        iconAlt: 'YouProEXTRA',
-                        desc: 'YouTube IPA builder packed with customizable tweaks. Also Known as Youtubemaxxing.',
-                        href: 'https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa4/YouTubePlus_21.24.3_5.2.2.ipa',
-                        repo: 'mrdrvt99/YouProEXTRA',
-                        assetMatch: /\.ipa$/i
-                    },
-                    {
-                        title: 'NeoFreeBird IPA',
-                        icon: 'https://raw.githubusercontent.com/NeoFreeBird/app/refs/heads/main/assets/main/Custom-Icon-00160x60%402x.png',
-                        iconAlt: 'NeoFreeBird',
-                        desc: 'modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.',
-                        href: 'https://github.com/NeoFreeBird/app/releases/download/2.2/NeoFreeBird-2.2-Twitter-11.35.ipa',
-                        repo: 'NeoFreeBird/app',
-                        assetMatch: /^NeoFreeBird-.*\.ipa$/i
-                    },
-                    {
-                        title: 'XeniOS',
-                        icon: 'https://raw.githubusercontent.com/xenios-jp/XeniOS/refs/heads/xenios/assets/apple/xenios-readme-icon.png',
-                        iconAlt: 'XeniOS',
-                        desc: 'The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.',
-                        href: ghLatest('xenios-jp/XeniOS', 'xenios_ios_iphone_ipad.ipa')
-                    },
-                    {
-                        title: 'VirtualMac DEB',
-                        icon: 'https://raw.githubusercontent.com/nfzerox/VirtualMacOniPad/refs/heads/main/VirtualMac/assets/VirtualMac.png',
-                        iconAlt: 'VirtualMac',
-                        desc: 'People have dreamed of running macOS on iPad for more than a decade. Today, that dream comes true. With Virtual Mac, iPad finally breaks free from iPadOS, enabling pro apps like Xcode, Terminal, Final Cut Pro, Logic Pro, and Pixelmator Pro to run directly on device. Requires iPad Pro (M1, M2) or iPad Air (M1) running iPadOS 14 up to 16.3.1. requires an iPad Pro (M1, M2) or iPad Air (M1) running iPadOS 14 up to 16.3.1. iPad Pro models with 1 TB or 2 TB of storage have 16 GB of RAM and provide the best performance and experience.',
-                        href: 'https://github.com/nfzerox/VirtualMacOniPad/releases/download/1.2.3/VirtualMac_1.2.3.deb',
-                        repo: 'nfzerox/VirtualMacOniPad',
-                        assetMatch: /^VirtualMac_.*\.deb$/i
-                    },
-                    {
-                        title: 'TrollApps IPA',
-                        icon: 'https://raw.githubusercontent.com/TheResonanceTeam/TrollApps/refs/heads/main/assets/ResonanceStoreIcon.png',
-                        iconAlt: 'TrollApps',
-                        desc: 'TrollApps is an alternative to the iOS App Store for TrollStore users. TrollApps allows users to download apps from repositories and install them directly in TrollStore. TrollApps works on iOS 14.0 and up; make sure to be on the latest version of TrollStore. You require a TrollStore 1.0 / 2.0 compatible device, and TrollStore must be installed to use this application. It is also required that you enable schema urls within TrollStore.',
-                        href: 'https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa',
-                        repo: 'TheResonanceTeam/TrollApps',
-                        assetMatch: /\.ipa$/i
-                    },
-                    {
-                        title: 'BunnyTweak',
-                        icon: 'https://avatars.githubusercontent.com/u/222484597?s=200&v=4',
-                        iconAlt: 'BunnyTweak',
-                        desc: "Tweak to inject Bunny and OpenInDiscord into Discord. Forked from VendettaTweak and modified to match with BunnyXposed's behavior.",
-                        href: 'https://github.com/pyoncord/BunnyTweak/releases/latest/download/Bunny.ipa'
-                    },
-                    {
-                        title: 'KettuTweak',
-                        icon: 'https://avatars.githubusercontent.com/u/222484597?s=200&v=4',
-                        iconAlt: 'KettuTweak',
-                        desc: 'Tweak to inject Kettu into discord',
-                        href: ghLatest('C0C0B01/KettuTweak', 'KettuTweak.ipa')
-                    },
-                    {
-                        title: '3105 IPA',
-                        icon: 'https://raw.githubusercontent.com/YangJiiii/3105/refs/heads/main/docs/images/app-icon.png',
-                        iconAlt: '3105',
-                        desc: 'A native iOS workspace for app-container files, portable patches, limited cleanup, and PosterBoard wallpaper packages. Supports ios 17.0-18.7.1, 26.0-26.6.1 and 27.0db1-4. Requires In-app purchase to use',
-                        href: 'https://files.catbox.moe/0vdb4d.ipa'
-                    },
-                    {
-                        title: '3105 IPA cracked',
-                        icon: 'https://raw.githubusercontent.com/YangJiiii/3105/refs/heads/main/docs/images/app-icon.png',
-                        iconAlt: '3105 cracked',
-                        desc: 'Cracked version of 3105',
-                        btn: 'Unavailable',
-                        blockedStyle: true,
-                        warnTitle: 'WARNING!',
-                        warnBody: 'This specific app on this website may not work due to it being outdated. Use it with your own risk!',
-                        forceUnavailable: true,
-                        href: 'https://files.catbox.moe/5ozsac.ipa'
-                    },
-                    {
-                        title: 'stikdebug IPA',
-                        icon: 'https://raw.githubusercontent.com/StikDebug/StikDebug/refs/heads/main/assets/StikDebug.png',
-                        iconAlt: 'stikdebug',
-                        desc: 'An on-device debugger/JIT enabler for iOS versions 17.4+ powered by idevice.',
-                        href: 'https://github.com/StikDebug/StikDebug/releases/download/3.1.9/StikDebug-3.1.9.ipa',
-                        repo: 'StikDebug/StikDebug',
-                        assetMatch: /^StikDebug-[\d.]+\.ipa$/
-                    }
-                ]
-            },
-            {
-                id: 'others',
-                label: 'Others',
+                id: 'repos',
+                label: 'Repos and stuff',
                 items: [
                     {
                         title: 'Arceus X',
@@ -1393,6 +1070,25 @@
                         desc: 'Add the CYPWN repo to your signer.',
                         btn: 'Go there!',
                         specialPopup: 'cypwn-repo'
+                    },
+                    {
+                        title: 'BVN REPO telegram',
+                        icon: 'https://telegram.org/img/t_logo.png',
+                        iconAlt: 'BVN Repo Telegram',
+                        desc: 'Join the official BVN Repo Telegram channel - new IPAs, updates and support.',
+                        btn: 'Go there!',
+                        href: 'https://t.me/bvnrepo',
+                        external: true
+                    },
+                    {
+                        title: 'BVN REPO',
+                        icon: '',
+                        iconAlt: 'BVN Repo',
+                        placeholder: 'B',
+                        desc: 'Browse the BVN Repo website - full IPA library, updated daily.',
+                        btn: 'Go there!',
+                        href: 'https://bvnrepo.xyz/',
+                        external: true
                     }
                 ]
             },
@@ -1407,12 +1103,43 @@
            IPA Searcher (index from fastsign.dev)
            ================================================================ */
         var IPA_PAGE = 50;
+        var IPA_CACHE = {};
         var IPA_ROWS = null;
-        var IPA_LOADING = false;
+        var IPA_LOADING = null;
         var IPA_WAITERS = [];
         var IPA_SHOWN = 0;
         var IPA_HITS = null;
         var IPA_UI = null;
+        var IPA_PROVIDER = 'fastsign';
+
+        var IPA_PROVIDERS = {
+            fastsign: {
+                key: 'fastsign',
+                label: 'FastSign.dev',
+                tag: 'fastsign.dev',
+                script: 'ipa-index.js',
+                global: 'IPA_INDEX',
+                infoUrl: function (it) {
+                    return 'https://fastsign.dev/app/' + encodeURIComponent(it.id);
+                },
+                site: 'https://fastsign.dev'
+            },
+            apptesters: {
+                key: 'apptesters',
+                label: 'AppTesters',
+                tag: 'apptesters.org',
+                script: 'apptesters-index.js',
+                global: 'APP_TESTERS_INDEX',
+                infoUrl: function () {
+                    return 'https://apps.apptesters.org/';
+                },
+                site: 'https://apptesters.org/'
+            }
+        };
+
+        function ipaProvider() {
+            return IPA_PROVIDERS[IPA_PROVIDER] || IPA_PROVIDERS.fastsign;
+        }
 
         function ipaNorm(s) {
             return String(s || '').toLowerCase()
@@ -1431,13 +1158,20 @@
             if (IPA_UI && IPA_UI.status) IPA_UI.status.textContent = text || '';
         }
 
-        function ipaBuildIndex() {
-            var raw = Array.isArray(window.IPA_INDEX) ? window.IPA_INDEX : [];
+        function ipaCleanText(text) {
+            return String(text || '')
+                .replace(/[\u200b-\u200f\u202a-\u202e\ufeff]/g, '')
+                .replace(/https?:\/\/\S+/g, '')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function ipaBuildIndex(raw) {
             var out = [];
             for (var i = 0; i < raw.length; i++) {
                 var r = raw[i] || [];
                 if (!r[1]) continue;
-                var desc = String(r[8] || '').slice(0, 180);
+                var desc = ipaCleanText(r[8]).slice(0, 220);
                 out.push({
                     id: r[0] || '',
                     name: String(r[1]),
@@ -1447,6 +1181,7 @@
                     icon: r[5] || '',
                     dl: r[6] || '',
                     date: r[7] || '',
+                    desc: desc,
                     nName: ipaNorm(r[1]),
                     nDev: ipaNorm(r[3]),
                     nBid: ipaNorm(r[4]),
@@ -1460,33 +1195,48 @@
             return out;
         }
 
+        function ipaFinishWaiters() {
+            var waiters = IPA_WAITERS;
+            IPA_WAITERS = [];
+            for (var i = 0; i < waiters.length; i++) {
+                try { waiters[i](); } catch (e) {}
+            }
+        }
+
         function ipaEnsureData(cb) {
-            if (IPA_ROWS) {
+            var key = IPA_PROVIDER;
+
+            if (IPA_CACHE[key]) {
+                IPA_ROWS = IPA_CACHE[key];
                 if (cb) cb();
                 return;
             }
-            if (cb) IPA_WAITERS.push(cb);
-            if (IPA_LOADING) return;
 
-            IPA_LOADING = true;
-            ipaStatus('Loading index...');
+            if (cb) IPA_WAITERS.push(cb);
+            if (IPA_LOADING === key) return;
+
+            IPA_LOADING = key;
+            ipaStatus('Loading ' + ipaProvider().label + ' index...');
 
             var s = document.createElement('script');
-            s.src = 'ipa-index.js';
+            s.src = ipaProvider().script;
             s.async = true;
             s.onload = function () {
-                IPA_ROWS = ipaBuildIndex();
-                IPA_LOADING = false;
-                var waiters = IPA_WAITERS;
-                IPA_WAITERS = [];
-                for (var i = 0; i < waiters.length; i++) {
-                    try { waiters[i](); } catch (e) {}
+                var g = ipaProvider().global;
+                var raw = Array.isArray(window[g]) ? window[g] : [];
+                IPA_CACHE[key] = ipaBuildIndex(raw);
+                IPA_LOADING = null;
+                if (IPA_PROVIDER === key) IPA_ROWS = IPA_CACHE[key];
+                if (!IPA_CACHE[key].length) {
+                    ipaStatus('The ' + ipaProvider().label + ' index is empty or failed to load.');
                 }
+                ipaFinishWaiters();
             };
             s.onerror = function () {
-                IPA_LOADING = false;
-                IPA_WAITERS = [];
-                ipaStatus('Index not loaded - make sure ipa-index.js sits next to index.html.');
+                IPA_LOADING = null;
+                ipaStatus('Could not load ' + ipaProvider().label +
+                    ' index - make sure ' + ipaProvider().script + ' sits next to index.html.');
+                ipaFinishWaiters();
             };
             document.head.appendChild(s);
         }
@@ -1512,19 +1262,27 @@
         }
 
         function ipaRun() {
-            if (!IPA_ROWS || !IPA_UI) return;
+            if (!IPA_UI) return;
 
             var value = IPA_UI.input.value;
             var q = ipaNorm(value);
-            var total;
 
             IPA_UI.scroll.textContent = '';
             IPA_SHOWN = 0;
 
+            if (!IPA_ROWS) {
+                ipaStatus('Loading ' + ipaProvider().label + ' index...');
+                ipaEnsureData(ipaRun);
+                return;
+            }
+
+            var total;
+
             if (!q) {
                 IPA_HITS = null;
                 total = IPA_ROWS.length;
-                ipaStatus(total.toLocaleString('en-US') + ' IPAs indexed (fastsign.dev) - newest first');
+                ipaStatus(total.toLocaleString('en-US') + ' apps in the ' +
+                    ipaProvider().label + ' library - newest first');
             } else {
                 var terms = q.split(/\s+/).filter(Boolean);
                 var hits = [];
@@ -1538,7 +1296,7 @@
                 IPA_HITS = hits.map(function (h) { return h[1]; });
                 total = IPA_HITS.length;
                 ipaStatus(total.toLocaleString('en-US') + ' result' + (total === 1 ? '' : 's') +
-                    ' for "' + value.trim() + '"');
+                    ' for "' + value.trim() + '" on ' + ipaProvider().label);
             }
 
             if (total === 0) {
@@ -1578,6 +1336,7 @@
         }
 
         function ipaRow(it) {
+            var provider = ipaProvider();
             var row = document.createElement('div');
             row.className = 'app-item';
 
@@ -1598,28 +1357,42 @@
             title.textContent = it.name;
             info.appendChild(title);
 
-            var bits = [];
-            if (it.ver) bits.push('v' + it.ver);
-            if (it.dev) bits.push(it.dev);
-            if (it.bid) bits.push(it.bid);
-            if (bits.length) {
-                var desc = document.createElement('span');
-                desc.className = 'app-desc';
-                desc.textContent = bits.join('  ·  ');
-                info.appendChild(desc);
+            if (it.desc) {
+                var blurb = document.createElement('span');
+                blurb.className = 'app-desc';
+                blurb.textContent = it.desc;
+                info.appendChild(blurb);
             }
 
-            if (it.date) {
+            var facts = [];
+            var verLine = it.ver ? 'Version ' + it.ver : '';
+            if (it.date) verLine += (verLine ? '  ·  ' : '') + ipaFmtDate(it.date);
+            if (verLine) facts.push(verLine);
+            if (it.dev) facts.push('by ' + it.dev);
+
+            if (facts.length) {
                 var meta = document.createElement('span');
                 meta.className = 'app-meta';
-                meta.textContent = ipaFmtDate(it.date);
+                for (var f = 0; f < facts.length; f++) {
+                    var fact = document.createElement('span');
+                    fact.className = 'app-tag';
+                    fact.textContent = facts[f];
+                    meta.appendChild(fact);
+                }
                 info.appendChild(meta);
+            }
+
+            if (it.bid) {
+                var bundle = document.createElement('span');
+                bundle.className = 'app-bid';
+                bundle.textContent = it.bid;
+                info.appendChild(bundle);
             }
 
             left.appendChild(info);
             row.appendChild(left);
 
-            var infoUrl = 'https://fastsign.dev/app/' + encodeURIComponent(it.id);
+            var infoUrl = provider.infoUrl(it);
             var dlUrl = isSafeHref(it.dl) ? it.dl.trim() : infoUrl;
 
             var acts = document.createElement('div');
@@ -1649,6 +1422,31 @@
             return row;
         }
 
+        function ipaSelectProvider(key) {
+            if (!IPA_PROVIDERS[key]) return;
+
+            IPA_PROVIDER = key;
+            IPA_ROWS = IPA_CACHE[key] || null;
+            IPA_HITS = null;
+            IPA_SHOWN = 0;
+
+            if (IPA_UI) {
+                var buttons = IPA_UI.providers.querySelectorAll('.ipa-provider');
+                Array.prototype.forEach.call(buttons, function (btn) {
+                    var on = btn.getAttribute('data-provider') === key;
+                    btn.classList.toggle('active', on);
+                    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+                });
+                if (IPA_UI.scroll) IPA_UI.scroll.textContent = '';
+                if (IPA_UI.more) IPA_UI.more.style.display = 'none';
+                if (IPA_UI.hint) IPA_UI.hint.textContent = 'Results come from ' + ipaProvider().tag + '.';
+            }
+
+            ipaEnsureData(ipaRun);
+            ipaRun();
+            if (IPA_UI && IPA_UI.input) IPA_UI.input.focus();
+        }
+
         function buildIpaSearch(panel) {
             var wrap = document.createElement('div');
             wrap.className = 'ipa-search';
@@ -1669,6 +1467,30 @@
             input.setAttribute('inputmode', 'search');
             searchWrap.appendChild(input);
 
+            var providers = document.createElement('div');
+            providers.className = 'ipa-providers';
+            providers.setAttribute('role', 'group');
+            providers.setAttribute('aria-label', 'Choose IPA source');
+
+            var providerKeys = ['fastsign', 'apptesters'];
+            for (var p = 0; p < providerKeys.length; p++) {
+                var pkey = providerKeys[p];
+                var pbtn = document.createElement('button');
+                pbtn.type = 'button';
+                pbtn.className = 'ipa-provider' + (pkey === IPA_PROVIDER ? ' active' : '');
+                pbtn.setAttribute('data-provider', pkey);
+                pbtn.setAttribute('aria-pressed', pkey === IPA_PROVIDER ? 'true' : 'false');
+                pbtn.textContent = IPA_PROVIDERS[pkey].label;
+                (function (k) {
+                    pbtn.addEventListener('click', function () { ipaSelectProvider(k); });
+                })(pkey);
+                providers.appendChild(pbtn);
+            }
+
+            var hint = document.createElement('div');
+            hint.className = 'ipa-provider-hint';
+            hint.textContent = 'Results come from ' + ipaProvider().tag + '.';
+
             var status = document.createElement('div');
             status.className = 'ipa-status';
             status.textContent = 'Select this tab to load the index.';
@@ -1682,12 +1504,21 @@
             more.textContent = 'Load more';
 
             wrap.appendChild(searchWrap);
+            wrap.appendChild(providers);
+            wrap.appendChild(hint);
             wrap.appendChild(status);
             wrap.appendChild(scroll);
             wrap.appendChild(more);
             panel.appendChild(wrap);
 
-            IPA_UI = { input: input, status: status, scroll: scroll, more: more };
+            IPA_UI = {
+                input: input,
+                providers: providers,
+                hint: hint,
+                status: status,
+                scroll: scroll,
+                more: more
+            };
 
             var timer = null;
             input.addEventListener('input', function () {
