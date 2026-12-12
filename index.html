@@ -76,23 +76,16 @@
             transform: translateY(0);
         }
         @media (prefers-reduced-motion: reduce) {
-            .js-ready .reveal {
-                opacity: 1;
-                transform: none;
-                transition: none;
-            }
+            .js-ready .reveal { opacity: 1; transform: none; transition: none; }
         }
-        .btn:focus-visible,
-        .btn-install:focus-visible,
-        .slider-btn:focus-visible,
-        .avatar-link:focus-visible,
-        .search-input:focus-visible,
-        .popup-btn:focus-visible,
-        .ipa-mini:focus-visible,
-        .ipa-more:focus-visible {
+        
+        .btn:focus-visible, .btn-install:focus-visible, .slider-btn:focus-visible,
+        .avatar-link:focus-visible, .search-input:focus-visible, .popup-btn:focus-visible,
+        .ipa-mini:focus-visible, .ipa-more:focus-visible {
             outline: 2px solid #58a6ff;
             outline-offset: 2px;
         }
+        
         .avatar-link {
             display: inline-block;
             border-radius: 0px;
@@ -107,26 +100,11 @@
             margin-bottom: 12px;
             display: block;
         }
-        h1 {
-            color: #ffffff;
-            font-size: 1.35rem;
-            margin-bottom: 6px;
-        }
-        p.subtitle {
-            color: #ffffff;
-            font-size: 0.9rem;
-            margin-bottom: 16px;
-        }
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-        .btn,
-        a.btn,
-        a.btn:link,
-        a.btn:visited,
-        a.btn:active {
+        h1 { color: #ffffff; font-size: 1.35rem; margin-bottom: 6px; }
+        p.subtitle { color: #ffffff; font-size: 0.9rem; margin-bottom: 16px; }
+        .links { display: flex; flex-direction: column; gap: 10px; }
+        
+        .btn, a.btn, a.btn:link, a.btn:visited, a.btn:active {
             display: block;
             background-color: rgba(33, 38, 45, 0.4);
             color: #ffffff !important;
@@ -139,39 +117,22 @@
             font-size: 0.95rem;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
-        .btn:hover,
-        a.btn:hover,
-        a.btn:focus {
+        .btn:hover, a.btn:hover, a.btn:focus {
             background-color: rgba(48, 54, 61, 0.6);
             border-color: #8b949e;
             color: #58a6ff !important;
             -webkit-text-fill-color: #58a6ff !important;
         }
-        .divider {
-            border: 0;
-            height: 1px;
-            background: rgba(48, 54, 61, 0.3);
-            margin: 16px 0;
-        }
+        
+        .divider { border: 0; height: 1px; background: rgba(48, 54, 61, 0.3); margin: 16px 0; }
         .about-section { text-align: left; margin-bottom: 16px; }
-        .section-title {
-            color: #ffffff;
-            font-size: 1rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            text-align: left;
-        }
-        .about-text {
-            color: #ffffff;
-            font-size: 0.9rem;
-            line-height: 1.5;
-            text-indent: 16px;
-        }
+        .section-title { color: #ffffff; font-size: 1rem; font-weight: 700; margin-bottom: 8px; text-align: left; }
+        .about-text { color: #ffffff; font-size: 0.9rem; line-height: 1.5; text-indent: 16px; }
+        
         .skills-container { margin-top: 12px; margin-bottom: 16px; }
         .skills-box {
             background-color: rgba(13, 17, 23, 0.15);
             border: 1px solid rgba(48, 54, 61, 0.3);
-            border-radius: 0px;
             padding: 12px;
             display: flex;
             justify-content: space-around;
@@ -179,50 +140,29 @@
         }
         .skill-item { display: block; text-align: center; min-width: 64px; }
         .skill-icon {
-            display: block !important;
-            width: 36px;
-            height: 36px;
-            object-fit: contain;
-            filter: brightness(0) invert(1);
-            margin: 0 auto 6px;
+            display: block !important; width: 36px; height: 36px;
+            object-fit: contain; filter: brightness(0) invert(1); margin: 0 auto 6px;
         }
         .color-icon { filter: none; }
         .skill-name {
-            display: block !important;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            font-size: 0.8rem;
-            font-weight: 500;
+            display: block !important; color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important; font-size: 0.8rem; font-weight: 500;
         }
+        
         .hobbies-container { margin-top: 16px; margin-bottom: 16px; }
-        .hobbies-list {
-            list-style: none;
-            padding: 0;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
+        .hobbies-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
         .hobby-tag {
             background-color: rgba(13, 17, 23, 0.15);
             border: 1px solid rgba(48, 54, 61, 0.3);
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            padding: 6px 12px;
-            border-radius: 0px;
-            font-size: 0.85rem;
-            font-weight: 500;
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
+            padding: 6px 12px; font-size: 0.85rem; font-weight: 500;
         }
-        .slider-section {
-            margin-top: 16px;
-            margin-bottom: 16px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
+        
+        /* Slider Nav */
+        .slider-section { margin-top: 16px; margin-bottom: 16px; display: flex; flex-direction: column; align-items: center; }
         .slider-nav {
             background-color: rgba(13, 17, 23, 0.15);
             border: 1px solid rgba(48, 54, 61, 0.3);
-            border-radius: 0px;
             padding: 4px;
             display: flex;
             width: 100%;
@@ -231,73 +171,75 @@
             scrollbar-width: none;
         }
         .slider-nav::-webkit-scrollbar { display: none; }
-        .slider-btn,
-        button.slider-btn,
-        .slider-nav .slider-btn {
+        .slider-btn, button.slider-btn, .slider-nav .slider-btn {
             flex: 1;
             background: none;
             border: none;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
             padding: 8px 14px;
             font-size: 0.85rem;
             font-weight: 600;
             cursor: pointer;
-            border-radius: 0px;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
-        .slider-btn.active,
-        button.slider-btn.active,
-        .slider-nav .slider-btn.active {
+        .slider-btn.active, button.slider-btn.active, .slider-nav .slider-btn.active {
             background-color: #1f6feb;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
             box-shadow: 0 2px 8px rgba(31, 111, 235, 0.4);
         }
         .slider-content { width: 100%; margin-top: 12px; text-align: left; }
         .tab-pane { display: none; }
         .tab-pane.active { display: block; }
-        .search-wrap { margin-bottom: 10px; }
-        .search-input {
-            width: 100%;
-            background-color: rgba(13, 17, 23, 0.2);
-            border: 1px solid rgba(48, 54, 61, 0.3);
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
+
+        /* --- App Item UI --- */
+        .app-item {
+            background-color: rgba(13, 17, 23, 0.72);
+            border: 1px solid rgba(48, 54, 61, 0.55);
             padding: 10px 12px;
-            border-radius: 0px;
-            font-family: inherit;
-            font-size: 0.85rem;
-            line-height: 1.2;
-            -webkit-appearance: none;
-            appearance: none;
-            transition: border-color 0.3s ease, background-color 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 10px;
+            text-align: left;
         }
-        .search-input::placeholder {
-            color: #8b949e;
-            -webkit-text-fill-color: #8b949e;
-            opacity: 1;
+        .app-left { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
+        .app-icon { width: 40px; height: 40px; object-fit: cover; flex-shrink: 0; }
+        .app-icon-placeholder {
+            width: 40px; height: 40px; background-color: #21262d; border: 1px solid #30363d;
+            display: flex; align-items: center; justify-content: center;
+            color: #8b949e; font-size: 0.85rem; font-weight: bold; flex-shrink: 0;
         }
-        .search-input:focus {
-            outline: none;
-            border-color: #58a6ff;
-            background-color: rgba(22, 27, 34, 0.6);
+        .app-info { display: flex; flex-direction: column; gap: 4px; text-align: left; min-width: 0; }
+        .app-title {
+            color: #ffffff; font-size: 0.88rem; font-weight: 700; line-height: 1.3;
+            overflow-wrap: break-word; word-break: break-word;
         }
-        .search-input::-webkit-search-decoration,
-        .search-input::-webkit-search-cancel-button,
-        .search-input::-webkit-search-results-button,
-        .search-input::-webkit-search-results-decoration {
-            -webkit-appearance: none;
-            appearance: none;
+        .app-desc {
+            color: #c9d1d9; font-size: 0.78rem; line-height: 1.4;
+            overflow-wrap: break-word; word-break: break-word;
+            display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
         }
-        .search-empty {
-            color: #ffffff;
-            font-size: 0.8rem;
-            padding: 20px 4px;
-            text-align: center;
+
+        /* Nút Go there! */
+        .btn-install, a.btn-install, button.btn-install {
+            background-color: #1f6feb;
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
+            text-decoration: none; font-weight: 600; font-size: 0.75rem;
+            padding: 8px 14px; white-space: nowrap;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            display: inline-block; flex-shrink: 0; border: 1px solid #1f6feb;
+            cursor: pointer; font-family: inherit;
         }
+        .btn-install:active { transform: scale(0.96); }
+        .btn-install:hover, a.btn-install:hover, button.btn-install:hover {
+            background-color: #388bfd; border-color: #388bfd;
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
+        }
+
+        /* --- Shared Scroll Container cho cả 2 tab --- */
         .scroll-container {
-            max-height: 320px;
+            max-height: 55vh; /* Giới hạn chiều cao để web không bị dài */
             overflow-y: auto;
             padding-right: 4px;
             scrollbar-width: thin;
@@ -305,482 +247,100 @@
         }
         .scroll-container::-webkit-scrollbar { width: 4px; }
         .scroll-container::-webkit-scrollbar-track { background: rgba(13, 17, 23, 0.1); }
-        .scroll-container::-webkit-scrollbar-thumb { background: #30363d; border-radius: 0px; }
-        .app-item {
-            background-color: rgba(13, 17, 23, 0.2);
-            border: 1px solid rgba(48, 54, 61, 0.3);
-            border-radius: 0px;
-            padding: 12px 14px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            margin-bottom: 10px;
-        }
-        .app-left {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex: 1;
-            min-width: 0;
-        }
-        .app-icon {
-            width: 44px;
-            height: 44px;
-            border-radius: 0px;
-            object-fit: cover;
-            flex-shrink: 0;
-        }
-        .app-icon-placeholder {
-            width: 44px;
-            height: 44px;
-            border-radius: 0px;
-            background-color: #21262d;
-            border: 1px solid #30363d;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #8b949e;
-            font-size: 0.85rem;
-            font-weight: bold;
-            flex-shrink: 0;
-        }
-        .app-icon-placeholder--minecraft {
-            background-color: #8B5A2B;
-            border-color: #5C3A1E;
-            color: #fff;
-            font-size: 28px;
-        }
-        .app-icon-placeholder--music {
-            background-color: #1f6feb;
-            border-color: #1f6feb;
-            color: #fff;
-            font-size: 28px;
-        }
-        .app-icon-placeholder--discord {
-            background-color: #5865f2;
-            border-color: #5865f2;
-            color: #fff;
-            font-size: 1.1rem;
-        }
-        .app-icon-placeholder--spotify {
-            background-color: #1db954;
-            border-color: #1db954;
-            color: #fff;
-            font-size: 1.1rem;
-        }
-        .app-icon-placeholder--robux {
-            background-color: #00a2ff;
-            border-color: #00a2ff;
-            color: #fff;
-            font-size: 1.1rem;
-        }
-        .app-info {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-            text-align: left;
-            min-width: 0;
-        }
-        .app-title {
-            color: #ffffff;
-            font-size: 1rem;
-            font-weight: 700;
-        }
-        .app-desc {
-            color: #ffffff;
-            font-size: 0.75rem;
-            line-height: 1.35;
-            word-wrap: break-word;
-            white-space: normal;
-            overflow-wrap: break-word;
-        }
-        .note-item {
-            background-color: rgba(13, 17, 23, 0.2);
-            border: 1px solid rgba(48, 54, 61, 0.3);
-            border-radius: 0px;
-            padding: 14px;
-            margin-bottom: 10px;
-            text-align: left;
-        }
-        .note-title {
-            color: #ffffff;
-            font-size: 0.95rem;
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
-        .note-list { list-style: none; padding: 0; }
-        .note-list li {
-            color: #ffffff;
-            font-size: 0.75rem;
-            line-height: 1.4;
-            margin-bottom: 4px;
-            position: relative;
-            padding-left: 12px;
-        }
-        .note-list li::before {
-            content: "-";
-            position: absolute;
-            left: 0;
-            color: #ffffff;
-        }
-        .btn-install,
-        a.btn-install,
-        button.btn-install {
-            background-color: #1f6feb;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.85rem;
-            padding: 8px 16px;
-            border-radius: 0px;
-            white-space: nowrap;
-            transition: background-color 0.3s ease, transform 0.1s ease;
-            display: inline-block;
-            flex-shrink: 0;
-            border: none;
-            cursor: pointer;
-            font-family: inherit;
-        }
-        .btn-install:active { transform: scale(0.96); }
-        .btn-install:hover,
-        a.btn-install:hover,
-        button.btn-install:hover {
-            background-color: #388bfd;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-        }
-        .btn-install--blocked {
-            background-color: #21262d;
-            color: #6e7681 !important;
-            -webkit-text-fill-color: #6e7681 !important;
-            cursor: not-allowed;
-            pointer-events: none;
-        }
-        
-        .btn-install--blocked.btn-install--clickable {
-            pointer-events: auto;
-            cursor: pointer;
-        }
-        .btn-install--blocked.btn-install--clickable:hover {
-            background-color: #30363d;
-            color: #c9d1d9 !important;
-            -webkit-text-fill-color: #c9d1d9 !important;
-        }
-        .btn-install--orange {
-            background-color: #d29922;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            border: 1px solid #d29922;
-        }
-        .btn-install--orange:hover {
-            background-color: #e3b341;
-            border-color: #e3b341;
-        }
-        
-        .btn-install--blue-unavailable {
-            background-color: #1f6feb;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-        }
-        .btn-install--blue-unavailable:hover {
-            background-color: #388bfd;
-        }
-        .footer-text {
-            color: #ffffff;
-            font-size: 0.75rem;
-            font-weight: 400;
-            margin-top: 4px;
-        }
+        .scroll-container::-webkit-scrollbar-thumb { background: #30363d; }
+
+        .footer-text { color: #ffffff; font-size: 0.75rem; font-weight: 400; margin-top: 4px; }
+
         /* ---- IPA Searcher ---- */
         .ipa-search { width: 100%; }
-        .ipa-status {
-            color: #8b949e;
-            font-size: 0.72rem;
-            line-height: 1.4;
-            text-align: left;
-            margin-bottom: 8px;
-            min-height: 1em;
+        .ipa-status { color: #8b949e; font-size: 0.72rem; line-height: 1.4; text-align: left; margin-bottom: 8px; min-height: 1em; }
+        .search-wrap { margin-bottom: 10px; }
+        .search-input {
+            width: 100%; background-color: rgba(13, 17, 23, 0.2); border: 1px solid rgba(48, 54, 61, 0.3);
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
+            padding: 10px 12px; font-family: inherit; font-size: 0.85rem; line-height: 1.2;
+            -webkit-appearance: none; appearance: none; transition: border-color 0.3s ease;
         }
-        .ipa-search .scroll-container { max-height: 62vh; }
-        .ipa-search .app-item {
-            padding: 10px 12px;
-            background-color: rgba(13, 17, 23, 0.72);
-            border-color: rgba(48, 54, 61, 0.55);
-        }
-        .ipa-search .app-icon,
-        .ipa-search .app-icon-placeholder {
-            width: 40px;
-            height: 40px;
-        }
-        .ipa-search .app-title {
-            font-size: 0.88rem;
-            line-height: 1.3;
-            overflow-wrap: break-word;
-            word-break: break-word;
-        }
-        .ipa-search .app-desc {
-            font-size: 0.78rem;
-            color: #c9d1d9;
-            line-height: 1.4;
-            overflow-wrap: break-word;
-            word-break: break-word;
-            display: -webkit-box;
-            -webkit-line-clamp: 2;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-        }
-        .ipa-search .app-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 3px 8px;
-            font-size: 0.72rem;
-            color: #98a3ae;
-            line-height: 1.4;
-        }
+        .search-input::placeholder { color: #8b949e; -webkit-text-fill-color: #8b949e; opacity: 1; }
+        .search-input:focus { outline: none; border-color: #58a6ff; background-color: rgba(22, 27, 34, 0.6); }
+        .search-empty { color: #ffffff; font-size: 0.8rem; padding: 20px 4px; text-align: center; }
+        
+        .ipa-search .app-meta { display: flex; flex-wrap: wrap; gap: 3px 8px; font-size: 0.72rem; color: #98a3ae; line-height: 1.4; }
         .ipa-search .app-tag { white-space: nowrap; }
-        .ipa-search .app-bid {
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-            font-size: 0.68rem;
-            color: #8b949e;
-            overflow-wrap: break-word;
-            word-break: break-all;
-        }
-        .ipa-providers {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-            margin: 8px 0 4px;
-            text-align: left;
-        }
+        .ipa-search .app-bid { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; color: #8b949e; overflow-wrap: break-word; word-break: break-all; }
+        
+        .ipa-providers { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; text-align: left; }
         .ipa-provider {
-            font-family: inherit;
-            font-size: 0.7rem;
-            font-weight: 600;
-            color: #c9d1d9;
-            background-color: rgba(33, 38, 45, 0.6);
-            border: 1px solid rgba(48, 54, 61, 0.9);
-            padding: 6px 10px;
-            cursor: pointer;
-            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+            font-family: inherit; font-size: 0.7rem; font-weight: 600; color: #c9d1d9;
+            background-color: rgba(33, 38, 45, 0.6); border: 1px solid rgba(48, 54, 61, 0.9);
+            padding: 6px 10px; cursor: pointer; transition: all 0.2s ease;
         }
-        .ipa-provider:hover {
-            border-color: #1f6feb;
-            color: #ffffff;
+        .ipa-provider:hover { border-color: #1f6feb; color: #ffffff; }
+        .ipa-provider.active { background-color: #1f6feb; border-color: #1f6feb; color: #ffffff; }
+        .ipa-provider-hint { color: #6e7681; font-size: 0.66rem; text-align: left; margin-bottom: 6px; }
+        
+        .ipa-acts { display: flex; flex-direction: column; gap: 6px; flex-shrink: 0; width: 72px; }
+        .ipa-mini, a.ipa-mini:link, a.ipa-mini:visited, a.ipa-mini:active {
+            display: block; width: 100%; box-sizing: border-box; text-align: center;
+            font-size: 0.72rem; font-weight: 600; padding: 6px 4px;
+            border: 1px solid rgba(48, 54, 61, 0.6); background-color: rgba(33, 38, 45, 0.4);
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
+            text-decoration: none; white-space: nowrap; transition: all 0.25s;
         }
-        .ipa-provider.active {
-            background-color: #1f6feb;
-            border-color: #1f6feb;
-            color: #ffffff;
-        }
-        .ipa-provider-hint {
-            color: #6e7681;
-            font-size: 0.66rem;
-            text-align: left;
-            margin-bottom: 6px;
-        }
-        .ipa-acts {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            flex-shrink: 0;
-            width: 72px;
-        }
-        .ipa-mini,
-        a.ipa-mini:link,
-        a.ipa-mini:visited,
-        a.ipa-mini:active {
-            display: block;
-            width: 100%;
-            box-sizing: border-box;
-            text-align: center;
-            font-size: 0.72rem;
-            font-weight: 600;
-            padding: 6px 4px;
-            border: 1px solid rgba(48, 54, 61, 0.6);
-            background-color: rgba(33, 38, 45, 0.4);
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            text-decoration: none;
-            white-space: nowrap;
-            transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-                        color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .ipa-mini:hover,
-        .ipa-mini:focus {
-            background-color: rgba(48, 54, 61, 0.6);
-            color: #58a6ff !important;
-            -webkit-text-fill-color: #58a6ff !important;
-        }
-        .ipa-mini--primary,
-        a.ipa-mini--primary:link,
-        a.ipa-mini--primary:visited {
-            background-color: #1f6feb;
-            border-color: #1f6feb;
-        }
-        .ipa-mini--primary:hover,
-        .ipa-mini--primary:focus {
-            background-color: #388bfd;
-            border-color: #388bfd;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-        }
+        .ipa-mini:hover, .ipa-mini:focus { background-color: rgba(48, 54, 61, 0.6); color: #58a6ff !important; -webkit-text-fill-color: #58a6ff !important; }
+        .ipa-mini--primary, a.ipa-mini--primary:link, a.ipa-mini--primary:visited { background-color: #1f6feb; border-color: #1f6feb; }
+        .ipa-mini--primary:hover, .ipa-mini--primary:focus { background-color: #388bfd; border-color: #388bfd; color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
+        
         .ipa-more {
-            display: none;
-            width: 100%;
-            margin-top: 10px;
-            padding: 9px 12px;
-            background-color: rgba(33, 38, 45, 0.4);
-            border: 1px solid rgba(48, 54, 61, 0.4);
-            color: #ffffff;
-            font-family: inherit;
-            font-size: 0.78rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-                        color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            display: none; width: 100%; margin-top: 10px; padding: 9px 12px;
+            background-color: rgba(33, 38, 45, 0.4); border: 1px solid rgba(48, 54, 61, 0.4);
+            color: #ffffff; font-family: inherit; font-size: 0.78rem; font-weight: 600;
+            cursor: pointer; transition: all 0.25s;
         }
-        .ipa-more:hover,
-        .ipa-more:focus {
-            background-color: rgba(48, 54, 61, 0.6);
-            color: #58a6ff;
-        }
+        .ipa-more:hover, .ipa-more:focus { background-color: rgba(48, 54, 61, 0.6); color: #58a6ff; }
+
         /* ---- popup ---- */
         .popup-overlay {
-            position: fixed;
-            inset: 0;
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 16px;
-            background-color: rgba(13, 17, 23, 0.7);
-            -webkit-backdrop-filter: blur(12px) saturate(120%);
-            backdrop-filter: blur(12px) saturate(120%);
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+            position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+            padding: 16px; background-color: rgba(13, 17, 23, 0.7);
+            -webkit-backdrop-filter: blur(12px) saturate(120%); backdrop-filter: blur(12px) saturate(120%);
+            opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0s linear 0.3s;
         }
-        .popup-overlay.is-open {
-            opacity: 1;
-            visibility: visible;
-            transition: opacity 0.3s ease, visibility 0s linear 0s;
-        }
+        .popup-overlay.is-open { opacity: 1; visibility: visible; transition: opacity 0.3s ease, visibility 0s linear 0s; }
         .popup-box {
-            background-color: rgba(22, 27, 34, 0.95);
-            border: 1px solid #30363d;
-            border-radius: 0px;
-            padding: 24px 20px 20px;
-            max-width: 360px;
-            width: 100%;
-            text-align: center;
+            background-color: rgba(22, 27, 34, 0.95); border: 1px solid #30363d;
+            padding: 24px 20px 20px; max-width: 360px; width: 100%; text-align: center;
             box-shadow: 0 16px 48px rgba(0, 0, 0, 0.7);
-            transform: scale(0.95);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            transform: scale(0.95); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
-        
-        .popup-overlay.is-open .popup-box {
-            transform: scale(1);
-        }
-        .popup-title {
-            color: #ffffff;
-            font-size: 1.15rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-            letter-spacing: 0.02em;
-        }
-        .popup-body {
-            color: #ffffff;
-            font-size: 0.85rem;
-            line-height: 1.5;
-            margin-bottom: 20px;
-        }
-        .popup-actions {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
+        .popup-overlay.is-open .popup-box { transform: scale(1); }
+        .popup-title { color: #ffffff; font-size: 1.15rem; font-weight: 700; margin-bottom: 12px; }
+        .popup-body { color: #ffffff; font-size: 0.85rem; line-height: 1.5; margin-bottom: 20px; }
+        .popup-actions { display: flex; flex-direction: column; gap: 8px; }
         .popup-btn {
-            display: block;
-            width: 100%;
-            background-color: #1f6feb;
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            border: 1px solid #1f6feb;
-            padding: 12px 16px;
-            border-radius: 0px;
-            font-family: inherit;
-            font-weight: 700;
-            font-size: 0.9rem;
-            line-height: 1.3;
-            cursor: pointer;
-            text-decoration: none;
-            text-align: center;
-            transition: background-color 0.2s ease, border-color 0.2s ease;
+            display: block; width: 100%; background-color: #1f6feb;
+            color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
+            border: 1px solid #1f6feb; padding: 12px 16px;
+            font-family: inherit; font-weight: 700; font-size: 0.9rem;
+            cursor: pointer; text-decoration: none; text-align: center; transition: all 0.2s;
         }
-        .popup-btn:hover {
-            background-color: #388bfd;
-            border-color: #388bfd;
-        }
-        .popup-btn--ghost {
-            background-color: transparent;
-            color: #8b949e !important;
-            -webkit-text-fill-color: #8b949e !important;
-            border: 1px solid #30363d;
-            font-weight: 600;
-        }
-        .popup-btn--ghost:hover {
-            background-color: #21262d;
-            border-color: #8b949e;
-        }
-        
-        .popup-btn--danger {
-            background-color: #da3633;
-            border-color: #da3633;
-        }
-        .popup-btn--danger:hover {
-            background-color: #f85149;
-            border-color: #f85149;
-        }
-        .popup-toast {
-            display: block;
-            margin-top: 10px;
-            font-size: 0.75rem;
-            color: #3fb950;
-            opacity: 0;
-            transition: opacity 0.2s ease;
-            height: 1em;
-        }
+        .popup-btn:hover { background-color: #388bfd; border-color: #388bfd; }
+        .popup-btn--ghost { background-color: transparent; color: #8b949e !important; -webkit-text-fill-color: #8b949e !important; border: 1px solid #30363d; font-weight: 600; }
+        .popup-btn--ghost:hover { background-color: #21262d; border-color: #8b949e; }
+        .popup-btn--danger { background-color: #da3633; border-color: #da3633; }
+        .popup-btn--danger:hover { background-color: #f85149; border-color: #f85149; }
+        .popup-toast { display: block; margin-top: 10px; font-size: 0.75rem; color: #3fb950; opacity: 0; transition: opacity 0.2s ease; height: 1em; }
         .popup-toast.is-shown { opacity: 1; }
+        
         /* View switching */
-        .popup-overlay[data-view="view1"] .popup-view2,
-        .popup-overlay[data-view="view1"] .popup-view3,
-        .popup-overlay[data-view="view1"] .popup-view4,
-        .popup-overlay[data-view="view1"] .popup-view5 { display: none; }
-        .popup-overlay[data-view="view2"] .popup-view1,
-        .popup-overlay[data-view="view2"] .popup-view3,
-        .popup-overlay[data-view="view2"] .popup-view4,
-        .popup-overlay[data-view="view2"] .popup-view5 { display: none; }
-        .popup-overlay[data-view="view3"] .popup-view1,
-        .popup-overlay[data-view="view3"] .popup-view2,
-        .popup-overlay[data-view="view3"] .popup-view4,
-        .popup-overlay[data-view="view3"] .popup-view5 { display: none; }
-        .popup-overlay[data-view="view4"] .popup-view1,
-        .popup-overlay[data-view="view4"] .popup-view2,
-        .popup-overlay[data-view="view4"] .popup-view3,
-        .popup-overlay[data-view="view4"] .popup-view5 { display: none; }
-        .popup-overlay[data-view="view5"] .popup-view1,
-        .popup-overlay[data-view="view5"] .popup-view2,
-        .popup-overlay[data-view="view5"] .popup-view3,
-        .popup-overlay[data-view="view5"] .popup-view4 { display: none; }
+        .popup-overlay[data-view="view1"] .popup-view2, .popup-overlay[data-view="view1"] .popup-view3, .popup-overlay[data-view="view1"] .popup-view4, .popup-overlay[data-view="view1"] .popup-view5 { display: none; }
+        .popup-overlay[data-view="view2"] .popup-view1, .popup-overlay[data-view="view2"] .popup-view3, .popup-overlay[data-view="view2"] .popup-view4, .popup-overlay[data-view="view2"] .popup-view5 { display: none; }
+        .popup-overlay[data-view="view3"] .popup-view1, .popup-overlay[data-view="view3"] .popup-view2, .popup-overlay[data-view="view3"] .popup-view4, .popup-overlay[data-view="view3"] .popup-view5 { display: none; }
+        .popup-overlay[data-view="view4"] .popup-view1, .popup-overlay[data-view="view4"] .popup-view2, .popup-overlay[data-view="view4"] .popup-view3, .popup-overlay[data-view="view4"] .popup-view5 { display: none; }
+        .popup-overlay[data-view="view5"] .popup-view1, .popup-overlay[data-view="view5"] .popup-view2, .popup-overlay[data-view="view5"] .popup-view3, .popup-overlay[data-view="view5"] .popup-view4 { display: none; }
+        
         @media (prefers-reduced-motion: reduce) {
-            .avatar-link,
-            .btn,
-            .btn-install,
-            .slider-btn,
-            .popup-overlay,
-            .popup-box { transition: none; }
+            .avatar-link, .btn, .btn-install, .slider-btn, .popup-overlay, .popup-box { transition: none; }
         }
     </style>
 </head>
@@ -835,9 +395,9 @@
         <hr class="divider reveal">
         <p class="footer-text reveal">Made with ❤️ by Gurt</p>
     </div>
+    
     <div class="popup-overlay" id="popupOverlay" role="dialog" aria-modal="true" aria-labelledby="popupTitle" aria-describedby="popupBody" data-view="view1">
         <div class="popup-box">
-            <!-- view 1: Generic Popup -->
             <div class="popup-view1">
                 <h2 class="popup-title" id="popupTitle"></h2>
                 <p class="popup-body" id="popupBody"></p>
@@ -846,7 +406,6 @@
                     <button class="popup-btn popup-btn--ghost" id="popupCancel" type="button">Cancel</button>
                 </div>
             </div>
-            <!-- view 2: Copy / Redirect -->
             <div class="popup-view2">
                 <h2 class="popup-title" id="popupTitle2">LINK READY</h2>
                 <p class="popup-body" id="popupBody2">Copy the link or jump straight to Telegram.</p>
@@ -856,7 +415,6 @@
                 </div>
                 <span class="popup-toast" id="popupToast">Copied!</span>
             </div>
-            <!-- view 3: Warning -->
             <div class="popup-view3">
                 <h2 class="popup-title" id="popupTitle3" style="color: #f85149;">WARNING!</h2>
                 <p class="popup-body" id="popupBody3"></p>
@@ -865,7 +423,6 @@
                     <button class="popup-btn popup-btn--danger" id="popupIgnore" type="button">I don't care.</button>
                 </div>
             </div>
-            <!-- view 4: CYPWN Discord special 3 buttons -->
             <div class="popup-view4">
                 <h2 class="popup-title">CYPWN Server</h2>
                 <p class="popup-body">Join our official Discord community!</p>
@@ -876,7 +433,6 @@
                 </div>
                 <span class="popup-toast" id="popupCypwnToast">Copied!</span>
             </div>
-            <!-- view 5: CYPWN Repo -->
             <div class="popup-view5">
                 <h2 class="popup-title">CYPWN Repo</h2>
                 <p class="popup-body">Choose an option to add the repo:</p>
@@ -890,22 +446,15 @@
             </div>
         </div>
     </div>
+    
     <script>
     (function () {
         'use strict';
         var SAFE_HREF = /^(?:https:\/\/|itms-services:\/\/|sidestore:\/\/)/i;
         var UNSAFE_SRC = /^\s*(?:javascript|vbscript|data|blob|file|http):/i;
-        function isSafeHref(raw) {
-            return typeof raw === 'string' && SAFE_HREF.test(raw.trim());
-        }
-        function isSafeIconSrc(raw) {
-            return typeof raw === 'string' && raw.length > 0 && !UNSAFE_SRC.test(raw);
-        }
-        function ghLatest(repo, filename) {
-            return 'https://github.com/' + repo + '/releases/latest/download/' + filename;
-        }
+        function isSafeHref(raw) { return typeof raw === 'string' && SAFE_HREF.test(raw.trim()); }
+        function isSafeIconSrc(raw) { return typeof raw === 'string' && raw.length > 0 && !UNSAFE_SRC.test(raw); }
         
-        // Đã cập nhật toàn bộ icon thành link ảnh chung (giống CYPWN / Delta)
         var SHARED_ICON = 'https://raw.githubusercontent.com/theonlygurt/theonlygurt.github.io/main/Images/IMG_2084.jpeg';
 
         var TABS = [
@@ -914,92 +463,54 @@
                 label: 'Repos and stuff',
                 items: [
                     {
-                        title: 'Arceus X',
-                        icon: SHARED_ICON,
-                        iconAlt: 'Arceus X',
-                        desc: 'Roblox executor for Android (iOS soon)',
-                        btn: 'Go there!',
-                        href: 'https://spdmteam.com/',
-                        external: true
+                        title: 'Arceus X', icon: SHARED_ICON, iconAlt: 'Arceus X',
+                        desc: 'Roblox executor for Android (iOS soon)', btn: 'Go there!',
+                        href: 'https://spdmteam.com/', external: true
                     },
                     {
-                        title: 'Delta',
-                        icon: SHARED_ICON,
-                        iconAlt: 'Delta',
-                        desc: 'Roblox Executor. Supports iOS and Android',
-                        btn: 'Go there!',
-                        href: 'https://deltaexploits.gg/',
-                        external: true
+                        title: 'Delta', icon: SHARED_ICON, iconAlt: 'Delta',
+                        desc: 'Roblox Executor. Supports iOS and Android', btn: 'Go there!',
+                        href: 'https://deltaexploits.gg/', external: true
                     },
                     {
-                        title: 'CYPWN discord server',
-                        icon: SHARED_ICON,
-                        iconAlt: 'CYPWN',
-                        desc: 'Join the official CYPWN Discord community.',
-                        btn: 'Go there!',
+                        title: 'CYPWN discord server', icon: SHARED_ICON, iconAlt: 'CYPWN',
+                        desc: 'Join the official CYPWN Discord community.', btn: 'Go there!',
                         specialPopup: 'cypwn'
                     },
                     {
-                        title: 'CYPWN Repo',
-                        icon: SHARED_ICON,
-                        iconAlt: 'CYPWN Repo',
-                        desc: 'Add the CYPWN repo to your signer.',
-                        btn: 'Go there!',
+                        title: 'CYPWN Repo', icon: SHARED_ICON, iconAlt: 'CYPWN Repo',
+                        desc: 'Add the CYPWN repo to your signer.', btn: 'Go there!',
                         specialPopup: 'cypwn-repo'
                     },
                     {
-                        title: 'BVN REPO telegram',
-                        icon: SHARED_ICON,
-                        iconAlt: 'BVN Repo Telegram',
-                        desc: 'Join the official BVN Repo Telegram channel - new IPAs, updates and support.',
-                        btn: 'Go there!',
-                        href: 'https://t.me/bvnrepo',
-                        external: true
+                        title: 'BVN REPO telegram', icon: SHARED_ICON, iconAlt: 'BVN Repo Telegram',
+                        desc: 'Join the official BVN Repo Telegram channel - new IPAs, updates and support.', btn: 'Go there!',
+                        href: 'https://t.me/bvnrepo', external: true
                     },
                     {
-                        title: 'BVN REPO',
-                        icon: SHARED_ICON,
-                        iconAlt: 'BVN Repo',
-                        desc: 'Browse the BVN Repo website - full IPA library, updated daily.',
-                        btn: 'Go there!',
-                        href: 'https://bvnrepo.xyz/',
-                        external: true
+                        title: 'BVN REPO', icon: SHARED_ICON, iconAlt: 'BVN Repo',
+                        desc: 'Browse the BVN Repo website - full IPA library, updated daily.', btn: 'Go there!',
+                        href: 'https://bvnrepo.xyz/', external: true
                     },
                     {
-                        title: 'BCSFE discord server',
-                        icon: SHARED_ICON,
-                        iconAlt: 'BCSFE',
-                        desc: 'Join the BCSFE Discord community.',
-                        btn: 'Go there!',
-                        href: 'https://discord.gg/xfD72CDPj5',
-                        external: true
+                        title: 'BCSFE discord server', icon: SHARED_ICON, iconAlt: 'BCSFE',
+                        desc: 'Join the BCSFE Discord community.', btn: 'Go there!',
+                        href: 'https://discord.gg/xfD72CDPj5', external: true
                     },
                     {
-                        title: 'Taurus spotify discord server',
-                        icon: SHARED_ICON,
-                        iconAlt: 'Taurus Spotify',
-                        desc: 'Join the Taurus Spotify Discord community.',
-                        btn: 'Go there!',
-                        href: 'https://discord.gg/f7DG3nBtmC',
-                        external: true
+                        title: 'Taurus spotify discord server', icon: SHARED_ICON, iconAlt: 'Taurus Spotify',
+                        desc: 'Join the Taurus Spotify Discord community.', btn: 'Go there!',
+                        href: 'https://discord.gg/f7DG3nBtmC', external: true
                     },
                     {
-                        title: 'robuxvien.com',
-                        icon: SHARED_ICON,
-                        iconAlt: 'robuxvien.com',
-                        desc: 'web cày thuê gamepass blox robux vv ut',
-                        btn: 'Go there!',
-                        href: 'https://robuxvien.com/',
-                        external: true
+                        title: 'robuxvien.com', icon: SHARED_ICON, iconAlt: 'robuxvien.com',
+                        desc: 'web cày thuê gamepass blox robux vv ut', btn: 'Go there!',
+                        href: 'https://robuxvien.com/', external: true
                     },
                     {
-                        title: 'robuxvien.com server hỗ trợ',
-                        icon: SHARED_ICON,
-                        iconAlt: 'robuxvien.com server hỗ trợ',
-                        desc: 'Discord server hỗ trợ của robuxvien.com.',
-                        btn: 'Go there!',
-                        href: 'https://discord.gg/mdJw7pJkaP',
-                        external: true
+                        title: 'robuxvien.com server hỗ trợ', icon: SHARED_ICON, iconAlt: 'robuxvien.com server hỗ trợ',
+                        desc: 'Discord server hỗ trợ của robuxvien.com.', btn: 'Go there!',
+                        href: 'https://discord.gg/mdJw7pJkaP', external: true
                     }
                 ]
             },
@@ -1009,66 +520,28 @@
                 customContent: 'ipa-search'
             }
         ];
+        
         /* ================================================================
-           IPA Searcher (index from fastsign.dev)
+           IPA Searcher
            ================================================================ */
-        var IPA_PAGE = 50;
-        var IPA_CACHE = {};
-        var IPA_ROWS = null;
-        var IPA_LOADING = null;
-        var IPA_WAITERS = [];
-        var IPA_SHOWN = 0;
-        var IPA_HITS = null;
-        var IPA_UI = null;
-        var IPA_PROVIDER = 'fastsign';
+        var IPA_PAGE = 50, IPA_CACHE = {}, IPA_ROWS = null, IPA_LOADING = null, IPA_WAITERS = [];
+        var IPA_SHOWN = 0, IPA_HITS = null, IPA_UI = null, IPA_PROVIDER = 'fastsign';
         var IPA_PROVIDERS = {
             fastsign: {
-                key: 'fastsign',
-                label: 'FastSign.dev',
-                tag: 'fastsign.dev',
-                script: 'ipa-index.js',
-                global: 'IPA_INDEX',
-                infoUrl: function (it) {
-                    return 'https://fastsign.dev/app/' + encodeURIComponent(it.id);
-                },
-                site: 'https://fastsign.dev'
+                key: 'fastsign', label: 'FastSign.dev', tag: 'fastsign.dev', script: 'ipa-index.js',
+                global: 'IPA_INDEX', infoUrl: function (it) { return 'https://fastsign.dev/app/' + encodeURIComponent(it.id); }
             },
             apptesters: {
-                key: 'apptesters',
-                label: 'AppTesters',
-                tag: 'apptesters.org',
-                script: 'apptesters-index.js',
-                global: 'APP_TESTERS_INDEX',
-                infoUrl: function () {
-                    return 'https://apps.apptesters.org/';
-                },
-                site: 'https://apptesters.org/'
+                key: 'apptesters', label: 'AppTesters', tag: 'apptesters.org', script: 'apptesters-index.js',
+                global: 'APP_TESTERS_INDEX', infoUrl: function () { return 'https://apps.apptesters.org/'; }
             }
         };
-        function ipaProvider() {
-            return IPA_PROVIDERS[IPA_PROVIDER] || IPA_PROVIDERS.fastsign;
-        }
-        function ipaNorm(s) {
-            return String(s || '').toLowerCase()
-                .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-                .replace(/đ/g, 'd')
-                .trim();
-        }
-        function ipaFmtDate(d) {
-            d = String(d || '');
-            if (d.length < 10) return d;
-            return d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4);
-        }
-        function ipaStatus(text) {
-            if (IPA_UI && IPA_UI.status) IPA_UI.status.textContent = text || '';
-        }
-        function ipaCleanText(text) {
-            return String(text || '')
-                .replace(/[\u200b-\u200f\u202a-\u202e\ufeff]/g, '')
-                .replace(/https?:\/\/\S+/g, '')
-                .replace(/\s+/g, ' ')
-                .trim();
-        }
+        function ipaProvider() { return IPA_PROVIDERS[IPA_PROVIDER] || IPA_PROVIDERS.fastsign; }
+        function ipaNorm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').trim(); }
+        function ipaFmtDate(d) { d = String(d || ''); if (d.length < 10) return d; return d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4); }
+        function ipaStatus(text) { if (IPA_UI && IPA_UI.status) IPA_UI.status.textContent = text || ''; }
+        function ipaCleanText(text) { return String(text || '').replace(/[\u200b-\u200f\u202a-\u202e\ufeff]/g, '').replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim(); }
+        
         function ipaBuildIndex(raw) {
             var out = [];
             for (var i = 0; i < raw.length; i++) {
@@ -1076,74 +549,41 @@
                 if (!r[1]) continue;
                 var desc = ipaCleanText(r[8]).slice(0, 220);
                 out.push({
-                    id: r[0] || '',
-                    name: String(r[1]),
-                    ver: r[2] || '',
-                    dev: r[3] || '',
-                    bid: r[4] || '',
-                    icon: r[5] || '',
-                    dl: r[6] || '',
-                    date: r[7] || '',
-                    desc: desc,
-                    nName: ipaNorm(r[1]),
-                    nDev: ipaNorm(r[3]),
-                    nBid: ipaNorm(r[4]),
-                    nDesc: ipaNorm(desc)
+                    id: r[0] || '', name: String(r[1]), ver: r[2] || '', dev: r[3] || '', bid: r[4] || '',
+                    icon: r[5] || '', dl: r[6] || '', date: r[7] || '', desc: desc,
+                    nName: ipaNorm(r[1]), nDev: ipaNorm(r[3]), nBid: ipaNorm(r[4]), nDesc: ipaNorm(desc)
                 });
             }
-            out.sort(function (a, b) {
-                return String(b.date).localeCompare(String(a.date)) ||
-                       a.name.localeCompare(b.name);
-            });
+            out.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)) || a.name.localeCompare(b.name); });
             return out;
         }
-        function ipaFinishWaiters() {
-            var waiters = IPA_WAITERS;
-            IPA_WAITERS = [];
-            for (var i = 0; i < waiters.length; i++) {
-                try { waiters[i](); } catch (e) {}
-            }
-        }
+        function ipaFinishWaiters() { var waiters = IPA_WAITERS; IPA_WAITERS = []; for (var i = 0; i < waiters.length; i++) { try { waiters[i](); } catch (e) {} } }
         function ipaEnsureData(cb) {
             var key = IPA_PROVIDER;
-            if (IPA_CACHE[key]) {
-                IPA_ROWS = IPA_CACHE[key];
-                if (cb) cb();
-                return;
-            }
+            if (IPA_CACHE[key]) { IPA_ROWS = IPA_CACHE[key]; if (cb) cb(); return; }
             if (cb) IPA_WAITERS.push(cb);
             if (IPA_LOADING === key) return;
             IPA_LOADING = key;
             ipaStatus('Loading ' + ipaProvider().label + ' index...');
             var s = document.createElement('script');
-            s.src = ipaProvider().script;
-            s.async = true;
+            s.src = ipaProvider().script; s.async = true;
             s.onload = function () {
                 var g = ipaProvider().global;
                 var raw = Array.isArray(window[g]) ? window[g] : [];
                 IPA_CACHE[key] = ipaBuildIndex(raw);
                 IPA_LOADING = null;
                 if (IPA_PROVIDER === key) IPA_ROWS = IPA_CACHE[key];
-                if (!IPA_CACHE[key].length) {
-                    ipaStatus('The ' + ipaProvider().label + ' index is empty or failed to load.');
-                }
+                if (!IPA_CACHE[key].length) ipaStatus('The ' + ipaProvider().label + ' index is empty.');
                 ipaFinishWaiters();
             };
-            s.onerror = function () {
-                IPA_LOADING = null;
-                ipaStatus('Could not load ' + ipaProvider().label +
-                    ' index - make sure ' + ipaProvider().script + ' sits next to index.html.');
-                ipaFinishWaiters();
-            };
+            s.onerror = function () { IPA_LOADING = null; ipaStatus('Could not load ' + ipaProvider().label + ' index.'); ipaFinishWaiters(); };
             document.head.appendChild(s);
         }
         function ipaScore(it, terms) {
             var score = 0;
             for (var i = 0; i < terms.length; i++) {
-                var t = terms[i];
-                var hit = 0;
-                if (it.nName === t) hit += 120;
-                else if (it.nName.indexOf(t) === 0) hit += 80;
+                var t = terms[i], hit = 0;
+                if (it.nName === t) hit += 120; else if (it.nName.indexOf(t) === 0) hit += 80;
                 else if (it.nName.indexOf(t) !== -1) hit += 55;
                 if (it.nBid.indexOf(t) !== -1) hit += 40;
                 if (it.nDev.indexOf(t) !== -1) hit += 25;
@@ -1155,528 +595,198 @@
         }
         function ipaRun() {
             if (!IPA_UI) return;
-            var value = IPA_UI.input.value;
-            var q = ipaNorm(value);
-            IPA_UI.scroll.textContent = '';
-            IPA_SHOWN = 0;
-            if (!IPA_ROWS) {
-                ipaStatus('Loading ' + ipaProvider().label + ' index...');
-                ipaEnsureData(ipaRun);
-                return;
-            }
+            var value = IPA_UI.input.value, q = ipaNorm(value);
+            IPA_UI.scroll.textContent = ''; IPA_SHOWN = 0;
+            if (!IPA_ROWS) { ipaStatus('Loading ' + ipaProvider().label + ' index...'); ipaEnsureData(ipaRun); return; }
             var total;
             if (!q) {
-                IPA_HITS = null;
-                total = IPA_ROWS.length;
-                ipaStatus(total.toLocaleString('en-US') + ' apps in the ' +
-                    ipaProvider().label + ' library - newest first');
+                IPA_HITS = null; total = IPA_ROWS.length;
+                ipaStatus(total.toLocaleString('en-US') + ' apps in the library - newest first');
             } else {
-                var terms = q.split(/\s+/).filter(Boolean);
-                var hits = [];
+                var terms = q.split(/\s+/).filter(Boolean), hits = [];
                 for (var i = 0; i < IPA_ROWS.length; i++) {
                     var sc = ipaScore(IPA_ROWS[i], terms);
                     if (sc >= 0) hits.push([sc, IPA_ROWS[i]]);
                 }
-                hits.sort(function (a, b) {
-                    return b[0] - a[0] || a[1].name.localeCompare(b[1].name);
-                });
-                IPA_HITS = hits.map(function (h) { return h[1]; });
-                total = IPA_HITS.length;
-                ipaStatus(total.toLocaleString('en-US') + ' result' + (total === 1 ? '' : 's') +
-                    ' for "' + value.trim() + '" on ' + ipaProvider().label);
+                hits.sort(function (a, b) { return b[0] - a[0] || a[1].name.localeCompare(b[1].name); });
+                IPA_HITS = hits.map(function (h) { return h[1]; }); total = IPA_HITS.length;
+                ipaStatus(total.toLocaleString('en-US') + ' result' + (total === 1 ? '' : 's') + ' for "' + value.trim() + '"');
             }
             if (total === 0) {
-                var empty = document.createElement('div');
-                empty.className = 'search-empty';
-                empty.textContent = 'No app found. Try a shorter name, English title, or a bundle ID like com.google.ios.youtube.';
-                IPA_UI.scroll.appendChild(empty);
-                IPA_UI.more.style.display = 'none';
-                return;
+                var empty = document.createElement('div'); empty.className = 'search-empty'; empty.textContent = 'No app found. Try a shorter name.';
+                IPA_UI.scroll.appendChild(empty); IPA_UI.more.style.display = 'none'; return;
             }
             ipaAppend();
         }
         function ipaAppend() {
             if (!IPA_ROWS || !IPA_UI) return;
-            var list = IPA_HITS || IPA_ROWS;
-            if (!list.length) return;
+            var list = IPA_HITS || IPA_ROWS; if (!list.length) return;
             var end = Math.min(list.length, IPA_SHOWN + IPA_PAGE);
             var frag = document.createDocumentFragment();
-            for (var i = IPA_SHOWN; i < end; i++) {
-                frag.appendChild(ipaRow(list[i]));
-            }
-            IPA_UI.scroll.appendChild(frag);
-            IPA_SHOWN = end;
+            for (var i = IPA_SHOWN; i < end; i++) frag.appendChild(ipaRow(list[i]));
+            IPA_UI.scroll.appendChild(frag); IPA_SHOWN = end;
             if (end < list.length) {
                 IPA_UI.more.style.display = 'block';
-                IPA_UI.more.textContent = 'Load more (' +
-                    (list.length - end).toLocaleString('en-US') + ' left)';
-            } else {
-                IPA_UI.more.style.display = 'none';
-            }
+                IPA_UI.more.textContent = 'Load more (' + (list.length - end).toLocaleString('en-US') + ' left)';
+            } else { IPA_UI.more.style.display = 'none'; }
         }
         function ipaRow(it) {
             var provider = ipaProvider();
-            var row = document.createElement('div');
-            row.className = 'app-item';
-            var left = document.createElement('div');
-            left.className = 'app-left';
-            left.appendChild(buildIcon({
-                icon: it.icon,
-                iconAlt: it.name,
-                placeholder: (it.name.trim().charAt(0) || '?').toUpperCase()
-            }));
-            var info = document.createElement('div');
-            info.className = 'app-info';
-            var title = document.createElement('span');
-            title.className = 'app-title';
-            title.textContent = it.name;
+            var row = document.createElement('div'); row.className = 'app-item';
+            var left = document.createElement('div'); left.className = 'app-left';
+            left.appendChild(buildIcon({ icon: it.icon, iconAlt: it.name, placeholder: (it.name.trim().charAt(0) || '?').toUpperCase() }));
+            var info = document.createElement('div'); info.className = 'app-info';
+            var title = document.createElement('span'); title.className = 'app-title'; title.textContent = it.name;
             info.appendChild(title);
-            if (it.desc) {
-                var blurb = document.createElement('span');
-                blurb.className = 'app-desc';
-                blurb.textContent = it.desc;
-                info.appendChild(blurb);
-            }
-            var facts = [];
-            var verLine = it.ver ? 'Version ' + it.ver : '';
+            if (it.desc) { var blurb = document.createElement('span'); blurb.className = 'app-desc'; blurb.textContent = it.desc; info.appendChild(blurb); }
+            var facts = []; var verLine = it.ver ? 'Version ' + it.ver : '';
             if (it.date) verLine += (verLine ? '  ·  ' : '') + ipaFmtDate(it.date);
-            if (verLine) facts.push(verLine);
-            if (it.dev) facts.push('by ' + it.dev);
+            if (verLine) facts.push(verLine); if (it.dev) facts.push('by ' + it.dev);
             if (facts.length) {
-                var meta = document.createElement('span');
-                meta.className = 'app-meta';
+                var meta = document.createElement('span'); meta.className = 'app-meta';
                 for (var f = 0; f < facts.length; f++) {
-                    var fact = document.createElement('span');
-                    fact.className = 'app-tag';
-                    fact.textContent = facts[f];
-                    meta.appendChild(fact);
+                    var fact = document.createElement('span'); fact.className = 'app-tag'; fact.textContent = facts[f]; meta.appendChild(fact);
                 }
                 info.appendChild(meta);
             }
-            if (it.bid) {
-                var bundle = document.createElement('span');
-                bundle.className = 'app-bid';
-                bundle.textContent = it.bid;
-                info.appendChild(bundle);
-            }
-            left.appendChild(info);
-            row.appendChild(left);
-            var infoUrl = provider.infoUrl(it);
-            var dlUrl = isSafeHref(it.dl) ? it.dl.trim() : infoUrl;
-            var acts = document.createElement('div');
-            acts.className = 'ipa-acts';
-            var get = document.createElement('a');
-            get.className = 'ipa-mini ipa-mini--primary';
-            get.href = dlUrl;
-            get.target = '_blank';
-            get.rel = 'noopener noreferrer';
-            get.setAttribute('referrerpolicy', 'no-referrer');
-            get.textContent = 'Get';
-            get.setAttribute('aria-label', 'Download ' + it.name);
-            acts.appendChild(get);
-            var detail = document.createElement('a');
-            detail.className = 'ipa-mini';
-            detail.href = infoUrl;
-            detail.target = '_blank';
-            detail.rel = 'noopener noreferrer';
-            detail.setAttribute('referrerpolicy', 'no-referrer');
-            detail.textContent = 'Info';
-            detail.setAttribute('aria-label', 'Details for ' + it.name);
-            acts.appendChild(detail);
-            row.appendChild(acts);
-            return row;
+            if (it.bid) { var bundle = document.createElement('span'); bundle.className = 'app-bid'; bundle.textContent = it.bid; info.appendChild(bundle); }
+            left.appendChild(info); row.appendChild(left);
+            var infoUrl = provider.infoUrl(it); var dlUrl = isSafeHref(it.dl) ? it.dl.trim() : infoUrl;
+            var acts = document.createElement('div'); acts.className = 'ipa-acts';
+            var get = document.createElement('a'); get.className = 'ipa-mini ipa-mini--primary';
+            get.href = dlUrl; get.target = '_blank'; get.rel = 'noopener noreferrer'; get.setAttribute('referrerpolicy', 'no-referrer');
+            get.textContent = 'Get'; acts.appendChild(get);
+            var detail = document.createElement('a'); detail.className = 'ipa-mini';
+            detail.href = infoUrl; detail.target = '_blank'; detail.rel = 'noopener noreferrer'; detail.setAttribute('referrerpolicy', 'no-referrer');
+            detail.textContent = 'Info'; acts.appendChild(detail);
+            row.appendChild(acts); return row;
         }
         function ipaSelectProvider(key) {
             if (!IPA_PROVIDERS[key]) return;
-            IPA_PROVIDER = key;
-            IPA_ROWS = IPA_CACHE[key] || null;
-            IPA_HITS = null;
-            IPA_SHOWN = 0;
+            IPA_PROVIDER = key; IPA_ROWS = IPA_CACHE[key] || null; IPA_HITS = null; IPA_SHOWN = 0;
             if (IPA_UI) {
                 var buttons = IPA_UI.providers.querySelectorAll('.ipa-provider');
                 Array.prototype.forEach.call(buttons, function (btn) {
                     var on = btn.getAttribute('data-provider') === key;
-                    btn.classList.toggle('active', on);
-                    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+                    btn.classList.toggle('active', on); btn.setAttribute('aria-pressed', on ? 'true' : 'false');
                 });
                 if (IPA_UI.scroll) IPA_UI.scroll.textContent = '';
                 if (IPA_UI.more) IPA_UI.more.style.display = 'none';
                 if (IPA_UI.hint) IPA_UI.hint.textContent = 'Results come from ' + ipaProvider().tag + '.';
             }
-            ipaEnsureData(ipaRun);
-            ipaRun();
+            ipaEnsureData(ipaRun); ipaRun();
             if (IPA_UI && IPA_UI.input) IPA_UI.input.focus();
         }
         function buildIpaSearch(panel) {
-            var wrap = document.createElement('div');
-            wrap.className = 'ipa-search';
-            var searchWrap = document.createElement('div');
-            searchWrap.className = 'search-wrap';
+            var wrap = document.createElement('div'); wrap.className = 'ipa-search';
+            var searchWrap = document.createElement('div'); searchWrap.className = 'search-wrap';
             var input = document.createElement('input');
-            input.type = 'search';
-            input.className = 'search-input';
-            input.placeholder = 'Search app, bundle ID or developer...';
-            input.setAttribute('aria-label', 'Search IPAs');
-            input.setAttribute('autocomplete', 'off');
-            input.setAttribute('autocorrect', 'off');
-            input.setAttribute('autocapitalize', 'off');
-            input.setAttribute('spellcheck', 'false');
-            input.setAttribute('enterkeyhint', 'search');
-            input.setAttribute('inputmode', 'search');
+            input.type = 'search'; input.className = 'search-input'; input.placeholder = 'Search app, bundle ID...';
+            input.setAttribute('autocomplete', 'off'); input.setAttribute('autocorrect', 'off');
+            input.setAttribute('autocapitalize', 'off'); input.setAttribute('spellcheck', 'false');
             searchWrap.appendChild(input);
-            var providers = document.createElement('div');
-            providers.className = 'ipa-providers';
-            providers.setAttribute('role', 'group');
-            providers.setAttribute('aria-label', 'Choose IPA source');
+            var providers = document.createElement('div'); providers.className = 'ipa-providers';
             var providerKeys = ['fastsign', 'apptesters'];
             for (var p = 0; p < providerKeys.length; p++) {
                 var pkey = providerKeys[p];
                 var pbtn = document.createElement('button');
-                pbtn.type = 'button';
-                pbtn.className = 'ipa-provider' + (pkey === IPA_PROVIDER ? ' active' : '');
+                pbtn.type = 'button'; pbtn.className = 'ipa-provider' + (pkey === IPA_PROVIDER ? ' active' : '');
                 pbtn.setAttribute('data-provider', pkey);
                 pbtn.setAttribute('aria-pressed', pkey === IPA_PROVIDER ? 'true' : 'false');
                 pbtn.textContent = IPA_PROVIDERS[pkey].label;
-                (function (k) {
-                    pbtn.addEventListener('click', function () { ipaSelectProvider(k); });
-                })(pkey);
+                (function (k) { pbtn.addEventListener('click', function () { ipaSelectProvider(k); }); })(pkey);
                 providers.appendChild(pbtn);
             }
-            var hint = document.createElement('div');
-            hint.className = 'ipa-provider-hint';
-            hint.textContent = 'Results come from ' + ipaProvider().tag + '.';
-            var status = document.createElement('div');
-            status.className = 'ipa-status';
-            status.textContent = 'Select this tab to load the index.';
-            var scroll = document.createElement('div');
-            scroll.className = 'scroll-container';
-            var more = document.createElement('button');
-            more.type = 'button';
-            more.className = 'ipa-more';
-            more.textContent = 'Load more';
-            wrap.appendChild(searchWrap);
-            wrap.appendChild(providers);
-            wrap.appendChild(hint);
-            wrap.appendChild(status);
-            wrap.appendChild(scroll);
-            wrap.appendChild(more);
+            var hint = document.createElement('div'); hint.className = 'ipa-provider-hint'; hint.textContent = 'Results come from ' + ipaProvider().tag + '.';
+            var status = document.createElement('div'); status.className = 'ipa-status'; status.textContent = 'Select this tab to load the index.';
+            
+            // Thêm scroll-container cho IPA
+            var scroll = document.createElement('div'); scroll.className = 'scroll-container';
+            
+            var more = document.createElement('button'); more.type = 'button'; more.className = 'ipa-more'; more.textContent = 'Load more';
+            wrap.appendChild(searchWrap); wrap.appendChild(providers); wrap.appendChild(hint); wrap.appendChild(status); wrap.appendChild(scroll); wrap.appendChild(more);
             panel.appendChild(wrap);
-            IPA_UI = {
-                input: input,
-                providers: providers,
-                hint: hint,
-                status: status,
-                scroll: scroll,
-                more: more
-            };
+            IPA_UI = { input: input, providers: providers, hint: hint, status: status, scroll: scroll, more: more };
             var timer = null;
-            input.addEventListener('input', function () {
-                clearTimeout(timer);
-                timer = setTimeout(ipaRun, 140);
-            });
-            input.addEventListener('search', function () {
-                clearTimeout(timer);
-                ipaRun();
-            });
+            input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(ipaRun, 140); });
+            input.addEventListener('search', function () { clearTimeout(timer); ipaRun(); });
             more.addEventListener('click', ipaAppend);
         }
-        function sortTabItems(items, mode) {
-            if (mode !== 'az-num-last') return items;
-            return items.slice().sort(function (a, b) {
-                var aNum = /^\d/.test(a.title);
-                var bNum = /^\d/.test(b.title);
-                if (aNum !== bNum) return aNum ? 1 : -1;
-                return a.title.localeCompare(b.title, undefined, {
-                    sensitivity: 'base'
-                });
-            });
-        }
-        var POPUP_OPEN_CLASS = 'is-open';
-        var popupLastFocus = null;
-        var popupCurrentSecondView = null;
-        var pendingActionUrl = null;
-        function setPopupView(view) {
-            var overlay = document.getElementById('popupOverlay');
-            if (!overlay) return;
-            overlay.setAttribute('data-view', view);
-        }
-        function openPopup(config) {
-            var overlay = document.getElementById('popupOverlay');
-            var titleEl = document.getElementById('popupTitle');
-            var bodyEl = document.getElementById('popupBody');
-            var goEl = document.getElementById('popupGo');
-            if (!overlay || !titleEl || !bodyEl || !goEl) return;
-            setPopupView('view1');
-            popupCurrentSecondView = config.secondView || null;
-            pendingActionUrl = null;
-            titleEl.textContent = config.title || '';
-            bodyEl.textContent = config.body || '';
-            goEl.textContent = config.goText || 'Go there!';
-            if (isSafeHref(config.goUrl)) {
-                goEl.setAttribute('href', config.goUrl.trim());
-                goEl.setAttribute('target', '_blank');
-                goEl.setAttribute('rel', 'noopener noreferrer');
-                goEl.style.display = '';
-            } else {
-                goEl.removeAttribute('href');
-                goEl.style.display = 'none';
-            }
-            if (config.secondView) {
-                var t2 = document.getElementById('popupTitle2');
-                var b2 = document.getElementById('popupBody2');
-                var r2 = document.getElementById('popupRedirect');
-                var copyBtn = document.getElementById('popupCopy');
-                if (t2) t2.textContent = config.secondView.title || 'LINK READY';
-                if (b2) b2.textContent = config.secondView.body || '';
-                if (r2 && isSafeHref(config.secondView.redirectUrl)) {
-                    r2.setAttribute('href', config.secondView.redirectUrl.trim());
-                    r2.setAttribute('target', '_blank');
-                    r2.setAttribute('rel', 'noopener noreferrer');
-                    r2.style.display = '';
-                } else if (r2) {
-                    r2.removeAttribute('href');
-                    r2.style.display = 'none';
-                }
-                if (copyBtn) copyBtn.style.display = '';
-            }
-            popupLastFocus = document.activeElement;
-            overlay.classList.add(POPUP_OPEN_CLASS);
-            goEl.focus();
-        }
-        function openCustomWarning(item) {
-            var overlay = document.getElementById('popupOverlay');
-            var t3 = document.getElementById('popupTitle3');
-            var b3 = document.getElementById('popupBody3');
-            var btnOkay = document.getElementById('popupOkay');
-            var btnIgnore = document.getElementById('popupIgnore');
-            
-            if (!overlay) return;
-            
-            setPopupView('view3');
-            pendingActionUrl = item.href || null;
-            
-            if (t3) t3.textContent = item.warnTitle || 'WARNING!';
-            if (b3) b3.textContent = item.warnBody || '';
-            
-            if (item.title.indexOf('3105') !== -1) {
-                if (btnOkay) btnOkay.textContent = 'Go back';
-                if (btnIgnore) btnIgnore.textContent = "I don't care.";
-            } else {
-                if (btnOkay) btnOkay.textContent = 'Okay!';
-                if (btnIgnore) btnIgnore.textContent = "I don't care.";
-            }
-            
-            popupLastFocus = document.activeElement;
-            overlay.classList.add(POPUP_OPEN_CLASS);
-            
-            if (btnOkay) btnOkay.focus();
-        }
-        function openCypwnPopup() {
-            var overlay = document.getElementById('popupOverlay');
-            if (!overlay) return;
-            setPopupView('view4');
-            popupLastFocus = document.activeElement;
-            overlay.classList.add(POPUP_OPEN_CLASS);
-            var btn = document.getElementById('popupCypwnRedirect');
-            if (btn) btn.focus();
-        }
-        function openRepoPopup() {
-            var overlay = document.getElementById('popupOverlay');
-            if (!overlay) return;
-            setPopupView('view5');
-            popupLastFocus = document.activeElement;
-            overlay.classList.add(POPUP_OPEN_CLASS);
-            var btn = document.getElementById('popupRepoCopy');
-            if (btn) btn.focus();
-        }
-        
-        function closePopup() {
-            var overlay = document.getElementById('popupOverlay');
-            if (!overlay) return;
-            overlay.classList.remove(POPUP_OPEN_CLASS);
-            if (popupLastFocus && typeof popupLastFocus.focus === 'function') {
-                popupLastFocus.focus();
-            }
-            popupLastFocus = null;
-            popupCurrentSecondView = null;
-            pendingActionUrl = null;
-            
-            var toasts = document.querySelectorAll('.popup-toast');
-            for (var i = 0; i < toasts.length; i++) {
-                toasts[i].classList.remove('is-shown');
-            }
-        }
-        function copyText(text, done) {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(text).then(function () {
-                    done(true);
-                }).catch(function () {
-                    done(false);
-                });
-                return;
-            }
-            try {
-                var ta = document.createElement('textarea');
-                ta.value = text;
-                ta.setAttribute('readonly', '');
-                ta.style.position = 'fixed';
-                ta.style.top = '-9999px';
-                document.body.appendChild(ta);
-                ta.select();
-                ta.setSelectionRange(0, ta.value.length);
-                var ok = document.execCommand('copy');
-                document.body.removeChild(ta);
-                done(ok);
-            } catch (e) {
-                done(false);
-            }
-        }
-        function initPopup() {
-            var overlay = document.getElementById('popupOverlay');
-            var cancelBtn = document.getElementById('popupCancel');
-            var goBtn = document.getElementById('popupGo');
-            var copyBtn = document.getElementById('popupCopy');
-            var toast = document.getElementById('popupToast');
-            var okayBtn = document.getElementById('popupOkay');
-            var ignoreBtn = document.getElementById('popupIgnore');
-            
-            var cypwnCopyBtn = document.getElementById('popupCypwnCopy');
-            var cypwnToast = document.getElementById('popupCypwnToast');
-            var cypwnBackBtn = document.getElementById('popupCypwnBack');
-            var repoCopyBtn = document.getElementById('popupRepoCopy');
-            var repoToast = document.getElementById('popupRepoToast');
-            var repoBackBtn = document.getElementById('popupRepoBack');
-            
-            if (!overlay) return;
-            if (cancelBtn) cancelBtn.addEventListener('click', closePopup);
-            if (okayBtn) okayBtn.addEventListener('click', closePopup);
-            if (cypwnBackBtn) cypwnBackBtn.addEventListener('click', closePopup);
-            if (repoBackBtn) repoBackBtn.addEventListener('click', closePopup);
-            if (ignoreBtn) {
-                ignoreBtn.addEventListener('click', function() {
-                    if (pendingActionUrl) {
-                        window.open(pendingActionUrl, '_blank', 'noopener,noreferrer');
-                    }
-                    closePopup();
-                });
-            }
-            if (goBtn) {
-                goBtn.addEventListener('click', function (e) {
-                    if (popupCurrentSecondView) {
-                        e.preventDefault();
-                        setPopupView('view2');
-                        var redirect = document.getElementById('popupRedirect');
-                        if (redirect) redirect.focus();
-                    }
-                    if (!popupCurrentSecondView) {
-                        closePopup();
-                    }
-                });
-            }
-            if (copyBtn) {
-                copyBtn.addEventListener('click', function () {
-                    if (!popupCurrentSecondView || !popupCurrentSecondView.copyText) return;
-                    copyText(popupCurrentSecondView.copyText, function (ok) {
-                        if (toast) {
-                            toast.textContent = ok ? 'Copied!' : 'Copy failed';
-                            toast.classList.add('is-shown');
-                            setTimeout(function () {
-                                toast.classList.remove('is-shown');
-                            }, 1600);
-                        }
-                    });
-                });
-            }
-            
-            if (cypwnCopyBtn) {
-                cypwnCopyBtn.addEventListener('click', function() {
-                    copyText('https://discord.com/invite/UvHZz3HfN9', function(ok) {
-                        if (cypwnToast) {
-                            cypwnToast.textContent = ok ? 'Copied!' : 'Copy failed';
-                            cypwnToast.classList.add('is-shown');
-                            setTimeout(function () {
-                                cypwnToast.classList.remove('is-shown');
-                            }, 1600);
-                        }
-                    });
-                });
-            }
-            if (repoCopyBtn) {
-                repoCopyBtn.addEventListener('click', function() {
-                    copyText('https://ipa.cypwn.xyz/', function(ok) {
-                        if (repoToast) {
-                            repoToast.textContent = ok ? 'Copied!' : 'Copy failed';
-                            repoToast.classList.add('is-shown');
-                            setTimeout(function () {
-                                repoToast.classList.remove('is-shown');
-                            }, 1600);
-                        }
-                    });
-                });
-            }
-            overlay.addEventListener('click', function (e) {
-                if (e.target === overlay) closePopup();
-            });
-            document.addEventListener('keydown', function (e) {
-                if (e.key === 'Escape' && overlay.classList.contains(POPUP_OPEN_CLASS)) {
-                    closePopup();
-                }
-            });
-            overlay.addEventListener('keydown', function (e) {
-                if (e.key !== 'Tab') return;
-                var focusable = overlay.querySelectorAll(
-                    'a[href], button:not([disabled]), input, [tabindex]:not([tabindex="-1"])'
-                );
-                var visible = [];
-                Array.prototype.forEach.call(focusable, function (el) {
-                    if (el.offsetParent !== null) visible.push(el);
-                });
-                if (!visible.length) return;
-                var first = visible[0];
-                var last = visible[visible.length - 1];
-                if (e.shiftKey && document.activeElement === first) {
-                    e.preventDefault();
-                    last.focus();
-                } else if (!e.shiftKey && document.activeElement === last) {
-                    e.preventDefault();
-                    first.focus();
-                }
-            });
-        }
-        var dynamicLinks = [];
+
+        /* ================================================================
+           Tabs & UI Initialization
+           ================================================================ */
         function buildIcon(item) {
             if (isSafeIconSrc(item.icon)) {
                 var img = document.createElement('img');
-                img.className = 'app-icon';
-                img.src = item.icon;
-                img.alt = item.iconAlt || item.title || '';
-                img.loading = 'lazy';
+                img.className = 'app-icon'; img.src = item.icon; img.alt = item.iconAlt || item.title || ''; img.loading = 'lazy';
                 img.onerror = function () {
-                    var ph = document.createElement('div');
-                    ph.className = 'app-icon-placeholder' + (item.placeholderClass ? ' ' + item.placeholderClass : '');
-                    ph.textContent = item.placeholder || '?';
-                    this.replaceWith(ph);
+                    var ph = document.createElement('div'); ph.className = 'app-icon-placeholder';
+                    ph.textContent = item.placeholder || '?'; this.replaceWith(ph);
                 };
                 return img;
             }
-            var div = document.createElement('div');
-            div.className = 'app-icon-placeholder' + (item.placeholderClass ? ' ' + item.placeholderClass : '');
-            div.textContent = item.placeholder || '?';
-            return div;
+            var div = document.createElement('div'); div.className = 'app-icon-placeholder';
+            div.textContent = item.placeholder || '?'; return div;
         }
-        function buildTab(id) {
-            var panel = document.createElement('div');
-            panel.className = 'tab-pane';
-            panel.id = 'tab-' + id;
-            return panel;
+        
+        function buildAppRow(item) {
+            var row = document.createElement('div'); row.className = 'app-item';
+            var left = document.createElement('div'); left.className = 'app-left';
+            left.appendChild(buildIcon({ icon: item.icon, iconAlt: item.iconAlt || item.title, placeholder: (item.title || '?').charAt(0).toUpperCase() }));
+            var info = document.createElement('div'); info.className = 'app-info';
+            var title = document.createElement('span'); title.className = 'app-title'; title.textContent = item.title || '';
+            info.appendChild(title);
+            if (item.desc) {
+                var desc = document.createElement('span'); desc.className = 'app-desc'; desc.textContent = item.desc;
+                info.appendChild(desc);
+            }
+            left.appendChild(info); row.appendChild(left);
+            
+            if (item.specialPopup === 'cypwn') {
+                var cypwnBtn = document.createElement('button'); cypwnBtn.className = 'btn-install'; cypwnBtn.textContent = item.btn || 'Go there!'; cypwnBtn.type = 'button';
+                cypwnBtn.addEventListener('click', function () { openCypwnPopup(); });
+                row.appendChild(cypwnBtn);
+            } else if (item.specialPopup === 'cypwn-repo') {
+                var repoBtn = document.createElement('button'); repoBtn.className = 'btn-install'; repoBtn.textContent = item.btn || 'Go there!'; repoBtn.type = 'button';
+                repoBtn.addEventListener('click', function () { openRepoPopup(); });
+                row.appendChild(repoBtn);
+            } else {
+                var btnEl = document.createElement('a'); btnEl.className = 'btn-install'; btnEl.textContent = item.btn || 'Go there!';
+                if (item.href && isSafeHref(item.href)) {
+                    btnEl.href = item.href.trim(); btnEl.target = '_blank'; btnEl.rel = 'noopener noreferrer';
+                } else {
+                    btnEl.href = '#'; btnEl.addEventListener('click', function (e) { e.preventDefault(); });
+                }
+                row.appendChild(btnEl);
+            }
+            return row;
         }
+
         function renderTabs() {
             var nav = document.querySelector('.slider-nav');
             var content = document.querySelector('.slider-content');
             if (!nav || !content) return;
-            nav.textContent = '';
-            content.textContent = '';
-            var panes = {};
+            nav.textContent = ''; content.textContent = '';
+            
+            function switchTab(targetTabId) {
+                var allBtns = nav.querySelectorAll('.slider-btn');
+                for(var k=0; k<allBtns.length; k++){
+                    allBtns[k].classList.remove('active');
+                    allBtns[k].setAttribute('aria-selected', 'false');
+                }
+                var activeBtn = document.getElementById('btn-' + targetTabId);
+                if(activeBtn){ activeBtn.classList.add('active'); activeBtn.setAttribute('aria-selected', 'true'); }
+                
+                var allPanes = content.querySelectorAll('.tab-pane');
+                for(var k=0; k<allPanes.length; k++){ allPanes[k].classList.remove('active'); }
+                var pane = document.getElementById('tab-' + targetTabId);
+                if (pane) {
+                    pane.classList.add('active');
+                    if (targetTabId === 'ipa-search' && IPA_UI) ipaRun();
+                }
+            }
+
             for (var i = 0; i < TABS.length; i++) {
                 var t = TABS[i];
                 var btn = document.createElement('button');
@@ -1687,130 +797,91 @@
                 btn.setAttribute('aria-controls', 'tab-' + t.id);
                 btn.id = 'btn-' + t.id;
                 btn.textContent = t.label;
-                (function (tabId) {
-                    btn.addEventListener('click', function () {
-                        document.querySelectorAll('.slider-btn').forEach(function (b) {
-                            b.classList.remove('active');
-                            b.setAttribute('aria-selected', 'false');
-                        });
-                        btn.classList.add('active');
-                        btn.setAttribute('aria-selected', 'true');
-                        document.querySelectorAll('.tab-pane').forEach(function (p) {
-                            p.classList.remove('active');
-                        });
-                        var pane = document.getElementById('tab-' + tabId);
-                        if (pane) {
-                            pane.classList.add('active');
-                            if (tabId === 'ipa-search' && IPA_UI) {
-                                ipaRun();
-                            }
-                        }
-                    });
-                })(t.id);
+                (function (tabId) { btn.addEventListener('click', function () { switchTab(tabId); }); })(t.id);
                 nav.appendChild(btn);
-                var pane = buildTab(t.id);
-                panes[t.id] = pane;
+                
+                var pane = document.createElement('div');
+                pane.className = 'tab-pane' + (i === 0 ? ' active' : '');
+                pane.id = 'tab-' + t.id;
+                
                 if (t.customContent === 'ipa-search') {
                     buildIpaSearch(pane);
                 } else if (t.items) {
-                    var items = t.items;
-                    if (t.sortMode) items = sortTabItems(items, t.sortMode);
-                    for (var j = 0; j < items.length; j++) {
-                        pane.appendChild(buildAppRow(items[j]));
+                    // THÊM SCROLL CONTAINER CHO REPOS ĐỂ WEB KHÔNG BỊ DÀI
+                    var repoScroll = document.createElement('div');
+                    repoScroll.className = 'scroll-container';
+                    for (var j = 0; j < t.items.length; j++) {
+                        repoScroll.appendChild(buildAppRow(t.items[j]));
                     }
+                    pane.appendChild(repoScroll);
                 }
                 content.appendChild(pane);
             }
-            if (TABS.length > 0 && panes[TABS[0].id]) {
-                panes[TABS[0].id].classList.add('active');
-            }
         }
-        function buildAppRow(item) {
-            var row = document.createElement('div');
-            row.className = 'app-item';
-            var left = document.createElement('div');
-            left.className = 'app-left';
-            var iconEl = buildIcon({
-                icon: item.icon,
-                iconAlt: item.iconAlt || item.title,
-                placeholder: (item.title || '?').charAt(0).toUpperCase(),
-                placeholderClass: item.placeholderClass
-            });
-            left.appendChild(iconEl);
-            var info = document.createElement('div');
-            info.className = 'app-info';
-            var title = document.createElement('span');
-            title.className = 'app-title';
-            title.textContent = item.title || '';
-            info.appendChild(title);
-            if (item.desc) {
-                var desc = document.createElement('span');
-                desc.className = 'app-desc';
-                desc.textContent = item.desc;
-                info.appendChild(desc);
-            }
-            left.appendChild(info);
-            row.appendChild(left);
-            if (item.specialPopup === 'cypwn') {
-                var cypwnBtn = document.createElement('button');
-                cypwnBtn.className = 'btn-install';
-                cypwnBtn.textContent = item.btn || 'Go there!';
-                cypwnBtn.type = 'button';
-                cypwnBtn.addEventListener('click', function () {
-                    openCypwnPopup();
-                });
-                row.appendChild(cypwnBtn);
-            } else if (item.specialPopup === 'cypwn-repo') {
-                var repoBtn = document.createElement('button');
-                repoBtn.className = 'btn-install';
-                repoBtn.textContent = item.btn || 'Go there!';
-                repoBtn.type = 'button';
-                repoBtn.addEventListener('click', function () {
-                    openRepoPopup();
-                });
-                row.appendChild(repoBtn);
-            } else {
-                var btnEl = document.createElement('a');
-                btnEl.className = 'btn-install' + (item.btnClass ? ' ' + item.btnClass : '');
-                btnEl.textContent = item.btn || 'Go there!';
-                if (item.href && isSafeHref(item.href)) {
-                    btnEl.href = item.href.trim();
-                    btnEl.target = '_blank';
-                    btnEl.rel = 'noopener noreferrer';
-                } else {
-                    btnEl.href = '#';
-                    btnEl.addEventListener('click', function (e) {
-                        e.preventDefault();
-                    });
-                }
-                if (item.warning) {
-                    btnEl.addEventListener('click', function (e) {
-                        e.preventDefault();
-                        openCustomWarning(item);
-                    });
-                }
-                row.appendChild(btnEl);
-            }
-            return row;
+
+        /* POPUP LOGIC */
+        var POPUP_OPEN_CLASS = 'is-open';
+        var popupLastFocus = null;
+        function setPopupView(view) { var overlay = document.getElementById('popupOverlay'); if (overlay) overlay.setAttribute('data-view', view); }
+        function openCypwnPopup() { var overlay = document.getElementById('popupOverlay'); if (!overlay) return; setPopupView('view4'); popupLastFocus = document.activeElement; overlay.classList.add(POPUP_OPEN_CLASS); var btn = document.getElementById('popupCypwnRedirect'); if (btn) btn.focus(); }
+        function openRepoPopup() { var overlay = document.getElementById('popupOverlay'); if (!overlay) return; setPopupView('view5'); popupLastFocus = document.activeElement; overlay.classList.add(POPUP_OPEN_CLASS); var btn = document.getElementById('popupRepoCopy'); if (btn) btn.focus(); }
+        function closePopup() {
+            var overlay = document.getElementById('popupOverlay'); if (!overlay) return;
+            overlay.classList.remove(POPUP_OPEN_CLASS);
+            if (popupLastFocus && typeof popupLastFocus.focus === 'function') popupLastFocus.focus();
+            popupLastFocus = null;
+            var toasts = document.querySelectorAll('.popup-toast');
+            for (var i = 0; i < toasts.length; i++) toasts[i].classList.remove('is-shown');
         }
+        function copyText(text, done) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(function () { done(true); }).catch(function () { done(false); }); return;
+            }
+            try {
+                var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.top = '-9999px';
+                document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, ta.value.length);
+                var ok = document.execCommand('copy'); document.body.removeChild(ta); done(ok);
+            } catch (e) { done(false); }
+        }
+        function initPopup() {
+            var overlay = document.getElementById('popupOverlay'); if (!overlay) return;
+            var cancelBtn = document.getElementById('popupCancel'); var okayBtn = document.getElementById('popupOkay');
+            var cypwnBackBtn = document.getElementById('popupCypwnBack'); var repoBackBtn = document.getElementById('popupRepoBack');
+            if (cancelBtn) cancelBtn.addEventListener('click', closePopup);
+            if (okayBtn) okayBtn.addEventListener('click', closePopup);
+            if (cypwnBackBtn) cypwnBackBtn.addEventListener('click', closePopup);
+            if (repoBackBtn) repoBackBtn.addEventListener('click', closePopup);
+            
+            var cypwnCopyBtn = document.getElementById('popupCypwnCopy'); var cypwnToast = document.getElementById('popupCypwnToast');
+            if (cypwnCopyBtn) {
+                cypwnCopyBtn.addEventListener('click', function() {
+                    copyText('https://discord.com/invite/UvHZz3HfN9', function(ok) {
+                        if (cypwnToast) { cypwnToast.textContent = ok ? 'Copied!' : 'Copy failed'; cypwnToast.classList.add('is-shown'); setTimeout(function () { cypwnToast.classList.remove('is-shown'); }, 1600); }
+                    });
+                });
+            }
+            var repoCopyBtn = document.getElementById('popupRepoCopy'); var repoToast = document.getElementById('popupRepoToast');
+            if (repoCopyBtn) {
+                repoCopyBtn.addEventListener('click', function() {
+                    copyText('https://ipa.cypwn.xyz/', function(ok) {
+                        if (repoToast) { repoToast.textContent = ok ? 'Copied!' : 'Copy failed'; repoToast.classList.add('is-shown'); setTimeout(function () { repoToast.classList.remove('is-shown'); }, 1600); }
+                    });
+                });
+            }
+            overlay.addEventListener('click', function (e) { if (e.target === overlay) closePopup(); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay.classList.contains(POPUP_OPEN_CLASS)) closePopup(); });
+        }
+
         function initReveal() {
             document.documentElement.classList.add('js-ready');
             var observer = new IntersectionObserver(function (entries) {
                 entries.forEach(function (entry) {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('is-visible');
-                        observer.unobserve(entry.target);
-                    }
+                    if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
                 });
-            }, {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            });
-            var elements = document.querySelectorAll('.reveal');
-            elements.forEach(function (el) {
-                observer.observe(el);
-            });
+            }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+            document.querySelectorAll('.reveal').forEach(function (el) { observer.observe(el); });
         }
+
         document.addEventListener('DOMContentLoaded', function () {
             initReveal();
             renderTabs();
